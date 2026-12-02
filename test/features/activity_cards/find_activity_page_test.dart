@@ -82,6 +82,34 @@ void main() {
     expect(find.text('Tear paper'), findsOneWidget);
   });
 
+  testWidgets('quick start offers canonical real-world activities offline', (
+    tester,
+  ) async {
+    await _pump(tester, const FindActivityPage(quickStart: true));
+
+    expect(find.text('Draw a slow line pattern'), findsOneWidget);
+    expect(find.text('Hold a sing-along at home'), findsOneWidget);
+    expect(find.text('Make a greeting card'), findsOneWidget);
+    expect(find.text('Watch birds from a window'), findsOneWidget);
+    expect(find.text('More activities'), findsOneWidget);
+
+    await tester.tap(find.text('Draw a slow line pattern'));
+    await tester.pumpAndSettle();
+    expect(find.text('Materials'), findsOneWidget);
+    expect(find.text('It is okay to stop.'), findsOneWidget);
+    expect(tester.takeException(), isNull);
+  });
+
+  testWidgets('quick start can open the full situational finder', (
+    tester,
+  ) async {
+    await _pump(tester, const FindActivityPage(quickStart: true));
+    await tester.tap(find.text('More activities'));
+    await tester.pumpAndSettle();
+    expect(find.text('How long'), findsOneWidget);
+    expect(find.text('Kind of activity'), findsOneWidget);
+  });
+
   testWidgets('choosing a result opens its activity card', (tester) async {
     await _pump(
       tester,

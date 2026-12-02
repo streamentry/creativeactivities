@@ -1,6 +1,7 @@
 import 'dart:convert';
 
 import 'package:creative_activities/design_system.dart';
+import 'package:creative_activities/features/activity_cards/presentation/find_activity_page.dart';
 import 'package:creative_activities/features/gentle_activities/data/gentle_preferences.dart';
 import 'package:creative_activities/features/gentle_activities/models/activity_picture.dart';
 import 'package:creative_activities/features/gentle_activities/presentation/gentle_game_page.dart';
@@ -49,8 +50,8 @@ void main() {
     'small phone at 200% text': (const Size(320, 568), 2.0),
     'landscape phone': (const Size(844, 390), 1.0),
   }.entries) {
-    testWidgets('fresh install on ${scenario.key}: one Start, one tap to play '
-        '(GM-001)', (tester) async {
+    testWidgets('fresh install on ${scenario.key}: one activity-first action '
+        'and accessible picture play (GM-001)', (tester) async {
       final (size, textScale) = scenario.value;
       await _size(tester, size);
       await tester.pumpWidget(
@@ -60,13 +61,20 @@ void main() {
 
       // One dominant action, visible without scrolling or setup questions.
       expect(find.byType(FilledButton), findsOneWidget);
-      final start = find.widgetWithText(FilledButton, 'Start a gentle game');
+      final start = find.widgetWithText(FilledButton, 'Find an activity');
       expect(start.hitTestable(), findsOneWidget);
       expect(tester.getRect(start).bottom, lessThanOrEqualTo(size.height));
       expect(find.byType(Dialog), findsNothing);
       expect(find.byType(BottomSheet), findsNothing);
 
       await tester.tap(start);
+      await tester.pumpAndSettle();
+      expect(find.byType(FindActivityPage), findsOneWidget);
+      await tester.pageBack();
+      await tester.pumpAndSettle();
+      final game = find.widgetWithText(OutlinedButton, 'Start a gentle game');
+      await tester.ensureVisible(game);
+      await tester.tap(game);
       await tester.pumpAndSettle();
       expect(_tiles, findsNWidgets(4));
       expect(find.bySemanticsLabel(RegExp('Hidden picture')), findsNothing);

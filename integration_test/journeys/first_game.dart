@@ -5,7 +5,7 @@ import '../support/app_harness.dart';
 import '../support/board.dart';
 import '../support/screens.dart';
 
-/// Journey 1 (also run at 200% text): fresh install, one dominant start,
+/// Journey 1 (also run at 200% text): activity-first Home, optional game,
 /// four visible tiles, a mismatch that waits, both pairs matched, Play again
 /// and Done for now. No clock, score or move count at any point.
 Future<void> firstGentleGame(
@@ -19,8 +19,8 @@ Future<void> firstGentleGame(
   await waitFor(tester, startGentleGame);
   final filled = find.byWidgetPredicate((widget) => widget is FilledButton);
   expect(filled, findsOneWidget);
-  expect(buttonWithLabel<FilledButton>(startGentleGame), findsOneWidget);
-  expectHittable(tester, startGentleGame);
+  expect(buttonWithLabel<FilledButton>(find.text('Find an activity')), findsOneWidget);
+  expect(buttonWithLabel<OutlinedButton>(startGentleGame), findsOneWidget);
   expectNoPressureCues(tester);
   await checkpoint(tester, 'j1-home$tag');
 

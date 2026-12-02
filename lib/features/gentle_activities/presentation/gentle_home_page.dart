@@ -17,7 +17,6 @@ import 'package:creative_activities/features/gentle_activities/presentation/phot
 import 'package:creative_activities/features/gentle_activities/presentation/photo_together_page.dart';
 import 'package:creative_activities/features/gentle_activities/presentation/picture_puzzle_page.dart';
 import 'package:creative_activities/features/gentle_activities/presentation/picture_sort_page.dart';
-import 'package:creative_activities/features/gentle_activities/presentation/picture_view.dart';
 import 'package:creative_activities/features/habits/presentation/habits_page.dart';
 import 'package:creative_activities/features/language/presentation/language_page.dart';
 import 'package:creative_activities/features/legal/presentation/legal_info_page.dart';
@@ -266,22 +265,23 @@ class _GentleHomePageState extends State<GentleHomePage>
     );
     final start = FilledButton.icon(
       style: FilledButton.styleFrom(minimumSize: heroSize),
-      onPressed: () =>
-          _open(const GentleGamePage(pictures: ActivityPicture.samples)),
-      icon: const Icon(Icons.grid_view),
-      label: Text(l10n.homeStartGentleGame),
+      onPressed: () => _open(const FindActivityPage(quickStart: true)),
+      icon: const Icon(Icons.auto_awesome_outlined),
+      label: Text(l10n.menuFindActivity),
     );
     final children = <Widget>[
-      // The one dominant action stays in the first view (GM-001):
-      // directly under the heading, and above it at large text. A
-      // small picture of the activity sits between them.
-      if (!largeText) ...[
-        heading,
-        const SizedBox(height: gmSpaceLg),
-        const _StarterPreview(),
-        const SizedBox(height: gmSpaceLg),
-      ],
+      // Real-world activities are the first choice; picture matching remains
+      // a one-tap alternative for people who already enjoy it.
+      if (!largeText) ...[heading, const SizedBox(height: gmSpaceMd)],
       start,
+      const SizedBox(height: gmSpaceMd),
+      OutlinedButton.icon(
+        style: OutlinedButton.styleFrom(minimumSize: heroSize),
+        onPressed: () =>
+            _open(const GentleGamePage(pictures: ActivityPicture.samples)),
+        icon: const Icon(Icons.grid_view),
+        label: Text(l10n.homeStartGentleGame),
+      ),
       const SizedBox(height: gmSpaceSm),
       Text(l10n.homeStartGentleGameHint, style: theme.textTheme.bodyLarge),
       if (largeText) ...[const SizedBox(height: gmSpaceLg), heading],
@@ -401,52 +401,6 @@ class _GentleHomePageState extends State<GentleHomePage>
                 ),
               ),
             ),
-          ),
-        ),
-      ),
-    );
-  }
-}
-
-/// A small, decorative picture of the activity: two matching pairs of the
-/// shared drawings on large tiles, so a first visit shows what a game looks
-/// like before anyone taps. Screen readers skip it; the button and sentence
-/// beside it say the same.
-class _StarterPreview extends StatelessWidget {
-  const new();
-
-  @override
-  Widget build(BuildContext context) {
-    final scheme = Theme.of(context).colorScheme;
-    final shape = gmTileShape(scheme);
-    final byId = {for (final p in ActivityPicture.samples) p.id: p};
-    final first = byId['teacup'] ?? ActivityPicture.samples[0];
-    final second = byId['sunflower'] ?? ActivityPicture.samples[1];
-    final pictures = [first, second, second, first];
-    return ExcludeSemantics(
-      child: Center(
-        child: ConstrainedBox(
-          constraints: const BoxConstraints(maxWidth: 360),
-          child: Row(
-            children: [
-              for (var i = 0; i < pictures.length; i++) ...[
-                if (i > 0) const SizedBox(width: gmTileGap),
-                Expanded(
-                  child: AspectRatio(
-                    aspectRatio: 1,
-                    child: Material(
-                      color: scheme.surface,
-                      shape: shape,
-                      clipBehavior: Clip.antiAlias,
-                      child: PictureView(
-                        picture: pictures[i],
-                        fit: BoxFit.cover,
-                      ),
-                    ),
-                  ),
-                ),
-              ],
-            ],
           ),
         ),
       ),

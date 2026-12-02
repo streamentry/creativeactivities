@@ -1,5 +1,19 @@
 # Workboard
 
+## 2026-12-02 — Mobile mission alignment (review candidate)
+
+- Home prioritizes the offline activity finder; four canonical real-world
+  starters precede the full situational filters. Picture matching remains an
+  optional one-tap activity; no saved-data or photo changes.
+- Existing localization keys reused; activity-card bodies remain English.
+- Regression tests added/updated for primary action, card opening and the full
+  finder. Flutter SDK and native devices unavailable in this session: format,
+  strict analysis, full widget/integration suites, screen-reader and device
+  verification remain open. Do not merge or publish before applicable checks.
+- Next evidence: caregiver/participant trials of finding and starting a
+  suitable activity, compared with the game-first home. No clinical claims.
+
+
 Updated 2026-10-18 (senior-first R0/R1 continuation). Scope: US English, local-first Golden Moments 1.3.0 candidate.
 
 | Deliverable | Status |

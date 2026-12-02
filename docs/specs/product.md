@@ -12,6 +12,20 @@ The job is **find something comfortable to enjoy**, not improve a test score. Pa
 
 The complete proposed feature plan is [senior-first](senior-first/README.md), with an indexed [catalog](senior-first/feature-catalog.json), [delivery sequence](senior-first/roadmap.md), acceptance tests and [evidence](senior-first/research.md). Number-one choice is an ambition to test through preference and dependable use, not a market/medical claim.
 
+## Activity-first mobile direction (2026-12-02)
+
+Home's dominant action is **Find an activity**, not picture matching. A short
+editorial selection of existing canonical offline cards offers drawing, singing,
+making a greeting card and watching birds. Each opens the full instructions,
+materials, safety and permission to stop. The complete situational finder remains
+one further tap away. These are suggestions, not individualized advice.
+
+Picture matching remains a secondary one-tap activity; family photos, looking
+together, stored packs, comfort settings and optional pilot games remain intact.
+Do not change IDs, permissions, storage, release metadata or experiment gates for
+this navigation change. Do not claim the English card content is translated.
+The existing starter-game acceptance checks still apply when the game is chosen.
+
 ## Existing core promises
 
 Keep these stable story IDs for compatibility with earlier specifications:

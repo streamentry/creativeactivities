@@ -169,7 +169,7 @@ void main() {
     // Still exactly one filled action, visible without scrolling.
     expect(find.byType(FilledButton), findsOneWidget);
     expect(
-      find.widgetWithText(FilledButton, 'Start a gentle game').hitTestable(),
+      find.widgetWithText(FilledButton, 'Find an activity').hitTestable(),
       findsOneWidget,
     );
     handle.dispose();

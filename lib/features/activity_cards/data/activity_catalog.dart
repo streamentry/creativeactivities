@@ -24,6 +24,14 @@ class ActivityCatalog {
 
   List<FinderCard> get finderCards => [for (final c in cards) c.finderCard];
 
+  /// A short editorial selection, not a personalized recommendation.
+  /// The website remains the source of truth for instructions and safety.
+  /// Missing cards are omitted rather than inventing replacements.
+  List<ActivityCard> get quickStarts => [
+    for (final id in ['ca-0006', 'ca-0013', 'ca-0021', 'ca-0052'])
+      if (byId(id) case final ActivityCard card) card,
+  ];
+
   ActivityCard? byId(String id) {
     for (final card in cards) {
       if (card.id == id) return card;
