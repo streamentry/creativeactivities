@@ -15,7 +15,7 @@ or family member; the participant's comfort, choice, and dignity matter more
 than completion, engagement, or a score. The first wedge is family-led creative
 activities with older adults, including dementia; other audiences need evidence.
 
-- Store name (maintainer decision 2026-12-04): **Art Projects & Activities**, subtitle **Simple Crafts & Photo Games**, device label **Creative Activities** (was **Creative Activities Together**). Subtitle becomes **Easy Crafts for Seniors** once offline craft guides ship; website tagline **Make something together** ([US ASO](docs/strategy/us-aso.md)).
+- Store name (maintainer decision 2026-12-04): **Art Projects & Activities**, subtitle **Easy Crafts for Seniors** from 1.11.0 (maintainer decision 2026-12-04: the 56 bundled activity cards count as the offline craft guides; was **Simple Crafts & Photo Games**), device label **Creative Activities** (was **Creative Activities Together**); website tagline **Make something together** ([US ASO](docs/strategy/us-aso.md)).
 - Use the [v2 keyword export](docs/strategy/art-therapy-keywords-v2.csv) as the primary SEO naming evidence; measure App Store demand separately; keep shared photo play.
 - First screenshot: **Simple Dementia Activities** (kept until tested).
 - Target: 10,000 cumulative first-time installs worldwide in 12 months (was

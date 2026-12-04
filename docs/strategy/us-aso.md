@@ -11,7 +11,7 @@ Positioning: **a simple shared activity, not a memory test**. Product constraint
 ## Current metadata draft
 
 - Name: `Art Projects & Activities` (25 characters; chosen 2026-12-04, was `Creative Activities Together`).
-- Subtitle: `Simple Crafts & Photo Games` (27 characters).
+- Subtitle: `Easy Crafts for Seniors` (23 characters, from 1.11.0; was `Simple Crafts & Photo Games`).
 - Device label: `Creative Activities`.
 - Former listing (as Golden Moments, before the 2026-11-13 rename): `Dementia Games: Golden Moments` / `Alzheimer's Photo Activities`.
 - First screenshot: `Simple Dementia Activities` / `Gentle photo games to enjoy together.`
@@ -19,7 +19,9 @@ Positioning: **a simple shared activity, not a memory test**. Product constraint
 
 The name says what the product is (creative activities done together), and the subtitle adds what you actually do rather than repeating the name. Neither guarantees extra ranking weight.
 
-**Open decision (2026-11-14):** the 1.10.0 app has picture matching, shared photo viewing and on-screen daily moments, but no craft, drawing or collage feature; the craft activity cards are on the website. App Store guideline 2.3.7 asks that metadata describe the app. The keywords therefore drop `art,drawing,collage` for `matching,pictures`. The subtitle still says "Simple Crafts": before submission, either change it (for example `Photo Games & Activity Ideas`, 28 characters) or ship activity cards in the app. The home-screen label is Creative Activities; changing store copy does not justify changing bundle identifiers.
+**Resolved (2026-12-04):** 1.11.0 bundles 56 activity cards (crafts, drawing and painting, music, nature) under Find an activity, so the craft subtitle and the `drawing` keyword describe the app. The note below is kept as the record.
+
+**Open decision (2026-11-14, superseded):** the 1.10.0 app has picture matching, shared photo viewing and on-screen daily moments, but no craft, drawing or collage feature; the craft activity cards are on the website. App Store guideline 2.3.7 asks that metadata describe the app. The keywords therefore drop `art,drawing,collage` for `matching,pictures`. The subtitle still says "Simple Crafts": before submission, either change it (for example `Photo Games & Activity Ideas`, 28 characters) or ship activity cards in the app. The home-screen label is Creative Activities; changing store copy does not justify changing bundle identifiers.
 
 ## Keyword priorities
 
@@ -56,7 +58,8 @@ This file does not decide the app name. Any app-name change must describe the sh
 The maintainer chose **Art Projects & Activities** (25 characters) as the App
 Store name, effective in the canonical metadata from 2026-12-04, and
 **Easy Crafts for Seniors** (23 characters) as the subtitle once the app ships
-offline craft guides; until then the subtitle stays `Simple Crafts & Photo Games`. Keep **Make something together**
+offline craft guides. The maintainer decided on 2026-12-04 that the 56 activity
+cards bundled since APP-001 are those guides, so 1.11.0 carries the subtitle. Keep **Make something together**
 as the website tagline. Current metadata draft above is the canonical copy.
 
 What applies where (2026-12-04):
@@ -79,11 +82,13 @@ What applies where (2026-12-04):
   dropped. US search evidence does not establish demand in other languages:
   a native reviewer confirms each name per
   [the language plan](../plan/detail.md#a5-distribution-per-language).
-- **Subtitle switch for the craft release:** when the offline craft guides ship,
-  set the subtitle to `Easy Crafts for Seniors` and drop `seniors` from the
-  keywords in the same change (`scripts/release_metadata.py` rejects a keyword
-  that repeats a name or subtitle word), then regenerate the exports. Translate
-  the new subtitle into the 64 listings in the same release.
+- **Craft subtitle (1.11.0):** `Easy Crafts for Seniors`, with `seniors`
+  dropped from the keywords (`scripts/release_metadata.py` rejects a keyword
+  that repeats a name or subtitle word) and `drawing` added back now that the
+  app has drawing and painting guides. The 64 listings carry a machine
+  translation of the subtitle; keywords their subtitle now repeats were
+  dropped. The description gained an "Easy crafts and activities" section in
+  English; the translated descriptions still describe only matching and photos.
 
 The title leads with the intact phrase “art projects.” The word “activities”
 also describes the photo and other shared activities the app offers. Compared

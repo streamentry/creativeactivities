@@ -157,7 +157,7 @@ This script:
 
 1. **App Information**
    - App Name: "Art Projects & Activities"
-   - Subtitle: "Simple Crafts & Photo Games"
+   - Subtitle: "Easy Crafts for Seniors"
    - Description, keywords and promotional text: copy from [metadata/app-store.en-US.json](../metadata/app-store.en-US.json) (exports in `metadata/en-US`); do not write new copy here
    - Support URL: Your website/support page
    - Privacy Policy URL: Required
