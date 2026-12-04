@@ -26,6 +26,7 @@
    "requires": [
     "gentle_matching"
    ],
+   "raw": "01",
    "files": {
     "iphone": "assets/screenshots/en-US/iphone/01.jpg",
     "ipad": "assets/screenshots/en-US/ipad/01.jpg"
@@ -33,13 +34,13 @@
   },
   {
    "order": 2,
-   "headline": "Play With Your Family Photos",
-   "supporting_text": "Choose photos already on your device.",
-   "capture": "Real imported-photo game with licensed or consented demonstration photos.",
+   "headline": "Easy Crafts to Make Together",
+   "supporting_text": "Pick a craft that fits your time and table.",
+   "capture": "Real Find an activity page, narrowed to Making and crafts, scrolled to the activities that fit.",
    "requires": [
-    "family_photos",
-    "gentle_matching"
+    "activity_cards"
    ],
+   "raw": "07",
    "files": {
     "iphone": "assets/screenshots/en-US/iphone/02.jpg",
     "ipad": "assets/screenshots/en-US/ipad/02.jpg"
@@ -47,12 +48,13 @@
   },
   {
    "order": 3,
-   "headline": "No Timers. No Rush.",
-   "supporting_text": "Enjoy each gentle game at your own pace.",
-   "capture": "Gentle mode without clock or score, not legacy gameplay.",
+   "headline": "Step-by-Step Craft Cards",
+   "supporting_text": "Supplies and steps on every card.",
+   "capture": "Real activity card (Make a greeting card) with its materials list.",
    "requires": [
-    "gentle_matching"
+    "activity_cards"
    ],
+   "raw": "08",
    "files": {
     "iphone": "assets/screenshots/en-US/iphone/03.jpg",
     "ipad": "assets/screenshots/en-US/ipad/03.jpg"
@@ -60,13 +62,14 @@
   },
   {
    "order": 4,
-   "headline": "Big Pictures. Easy Taps.",
-   "supporting_text": "A clear layout for simple play.",
-   "capture": "Real large-picture viewer with synthetic demonstration content, not invented UI.",
+   "headline": "Play With Your Family Photos",
+   "supporting_text": "Choose photos already on your device.",
+   "capture": "Real imported-photo game with licensed or consented demonstration photos.",
    "requires": [
-    "accessible_layout",
-    "photo_viewer"
+    "family_photos",
+    "gentle_matching"
    ],
+   "raw": "02",
    "files": {
     "iphone": "assets/screenshots/en-US/iphone/04.jpg",
     "ipad": "assets/screenshots/en-US/ipad/04.jpg"
@@ -74,12 +77,13 @@
   },
   {
    "order": 5,
-   "headline": "Choose Your Comfort Level",
-   "supporting_text": "Adjust the number of tiles.",
-   "capture": "Actual supported 4/6/8/12 tile choices.",
+   "headline": "No Timers. No Rush.",
+   "supporting_text": "Enjoy each gentle game at your own pace.",
+   "capture": "Gentle mode without clock or score, not legacy gameplay.",
    "requires": [
     "gentle_matching"
    ],
+   "raw": "03",
    "files": {
     "iphone": "assets/screenshots/en-US/iphone/05.jpg",
     "ipad": "assets/screenshots/en-US/ipad/05.jpg"
@@ -87,15 +91,45 @@
   },
   {
    "order": 6,
+   "headline": "Big Pictures. Easy Taps.",
+   "supporting_text": "A clear layout for simple play.",
+   "capture": "Real large-picture viewer with synthetic demonstration content, not invented UI.",
+   "requires": [
+    "accessible_layout",
+    "photo_viewer"
+   ],
+   "raw": "04",
+   "files": {
+    "iphone": "assets/screenshots/en-US/iphone/06.jpg",
+    "ipad": "assets/screenshots/en-US/ipad/06.jpg"
+   }
+  },
+  {
+   "order": 7,
+   "headline": "Choose Your Comfort Level",
+   "supporting_text": "Adjust the number of tiles.",
+   "capture": "Actual supported 4/6/8/12 tile choices.",
+   "requires": [
+    "gentle_matching"
+   ],
+   "raw": "05",
+   "files": {
+    "iphone": "assets/screenshots/en-US/iphone/07.jpg",
+    "ipad": "assets/screenshots/en-US/ipad/07.jpg"
+   }
+  },
+  {
+   "order": 8,
    "headline": "Eight Included Picture Packs",
    "supporting_text": "Open the picture library and choose a pack.",
    "capture": "Actual included picture-pack library; no remote download or airplane-mode simulation.",
    "requires": [
     "bundled_catalog"
    ],
+   "raw": "06",
    "files": {
-    "iphone": "assets/screenshots/en-US/iphone/06.jpg",
-    "ipad": "assets/screenshots/en-US/ipad/06.jpg"
+    "iphone": "assets/screenshots/en-US/iphone/08.jpg",
+    "ipad": "assets/screenshots/en-US/ipad/08.jpg"
    }
   }
  ],

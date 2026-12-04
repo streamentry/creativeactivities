@@ -1,8 +1,12 @@
 # Image generation prompts
 
-Mode: built-in `image_gen`; no CLI/API fallback.
+Mode: built-in image generation (Codex CLI `codex exec`, 2026-12-04 for the 1.11.0 backdrops).
 
-## Background
+## Backdrops (1.11.0)
+
+`art/backdrop-sage.png`, `art/backdrop-sun.png` and `art/backdrop-clay.png`. Shared brief: a premium, warm, top-down photograph of a calm craft table for an App Store screenshot background. Soft natural daylight, gentle shadows. Craft materials only along the bottom-left and bottom-right edges and corners: watercolor paper, colored pencils, a small ball of yarn, a paintbrush, folded paper, pressed leaves, a small paper garland. The top 60 percent and the whole centre must be calm, empty tabletop with no objects. Accents in deep green #24372F, sun yellow #F4CD76 and terracotta #BB6C4D. No text, letters, numbers, logos, people, hands, phones, screens or interface. No watermark. Tabletops: soft sage-green linen; pale warm butter-yellow (#FBE8B5) paper; light warm terracotta-blush (#F1D9CC) linen.
+
+## Parchment background (feature graphic)
 
 Recovered creative brief (the exact background prompt is not retained): portrait parchment and linen campaign backdrop, warm ivory and restrained antique-gold corners, generous clean center; no text, people or app UI.
 
