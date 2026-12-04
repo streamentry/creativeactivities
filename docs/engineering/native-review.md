@@ -60,8 +60,9 @@ matters most; do it first.
   say that only chosen photos are copied, on this device, and that the library
   is not scanned.
 - Store listing: `metadata/i18n/<language>.json` (name, subtitle, keywords,
-  descriptions). Check that the name and subtitle use the phrase a family would
-  type into a store search.
+  descriptions). The name translates the US store name recorded in `name_from`
+  (`Art Projects & Activities` from 2026-12-04). Check that the name and
+  subtitle use the phrase a family would type into a store search.
 
 **Tier 2: website**
 - Interface text, games and game instructions: `site/src/i18n/ui/<code>.json`,

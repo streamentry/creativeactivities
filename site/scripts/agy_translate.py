@@ -60,7 +60,7 @@ Rules:
 - Say the local equivalent of "people living with dementia" / "the person you care for". Never "patients", "sufferers", "demented", or baby talk. Use the polite-but-warm adult form of address.
 - Never claim or imply any activity treats, slows, prevents, cures or "trains" anything. Keep every hedge ("may", "linked with").
 - Write numbers of 1,000 and over with this language's own thousands separator (German 1.972, French 1 972, English 1,972); never change the digits.
-- Keep EXACTLY: {placeholders} such as {name}, HTML tags and every href/URL, markdown link targets, the brand "Creative Activities", and the store name "Dementia Games: Creative Activities". Keep every number as the same digits, in the same quantity: never spell a number out as a word, never drop or add one (phone numbers, years, counts, minutes).
+- Keep EXACTLY: {placeholders} such as {name}, HTML tags and every href/URL, markdown link targets, the brand "Creative Activities", and the store name "Art Projects & Activities". Keep every number as the same digits, in the same quantity: never spell a number out as a word, never drop or add one (phone numbers, years, counts, minutes).
 - Use the language's own punctuation and quotation marks. No emoji, no exclamation-mark praise, no ALL CAPS.
 - Never add an emergency number or clinical detail that the English source does not provide. Localize a number only when the source explicitly gives one; if it asks readers to contact local urgent care or services without a number, keep it number-free. Keep cited source titles, publishers and URLs unchanged.
 """

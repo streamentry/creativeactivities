@@ -59,6 +59,32 @@ Store name, effective in the canonical metadata from 2026-12-04, and
 offline craft guides; until then the subtitle stays `Simple Crafts & Photo Games`. Keep **Make something together**
 as the website tagline. Current metadata draft above is the canonical copy.
 
+What applies where (2026-12-04):
+
+- **US listing, both stores:** name `Art Projects & Activities` in
+  `metadata/app-store.en-US.json` and `metadata/google-play.en-US.json`; the
+  live listings keep the older name until an approved submission.
+- **Website:** the app is named `Art Projects & Activities` in app facts, FAQ,
+  structured data and `llms.txt` (`site/src/lib/app.ts`, checked against the
+  canonical metadata by `site/src/lib/app-store-name.test.ts`). The site brand
+  stays **Creative Activities** with the tagline **Make something together**.
+- **Device label:** `Creative Activities`; identifiers unchanged.
+- **Localized listings** (`metadata/i18n/*.json`, 64 languages): each name is
+  a machine translation of `Art Projects & Activities`, marked unreviewed,
+  with the source name in `name_from`. `scripts/store_locales.py` rejects a file whose `name_from` is
+  not the current US name, so a future rename cannot leave listings behind.
+  The earlier `Creative Activities` and `Dementia: Creative Activities` names
+  are gone. Where the dementia word was only in the old name, it returned to
+  the keywords; where the new name already says “art”, that keyword was
+  dropped. US search evidence does not establish demand in other languages:
+  a native reviewer confirms each name per
+  [the language plan](../plan/detail.md#a5-distribution-per-language).
+- **Subtitle switch for the craft release:** when the offline craft guides ship,
+  set the subtitle to `Easy Crafts for Seniors` and drop `seniors` from the
+  keywords in the same change (`scripts/release_metadata.py` rejects a keyword
+  that repeats a name or subtitle word), then regenerate the exports. Translate
+  the new subtitle into the 64 listings in the same release.
+
 The title leads with the intact phrase “art projects.” The word “activities”
 also describes the photo and other shared activities the app offers. Compared
 with “Art Projects Together,” the chosen title gives more space to describing

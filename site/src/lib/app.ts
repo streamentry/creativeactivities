@@ -8,8 +8,10 @@ import { fill, ui } from '../i18n/ui';
  * dictionary) so the app page, structured data, llms.txt and game pages say
  * the same thing in every language. Keep them in step with
  * metadata/app-store.en-US.json and only describe released features.
+ * STORE_NAME is the US store listing name (maintainer decision 2026-12-04);
+ * app-store-name.test.ts keeps it equal to the canonical metadata.
  */
-export const STORE_NAME = 'Dementia Games: Creative Activities';
+export const STORE_NAME = 'Art Projects & Activities';
 
 export interface AppFacts {
   storeName: string;

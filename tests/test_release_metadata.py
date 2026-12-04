@@ -19,6 +19,21 @@ class MetadataTests(unittest.TestCase):
         self.assertEqual(len(self.data['name']), 25)
         self.assertEqual(len(self.data['subtitle']), 27)
 
+    def test_naming_direction(self):
+        # Maintainer decision 2026-12-04: name now, craft subtitle later.
+        self.assertEqual(self.data['name'], 'Art Projects & Activities')
+        google = json.loads((ROOT / 'metadata/google-play.en-US.json').read_text())
+        self.assertEqual(google['name'], self.data['name'])
+
+    def test_craft_release_subtitle_needs_seniors_keyword_dropped(self):
+        # Easy Crafts for Seniors replaces the subtitle once craft guides ship;
+        # the keyword "seniors" must go in the same change.
+        self.data['subtitle'] = 'Easy Crafts for Seniors'
+        self.assertTrue(any('repeats' in e for e in module.validate(self.data, self.status)))
+        self.data['keywords'] = ','.join(
+            k for k in self.data['keywords'].split(',') if k != 'seniors')
+        self.assertEqual(module.validate(self.data, self.status), [])
+
     def test_title_limit(self):
         self.data['name'] = 'x' * 31
         self.assertTrue(module.validate(self.data, self.status))
