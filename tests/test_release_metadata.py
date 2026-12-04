@@ -34,6 +34,14 @@ class MetadataTests(unittest.TestCase):
         self.data['keywords'] = self.data['keywords'].replace('pictures', 'seniors')
         self.assertTrue(any('repeats' in e for e in module.validate(self.data, self.status)))
 
+    def test_screenshot_count_and_order(self):
+        shots = self.data['screenshots']
+        self.assertTrue(6 <= len(shots) <= 10)
+        self.data['screenshots'] = shots[:5]
+        self.assertTrue(any('six to ten' in e for e in module.validate(self.data, self.status)))
+        self.data['screenshots'] = shots + [dict(shots[0], order=len(shots) + 1)] * (11 - len(shots))
+        self.assertTrue(any('six to ten' in e for e in module.validate(self.data, self.status)))
+
     def test_title_limit(self):
         self.data['name'] = 'x' * 31
         self.assertTrue(module.validate(self.data, self.status))

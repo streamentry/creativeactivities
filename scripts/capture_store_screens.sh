@@ -12,7 +12,7 @@ case "${1:-}" in iphone|ipad) device=$1 ;; *) echo 'Usage: capture_store_screens
 simulator=${2:?Supply the booted simulator ID}
 root=$(CDPATH= cd -- "$(dirname -- "$0")/.." && pwd)
 out="$root/assets/screenshots/en-US/raw/$device"
-for frame in 01 02 03 04 05 06; do
+for frame in 01 02 03 04 05 06 07 08; do
   if [ -e "$out/$frame.png" ]; then echo "Refusing to overwrite $out/$frame.png" >&2; exit 1; fi
 done
 mkdir -p "$out"
@@ -46,8 +46,8 @@ while kill -0 "$test_pid" 2>/dev/null; do
 done
 wait "$test_pid"
 
-for frame in 01 02 03 04 05 06; do
+for frame in 01 02 03 04 05 06 07 08; do
   cp "$work/$frame.png" "$out/$frame.png"
 done
 rm -rf "$work"
-printf 'Saved six frames in %s. Review each before using it in store assets.\n' "$out"
+printf 'Saved eight frames in %s. Review each before using it in store assets.\n' "$out"
