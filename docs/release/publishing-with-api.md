@@ -48,7 +48,7 @@ If a path above has moved, search the key backup folders before asking.
 1. `xcrun altool --validate-app` then `--upload-app -f <ipa> -t ios --apiKey <KEY_ID> --apiIssuer <ISSUER>`.
 2. Wait until the build is `VALID` (`GET /v1/builds?filter[app]=<appId>&filter[version]=<build>`).
    The app id is in `scripts/store_downloads.py` notes and the earlier release records.
-3. `POST /v1/appStoreVersions` (versionString, platform IOS, `releaseType` AUTOMATIC),
+3. `POST /v1/appStoreVersions` (versionString, platform IOS, `releaseType` `AFTER_APPROVAL`: approved versions go live automatically, maintainer decision 2026-12-04),
    attach the build (`PATCH .../relationships/build`).
 4. Set `whatsNew` (and `promotionalText`) on **every** `appStoreVersionLocalizations`
    entry: a new version copies description and keywords but not these.

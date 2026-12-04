@@ -1,10 +1,11 @@
 # Release 1.11.0 (17): craft subtitle and offline activity guides
 
 **State (2026-12-04, read back through both APIs):** App Store version 1.11.0
-`WAITING_FOR_REVIEW`, release type MANUAL (as 1.10.0). Google Play production
+`WAITING_FOR_REVIEW`, release type `AFTER_APPROVAL` (created MANUAL as 1.10.0, switched
+the same day on the maintainer's instruction). Google Play production
 release 1.11.0 (17) `completed`; committing the edit sends it to Google's
-review. Neither store shows 1.11.0 to the public until review passes, and the
-App Store also waits for a manual release.
+review. Neither store shows 1.11.0 to the public until review passes; both then
+release it automatically.
 
 ## Decisions (maintainer, 2026-12-04)
 
@@ -59,8 +60,8 @@ App Store also waits for a manual release.
 
 ## Open
 
-- Apple and Google review results; after Apple approval, release 1.11.0
-  manually (or switch it to release after approval).
+- Apple and Google review results; each store releases 1.11.0 automatically on
+  approval. Read both back afterwards.
 - The translated store names and subtitles, and the translated descriptions
   that do not mention the activity guides, are unreviewed machine translations.
 - Activity card text is English only in every app language.
