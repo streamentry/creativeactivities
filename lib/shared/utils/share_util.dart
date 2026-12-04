@@ -6,9 +6,11 @@ const playStoreUrl =
     'https://play.google.com/store/apps/details'
     '?id=com.mindfulness.creative_activities';
 
-/// App Store id of the published listing, the App Store listing (name set in metadata/app-store.en-US.json)
-/// (checked on apps.apple.com on 2026-10-30).
-const appStoreId = '6749312459';
+/// App Store id of this app (bundle com.mindfulness.creativeactivities),
+/// checked on apps.apple.com on 2026-12-04. The listing name is set in
+/// metadata/app-store.en-US.json; the link uses only the id, so a rename
+/// does not break it.
+const appStoreId = '6834212782';
 
 /// App Store listing, without tracking parameters.
 const appStoreUrl = 'https://apps.apple.com/app/id$appStoreId';

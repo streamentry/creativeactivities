@@ -21,7 +21,7 @@ void main() {
   });
 
   test('the App Store link is the published listing, without tracking', () {
-    expect(appStoreUrl, 'https://apps.apple.com/app/id6749312459');
+    expect(appStoreUrl, 'https://apps.apple.com/app/id6834212782');
     expect(appStoreUrl, isNot(contains('?')));
   });
 }

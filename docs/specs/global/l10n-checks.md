@@ -98,7 +98,6 @@ Activity cards: 0 translated (folder not present). The card check is ready and t
 | `site/src/pages/{app-privacy,privacy-choices,safety,support,terms}.astro`: mailto subject lines | 7 | English source, user-facing | **Fixed**: `Golden%20Moments` changed to `Creative%20Activities`. |
 | `docs/store-description/*.md` (17 files) | 17 | record | None: each says the old name was used before the 2026-11-13 rename. |
 | `site/redirect-www/*`, `site/redirect-www-creative/wrangler.jsonc`, `site/wrangler.jsonc` | 5 | redirect | None: needed while the old domain redirects or serves a site. |
-| `site/src/lib/site.ts` (App Store link path `dementia-games-golden-moments/id6749312459`) | 1 | store-url | None: Apple resolves the link by app ID. |
 | `site/src/content/guides-i18n/{an,co,cu,ee,es,fi,fr,id,it,jv,ms,nl,tw,uk}/activities/...` | 14 | native-review | None. Each summary shows the old name split across a line break. A translated product name needs a native reviewer. |
 | `site/src/i18n/ui/ff.json` (Fula default image alt text) | 1 | native-review | None. Reversed order: "Moments Golden". |
 

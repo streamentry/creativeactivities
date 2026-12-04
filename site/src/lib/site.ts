@@ -8,10 +8,10 @@ export const SITE = {
   description:
     'Free creative activities and gentle picture games for older adults and people living with dementia. Start in a minute, adapt as you go, print a card.',
   locale: 'en_US',
-  /** Live US listing, read back from App Store Connect on 2026-10-21. */
-  appStoreUrl: 'https://apps.apple.com/us/app/dementia-games-golden-moments/id6749312459',
-  /** Production listing for the Android package com.mindfulness.golden_moments. */
-  playStoreUrl: 'https://play.google.com/store/apps/details?id=com.mindfulness.golden_moments',
+  /** US listing of this app (App Store id 6834212782, bundle com.mindfulness.creativeactivities), checked live on 2026-12-04. Apple resolves the link by id, so it survives a store-name change. */
+  appStoreUrl: 'https://apps.apple.com/us/app/creative-activities-together/id6834212782',
+  /** Production listing for the Android package com.mindfulness.creative_activities, checked live on 2026-12-04. */
+  playStoreUrl: 'https://play.google.com/store/apps/details?id=com.mindfulness.creative_activities',
   /** Public contact for the website, chosen by the maintainer on 2026-10-25. */
   supportEmail: 'web@creativeactivities.org',
   /** Google Analytics 4 web stream, added by the maintainer on 2026-10-25. */

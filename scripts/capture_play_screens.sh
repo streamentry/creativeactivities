@@ -12,7 +12,7 @@ set -eu
 serial=${1:?Supply the running emulator serial, for example emulator-5554}
 root=$(CDPATH= cd -- "$(dirname -- "$0")/.." && pwd)
 out="$root/assets/screenshots/en-US/raw/android"
-for frame in 01 02 03 04 05 06; do
+for frame in 01 02 03 04 05 06 07 08; do
   if [ -e "$out/$frame.png" ]; then echo "Refusing to overwrite $out/$frame.png" >&2; exit 1; fi
 done
 mkdir -p "$out"
@@ -65,4 +65,4 @@ demo exit
 # Flutter uninstalls the test app afterwards, which removes the folder too.
 app rm -rf "$work" 2>/dev/null || true
 [ "$status" -eq 0 ] || exit "$status"
-printf 'Saved six frames in %s. Review each before using it in store assets.\n' "$out"
+printf 'Saved eight frames in %s. Review each before using it in store assets.\n' "$out"

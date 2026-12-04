@@ -120,13 +120,6 @@ export const BRAND_ALLOWLIST: AllowedHits[] = [
     reason: STORE_HISTORY,
   })),
   {
-    file: 'site/src/lib/site.ts',
-    hits: 1,
-    kind: 'store-url',
-    reason:
-      'App Store link path keeps the listing slug from the old name. Apple resolves the link by app ID (id6749312459), and the canonical listing name is now Art Projects & Activities (2026-12-04); the live listing keeps the older name until the next approved submission. A maintainer should confirm the live listing name.',
-  },
-  {
     file: 'site/redirect-www/index.js',
     hits: 1,
     kind: 'redirect',

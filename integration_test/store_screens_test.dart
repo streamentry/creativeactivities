@@ -82,6 +82,23 @@ void main() {
       await tapHomeMenuItem(tester, 'Explore the picture-pack library');
       await waitFor(tester, find.text('Suggested packs'));
       await _hostCapture(tester, '06');
+      await tapOn(tester, find.byTooltip('Back'));
+      await waitFor(tester, startGentleGame);
+
+      // 7. Find an activity, narrowed to making and crafts, scrolled to the
+      // activities that fit.
+      await tapHomeMenuItem(tester, 'Find an activity');
+      await tapOn(tester, find.text('Making and crafts'));
+      final fits = find.text('Activities that fit');
+      await reveal(tester, fits);
+      await Scrollable.ensureVisible(tester.element(fits));
+      await settle(tester);
+      await _hostCapture(tester, '07');
+
+      // 8. One craft card: what you need and the steps.
+      await tapOn(tester, find.text('Make a greeting card'));
+      await waitFor(tester, find.text('What to do'));
+      await _hostCapture(tester, '08');
     } finally {
       WidgetsApp.debugAllowBannerOverride = true;
       await resetAppStorage();

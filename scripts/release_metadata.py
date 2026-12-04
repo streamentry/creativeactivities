@@ -53,8 +53,10 @@ def validate(data, status, release=False, root=ROOT):
                    'keep your mind sharp', 'reduces agitation']:
         if phrase in copy:
             errors.append(f'unsupported promotional claim: {phrase}')
-    if [s.get('order') for s in screenshots] != list(range(1, 7)):
-        errors.append('screenshots: six uniquely ordered entries required')
+    # Apple shows up to ten screenshots per device; the listing keeps at least six.
+    if not 6 <= len(screenshots) <= 10 or \
+            [s.get('order') for s in screenshots] != list(range(1, len(screenshots) + 1)):
+        errors.append('screenshots: six to ten uniquely ordered entries required')
     features = status.get('features', {})
     for screen in screenshots:
         if not screen.get('headline') or not screen.get('capture'):
