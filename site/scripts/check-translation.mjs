@@ -16,6 +16,11 @@ const PLACEHOLDER = /\{\w+(?:\|\w+)?\}/g;
 const PLURAL_FORMS = new Set(['zero', 'one', 'two', 'few', 'many', 'other']);
 const isPlural = (o) => o && typeof o === 'object' && !Array.isArray(o) && 'other' in o && Object.keys(o).every((k) => PLURAL_FORMS.has(k));
 const isContent = (path) => path.startsWith('.content');
+// Whole sections a language may leave out until they are translated; the page falls back to English for them
+// (ui() in src/i18n/ui.ts merges over English). A section that is present is checked in full. Remove an entry
+// once every language has it.
+const OPTIONAL_SECTIONS = new Set(['.activity']);
+const skipped = [];
 const TAG = /<\/?[a-z][a-z0-9]*/gi;
 const HREF = /href="[^"]*"/g;
 
@@ -53,7 +58,8 @@ function walk(a, b, path) {
     for (const key of Object.keys(a)) {
       if (key.startsWith('_')) continue;
       if (!(key in b)) {
-        if (!isContent(`${path}.${key}`)) errors.push(`${path}.${key}: missing`);
+        if (OPTIONAL_SECTIONS.has(`${path}.${key}`)) skipped.push(`${path}.${key}`);
+        else if (!isContent(`${path}.${key}`)) errors.push(`${path}.${key}: missing`);
       }
       else walk(a[key], b[key], `${path}.${key}`);
     }
@@ -66,4 +72,4 @@ if (errors.length) {
   console.error(`${errors.length} problems in ${dstPath}`);
   process.exit(1);
 }
-console.log(`${dstPath}: OK`);
+console.log(`${dstPath}: OK${skipped.length ? ` (not yet translated, English is used: ${skipped.join(', ')})` : ''}`);

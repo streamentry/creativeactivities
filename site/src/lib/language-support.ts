@@ -21,6 +21,10 @@ export interface LanguageRow {
   missingGames: readonly string[];
   /** Guides translated into this language. */
   guides: number;
+  /** Activity cards translated into this language (omitted where not counted). */
+  cards?: number;
+  /** Activity hubs translated into this language (omitted where not counted). */
+  hubs?: number;
 }
 
 export interface LanguageSupport {
@@ -29,6 +33,9 @@ export interface LanguageSupport {
   rows: readonly LanguageRow[];
   totalGames: number;
   totalGuides: number;
+  /** Activity cards and hubs in English, the totals the per-language counts are shown against. */
+  totalCards?: number;
+  totalHubs?: number;
   /** English paths that exist in every language, such as `/games/`. */
   everyLanguagePaths: readonly string[];
   /** English paths that exist only in English, such as `/privacy/`. */
@@ -42,7 +49,12 @@ function plural(n: number, word: string): string {
 }
 
 /** One line per language, readable by people and parseable by machines. */
-export function languageRow(row: LanguageRow, totalGames: number, totalGuides: number): string {
+export function languageRow(
+  row: LanguageRow,
+  totalGames: number,
+  totalGuides: number,
+  totals: { cards?: number | undefined; hubs?: number | undefined } = {},
+): string {
   const games = totalGames - row.missingGames.length;
   const gameNote = row.missingGames.length ? ` (not ${row.missingGames.join(', ')})` : '';
   const status = row.code === DEFAULT ? 'original' : 'machine translated, not yet reviewed';
@@ -54,6 +66,8 @@ export function languageRow(row: LanguageRow, totalGames: number, totalGuides: n
     plural(row.pages, 'page'),
     `${games}/${totalGames} games${gameNote}`,
     `${row.guides}/${totalGuides} guides`,
+    ...(row.cards !== undefined && totals.cards !== undefined ? [`${row.cards}/${totals.cards} activity cards`] : []),
+    ...(row.hubs !== undefined && totals.hubs !== undefined ? [`${row.hubs}/${totals.hubs} activity hubs`] : []),
     `sitemap: ${row.sitemap}`,
   ].join(' · ');
 }
@@ -75,7 +89,7 @@ export function languageSection(s: LanguageSupport): string[] {
     '- English is the original. Every other language is a machine translation that has not yet been checked by a native speaker; each translated page says so and links to the English original.',
     `- URLs: English is at the root (${s.siteUrl}/games/). Other languages use a language prefix with the same English slug${example ? ` (${s.siteUrl}/${example.home.slice(s.siteUrl.length + 1)}games/)` : ''}.`,
     `- Every language is indexable, has its own sitemap (all listed in ${s.siteUrl}/sitemap.xml) and declares hreflang alternates for the others, with English as x-default.`,
-    `- In every language: ${s.everyLanguagePaths.join(', ')}, plus the game pages and translated guides.`,
+    `- In every language: ${s.everyLanguagePaths.join(', ')}, plus the game pages and translated guides. Activity cards and activity hubs are published in a language one by one, as each is translated (see the per-language counts); an untranslated card or hub exists only in English.`,
     `- English only, linked from every language: ${s.englishOnlyPaths.join(', ')}.`,
     `- Games: ${allGames} of ${s.rows.length} languages have all ${s.totalGames} games. A game is left out of a language rather than shown empty or invented (Word search needs an alphabet that suits a letter grid; Finish the saying needs genuine sayings in that language; Four together and Odd one out wait for a per-language review of their group names).`,
     `- Guides: ${allGuides} of ${s.rows.length} languages have all ${s.totalGuides} guides.`,
@@ -83,7 +97,7 @@ export function languageSection(s: LanguageSupport): string[] {
     '',
     '### Every language',
     '',
-    ...s.rows.map((r) => languageRow(r, s.totalGames, s.totalGuides)),
+    ...s.rows.map((r) => languageRow(r, s.totalGames, s.totalGuides, { cards: s.totalCards, hubs: s.totalHubs })),
     '',
   ];
 }

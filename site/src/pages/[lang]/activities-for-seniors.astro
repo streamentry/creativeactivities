@@ -1,0 +1,11 @@
+---
+import type { GetStaticPaths } from 'astro';
+import HubView from '../../views/HubView.astro';
+import { hubStaticPaths } from '../../i18n/activity-translations';
+
+// Built only in the languages this hub is translated into (src/content/hubs-i18n/<code>/activities-for-seniors.md).
+export const getStaticPaths = (() => hubStaticPaths('activities-for-seniors')) satisfies GetStaticPaths;
+
+const { lang } = Astro.props;
+---
+<HubView id="activities-for-seniors" lang={lang} />

@@ -11,19 +11,40 @@ import { breadcrumbs, faqPage, itemList } from '../lib/schema';
 import { resolveGuide } from '../i18n/guides';
 import { listedActivities } from '../lib/activities';
 import { PATHS, pathActivities } from '../data/paths';
+import { fill, templateParts, ui } from '../i18n/ui';
+import { localeInfo, localePath } from '../i18n/locales';
+import { findTranslatedHub, hubLanguages, translatedCards, translatedHubs } from '../i18n/activity-translations';
+import { isStale } from '../../scripts/translation-freshness-lib.mjs';
+import Icon from '../components/Icon.astro';
 
 interface Props {
   /** The hub's id, which is also its path: `/<id>/`. */
   id: string;
+  /** Language of the page; English unless the hub has a translation into it. */
+  lang?: string;
 }
+const { lang = 'en' } = Astro.props;
 const hub = await getEntry('hubs', Astro.props.id);
 if (!hub) throw new Error(`No hub content for ${Astro.props.id}`);
-const d = hub.data;
-const { Content } = await render(hub);
-const path = `/${hub.id}/`;
+const translated = lang === 'en' ? undefined : await findTranslatedHub(lang, hub.id);
+if (lang !== 'en' && !translated) throw new Error(`No ${lang} translation of hub ${hub.id}`);
+/** The hub as this page shows it: English, or the English facts with the translation's words. */
+const d = translated ? translated.data : hub.data;
+const t = ui(lang);
+const a = t.activity;
+const h = a.hub;
+const l = (p: string) => localePath(lang, p);
+const { Content } = await render(translated ? (translated.translation as NonNullable<typeof translated.translation>) : hub);
+const path = l(`/${hub.id}/`);
 const crumbs = [{ href: path, label: d.eyebrow }];
 const dateText = (date: Date) =>
-  date.toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC' });
+  date.toLocaleDateString(lang === 'en' ? 'en-US' : localeInfo(lang).bcp47, { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC' });
+const isoDay = (date: Date) => date.toISOString().slice(0, 10);
+const stale = translated !== undefined && translated.translation !== undefined && isStale(isoDay(translated.translation.data.translatedFrom), isoDay(hub.data.updated));
+const available = await hubLanguages(hub.id);
+const translatedCardsHere = new Map(
+  lang === 'en' ? [] : (await translatedCards()).filter((c) => c.lang === lang).map((c) => [c.id, c.data] as const),
+);
 
 const cards = await getCollection('activityCards');
 // A withdrawn card drops out of the hub (TSA-045); a missing slug is still an error.
@@ -41,12 +62,22 @@ const hubPaths = PATHS.filter((p) => {
   return ids.filter((id) => d.activities.includes(id)).length * 2 >= ids.length;
 });
 const allHubs = await getCollection('hubs');
-const related = d.related.map((id) => allHubs.find((h) => h.id === id)).filter((h) => h !== undefined);
+const hubsHere = new Map(lang === 'en' ? [] : (await translatedHubs()).filter((x) => x.lang === lang).map((x) => [x.id, x.data] as const));
+// A related hub with no translation stays an English page, named in English.
+const related = d.related
+  .map((id) => allHubs.find((x) => x.id === id))
+  .filter((x) => x !== undefined)
+  .map((x) => {
+    const there = hubsHere.get(x.id);
+    return lang === 'en' || there
+      ? { href: l(`/${x.id}/`), title: (there ?? x.data).title, lang }
+      : { href: `/${x.id}/`, title: x.data.title, lang: 'en' };
+  });
 const guides = (
   await Promise.all(
     d.guides.map(async (ref) => {
-      const guide = await resolveGuide('en', ref);
-      return guide ? { href: `/${guide.id}/`, title: guide.entry.data.title } : null;
+      const guide = await resolveGuide(lang, ref);
+      return guide ? { href: localePath(guide.lang, `/${guide.id}/`), title: guide.entry.data.title, lang: guide.lang } : null;
     }),
   )
 )
@@ -54,10 +85,13 @@ const guides = (
   .filter((g, i, all) => all.findIndex((x) => x.href === g.href) === i);
 
 const jsonLd = [
-  breadcrumbs(crumbs),
+  breadcrumbs(crumbs, lang),
   itemList(
     d.title,
-    activities.map((a) => ({ path: `/activity/${a.id}/`, name: a.data.name })),
+    activities.map((card) => {
+      const there = translatedCardsHere.get(card.id);
+      return lang === 'en' || there ? { path: l(`/activity/${card.id}/`), name: (there ?? card.data).name } : { path: `/activity/${card.id}/`, name: card.data.name };
+    }),
   ),
   faqPage(d.faq),
 ];
@@ -68,9 +102,24 @@ const jsonLd = [
   image="/og/activities.png"
   jsonLd={jsonLd}
   noindex={!d.indexable}
+  available={available}
 >
-  <Breadcrumbs items={crumbs} />
+  <Breadcrumbs items={crumbs} lang={lang} />
   <div class="container hub">
+    {
+      stale && (
+        <aside class="notice" aria-label={t.guide.staleAria} lang={t.guide.staleText === ui('en').guide.staleText ? 'en' : undefined} data-stale-translation>
+          <Icon name="info" />
+          <div>
+            <strong>{t.guide.staleTitle}</strong>
+            <p>
+              {t.guide.staleText}{' '}
+              <a href={`/${hub.id}/`} hreflang="en" lang="en">{t.guide.staleLink}</a>
+            </p>
+          </div>
+        </aside>
+      )
+    }
     <header class="page-head">
       <p class="eyebrow">{d.eyebrow}</p>
       <h1>{d.title}</h1>
@@ -78,33 +127,33 @@ const jsonLd = [
     </header>
 
     <section class="hub-choosing" aria-labelledby="choosing">
-      <h2 id="choosing">How we chose these</h2>
+      <h2 id="choosing">{h.howWeChose}</h2>
       <ul class="activity-list">
         {d.choosing.map((c) => <li>{c}</li>)}
       </ul>
     </section>
 
     <section aria-labelledby="hub-activities" class="reveal">
-      <h2 id="hub-activities">{activities.length} activities to start today</h2>
-      <p>Each one has a materials list, one action per step, easier versions and a card to print.</p>
+      <h2 id="hub-activities">{fill(h.count, { n: activities.length })}</h2>
+      <p>{h.eachHas}</p>
       <ul class="activity-grid bento-grid">
         {
           activities.map((a) => (
             <li>
-              <ActivityCard activity={a} variation={d.variation} />
+              <ActivityCard activity={a} variation={d.variation} lang={lang} translated={translatedCardsHere.get(a.id)} />
             </li>
           ))
         }
       </ul>
-      <p><a href="/activity/">Filter all activities by time, materials and setting</a></p>
+      <p><a href="/activity/" hreflang={lang === 'en' ? undefined : 'en'}>{h.filterAll}</a></p>
       {
         hubPaths.length > 0 && (
           <>
-            <p>A four-week plan that uses these activities:</p>
+            <p>{h.plan}</p>
             <ul class="activity-list">
               {hubPaths.map((p) => (
                 <li>
-                  <a href={`/paths/${p.id}/`}>{p.title}</a>
+                  <a href={`/paths/${p.id}/`} hreflang={lang === 'en' ? undefined : 'en'} lang={lang === 'en' ? undefined : 'en'}>{p.title}</a>
                 </li>
               ))}
             </ul>
@@ -115,11 +164,11 @@ const jsonLd = [
 
     <article class="prose hub-body reveal">
       <Content />
-      <Faq items={d.faq} title="Common questions" />
+      <Faq items={d.faq} title={h.commonQuestions} lang={lang} />
       {
         d.sources.length > 0 && (
           <section class="sources" aria-labelledby="sources">
-            <h2 id="sources">Sources</h2>
+            <h2 id="sources">{h.sources}</h2>
             <ol>
               {d.sources.map((s) => (
                 <li>
@@ -135,16 +184,16 @@ const jsonLd = [
     {
       (guides.length > 0 || related.length > 0) && (
         <nav class="hub-next reveal" aria-labelledby="hub-next">
-          <h2 id="hub-next">Keep reading</h2>
+          <h2 id="hub-next">{h.keepReading}</h2>
           <ul class="activity-list">
-            {related.map((h) => (
+            {related.map((r) => (
               <li>
-                <a href={`/${h.id}/`}>{h.data.title}</a>
+                <a href={r.href} hreflang={r.lang !== lang ? r.lang : undefined} lang={r.lang !== lang ? r.lang : undefined}>{r.title}</a>
               </li>
             ))}
             {guides.map((g) => (
               <li>
-                <a href={g.href}>{g.title}</a>
+                <a href={g.href} hreflang={g.lang !== lang ? g.lang : undefined} lang={g.lang !== lang ? g.lang : undefined}>{g.title}</a>
               </li>
             ))}
           </ul>
@@ -155,10 +204,20 @@ const jsonLd = [
     <footer class="activity-byline reveal">
       <p>
         {/* Explicit spaces: Astro drops the line breaks between text and tags. */}
-        By {d.author}. Not yet reviewed by an outside expert. Published{' '}
-        <time datetime={d.published.toISOString().slice(0, 10)}>{dateText(d.published)}</time>, updated{' '}
-        <time datetime={d.updated.toISOString().slice(0, 10)}>{dateText(d.updated)}</time>.{' '}
-        <a href="/editorial-policy/">How we write</a> · <a href="/corrections/">Report a mistake</a>
+        {templateParts(h.byline).map((part) =>
+          'slot' in part ? (
+            part.slot === 'author' ? (
+              d.author
+            ) : part.slot === 'published' ? (
+              <time datetime={isoDay(d.published)}>{dateText(d.published)}</time>
+            ) : (
+              <time datetime={isoDay(d.updated)}>{dateText(d.updated)}</time>
+            )
+          ) : (
+            part.text
+          ),
+        )}{' '}
+        <a href={l('/editorial-policy/')}>{a.howWeWrite}</a> · <a href="/corrections/">{h.reportMistake}</a>
       </p>
     </footer>
   </div>

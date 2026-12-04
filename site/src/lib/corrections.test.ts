@@ -1,6 +1,7 @@
 import { readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
 import { CORRECTIONS, CORRECTION_KINDS } from './corrections';
+import { ui } from '../i18n/ui';
 
 describe('corrections log (TSA-035)', () => {
   it('keeps entries newest first, with a valid date, page and kind', () => {
@@ -21,8 +22,10 @@ describe('corrections and boundary routes are linked (TSA-035, WEB-060)', () => 
   it('points every "Report a mistake" link at /corrections/, not /support/', () => {
     for (const view of ['views/HubView.astro']) {
       const text = read(view);
-      expect(text, view).toContain('href="/corrections/">Report a mistake');
-      expect(text, view).not.toContain('href="/support/">Report a mistake');
+      // The label comes from the UI dictionary (`activity.hub.reportMistake`), English "Report a mistake".
+      expect(text, view).toContain('href="/corrections/">{h.reportMistake}');
+      expect(ui('en').activity.hub.reportMistake).toBe('Report a mistake');
+      expect(text, view).not.toContain('href="/support/">{h.reportMistake}');
     }
     // Activity pages use "Suggest a correction" (COM-031), which also links /corrections/.
     expect(read('views/ActivityView.astro')).toContain('<SuggestCorrection');

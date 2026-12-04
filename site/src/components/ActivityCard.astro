@@ -1,28 +1,40 @@
 ---
 import type { CollectionEntry } from 'astro:content';
-import { TYPE_LABELS, VARIATION_LABELS, glance } from '../lib/activities';
+import { glance } from '../lib/activities';
+import { localePath } from '../i18n/locales';
+import { ui } from '../i18n/ui';
 
 interface Props {
   activity: CollectionEntry<'activityCards'>;
   /** Which variation to show at the foot of the card, if any. */
   variation?: string;
+  /** Language of the page the card sits on. */
+  lang?: string;
+  /** The card's translation into `lang`, when there is one; otherwise the English card is shown and linked. */
+  translated?: CollectionEntry<'activityCards'>['data'] | undefined;
 }
-const { activity, variation } = Astro.props;
-const d = activity.data;
+const { activity, variation, lang = 'en', translated } = Astro.props;
+const a = ui(lang).activity;
+// Without a translation the card keeps its English words and links to the English page.
+const inEnglish = lang !== 'en' && !translated;
+const d = translated ?? activity.data;
 const alt = variation ? d.variations.find((v) => v.kind === variation) : undefined;
+const href = inEnglish ? `/activity/${activity.id}/` : localePath(lang, `/activity/${activity.id}/`);
+const textLang = inEnglish ? 'en' : undefined;
+const variationLabels = (inEnglish ? ui('en').activity : a).variations;
 ---
-<a class="activity-card" href={`/activity/${activity.id}/`}>
-  <span class="activity-card__type">{TYPE_LABELS[d.type]}</span>
-  <span class="activity-card__name">{d.name}</span>
-  <span class="activity-card__summary">{d.summary}</span>
+<a class="activity-card" href={href} hreflang={inEnglish ? 'en' : undefined}>
+  <span class="activity-card__type">{a.types[d.type]}</span>
+  <span class="activity-card__name" lang={textLang}>{d.name}</span>
+  <span class="activity-card__summary" lang={textLang}>{d.summary}</span>
   <span class="activity-card__glance">
     {/* The space keeps facts apart for screen readers; flex hides it visually. */}
-    {glance(d).map((fact) => <><span class="activity-card__fact">{fact}</span>{' '}</>)}
+    {glance(activity.data, a).map((fact) => <><span class="activity-card__fact">{fact}</span>{' '}</>)}
   </span>
   {
     alt && (
-      <span class="activity-card__easier">
-        <strong>{VARIATION_LABELS[alt.kind]}:</strong> {alt.text}
+      <span class="activity-card__easier" lang={textLang}>
+        <strong>{variationLabels[alt.kind]}:</strong> {alt.text}
       </span>
     )
   }

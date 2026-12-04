@@ -6,6 +6,7 @@ import { PACKS } from '../data/packs';
 import { listedActivities } from './activities';
 import { gameLanguages } from '../i18n/games';
 import { allGuides } from '../i18n/guides';
+import { translatedCards, translatedHubs } from '../i18n/activity-translations';
 import { PUBLISHED } from '../i18n/ui';
 import type { SitemapEntry } from './sitemap';
 import { SITE } from './site';
@@ -33,19 +34,21 @@ const GAMES_LOCALIZED = Object.keys(import.meta.glob('../pages/\\[lang\\]/games/
 /** Every page on the site with the languages it exists in, sorted by path. */
 export async function sitemapEntries(): Promise<SitemapEntry[]> {
   const guides = await allGuides();
-  // Activity cards are English-first until a translation has cultural and safety review.
+  // Activity cards and hubs exist in English and in the languages that have a translation file for them.
   // Withdrawn cards are not listed (TSA-045); their pages are noindex.
   const activities = listedActivities(await getCollection('activityCards'));
   const hubs = await getCollection('hubs');
+  const cardLangs = (await translatedCards()).reduce((map, c) => map.set(c.id, [...(map.get(c.id) ?? ['en']), c.lang]), new Map<string, string[]>());
+  const hubLangs = (await translatedHubs()).reduce((map, h) => map.set(h.id, [...(map.get(h.id) ?? ['en']), h.lang]), new Map<string, string[]>());
   const entries: SitemapEntry[] = [
     ...STATIC_PAGES.map((path) => ({ path, lastmod: SITE.updated, langs: LOCALIZED.has(path) ? EVERY : ['en'] })),
     // Hubs are static pages too, but they carry their own edit date; later entries win below.
-    ...hubs.map((h) => ({ path: `/${h.id}/`, lastmod: h.data.updated.toISOString().slice(0, 10), langs: ['en'] })),
+    ...hubs.map((h) => ({ path: `/${h.id}/`, lastmod: h.data.updated.toISOString().slice(0, 10), langs: hubLangs.get(h.id) ?? ['en'] })),
     ...GAMES.map((g) => ({ path: `/games/${g.slug}/`, lastmod: SITE.updated, langs: GAMES_LOCALIZED ? gameLanguages(g.slug) : ['en'] })),
     ...activities.map((a) => ({
       path: `/activity/${a.id}/`,
       lastmod: a.data.updated.toISOString().slice(0, 10),
-      langs: ['en'],
+      langs: cardLangs.get(a.id) ?? ['en'],
     })),
     ...PACKS.map((p) => ({ path: `/activity/packs/${p.id}/`, lastmod: SITE.updated, langs: ['en'] })),
     // A retired section has no page in any language (its addresses redirect).
