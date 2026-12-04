@@ -147,6 +147,8 @@ export interface HowToInput {
   totalMinutes: number;
   supplies: readonly string[];
   steps: readonly string[];
+  /** BCP 47 tag of the page language; English pages keep `en-US`. */
+  lang?: string;
 }
 
 /** A hub's curated activities, in the order the page lists them. */
@@ -174,7 +176,7 @@ export function howTo(input: HowToInput): Node {
     totalTime: `PT${input.totalMinutes}M`,
     dateModified: input.updated.toISOString().slice(0, 10),
     datePublished: input.published.toISOString().slice(0, 10),
-    inLanguage: 'en-US',
+    inLanguage: input.lang ?? 'en-US',
     isAccessibleForFree: true,
     author: ORG_REF,
     publisher: ORG_REF,

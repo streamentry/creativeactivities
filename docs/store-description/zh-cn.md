@@ -1,4 +1,4 @@
-# Creative Activities Together: App Store listing (Chinese Simplified)
+# Art Projects & Activities: App Store listing (Chinese Simplified)
 
 The localized listing lives in [metadata/i18n/zh-Hans.json](../../metadata/i18n/zh-Hans.json), translated from the canonical US copy in [metadata/app-store.en-US.json](../../metadata/app-store.en-US.json). It is a machine translation marked unreviewed.
 

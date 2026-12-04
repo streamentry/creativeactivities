@@ -2,7 +2,7 @@
 
 The canonical candidate is [metadata/app-store.en-US.json](../../metadata/app-store.en-US.json). Copy-ready exports are under [metadata/en-US](../../metadata/en-US).
 
-Name: `Creative Activities Together` (28 characters).  
+Name: `Art Projects & Activities` (25 characters).  
 Subtitle: `Simple Crafts & Photo Games` (27 characters).  
 Device label: `Creative Activities`.
 

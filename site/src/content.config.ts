@@ -106,6 +106,7 @@ const guidesI18n = defineCollection({
 
 import { VARIATION_KINDS, activityCardSchema } from './lib/activity-schema';
 import { REVIEW_OWNER_ROLES } from './lib/review-owner';
+import { cardTranslationSchema, hubTranslationSchema } from './lib/activity-translation';
 
 export { ACTIVITY_GROUPS, ACTIVITY_SETTINGS, ACTIVITY_TYPES, VARIATION_KINDS } from './lib/activity-schema';
 
@@ -157,4 +158,19 @@ const hubs = defineCollection({
   }).refine((d) => d.indexable || (d.indexHold ?? '').length > 0, 'a noindex hub needs an indexHold reason'),
 });
 
-export const collections = { guides, guidesI18n, activityCards, hubs };
+/**
+ * Translated activity cards: `activity-cards-i18n/<language code>/<slug>.md`. A file holds only the words and
+ * `translatedFrom`; every fact comes from the English card (lib/activity-translation.ts).
+ */
+const activityCardsI18n = defineCollection({
+  loader: glob({ pattern: '*/*.md', base: './src/content/activity-cards-i18n' }),
+  schema: cardTranslationSchema,
+});
+
+/** Translated hubs: `hubs-i18n/<language code>/<hub id>.md`, where an occasion hub id is `occasions/<slug>`. */
+const hubsI18n = defineCollection({
+  loader: glob({ pattern: '**/*.md', base: './src/content/hubs-i18n' }),
+  schema: hubTranslationSchema,
+});
+
+export const collections = { guides, guidesI18n, activityCards, hubs, activityCardsI18n, hubsI18n };

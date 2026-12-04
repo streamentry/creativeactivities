@@ -1,6 +1,6 @@
 # iOS App Store Publishing Guide - Creative Activities
 
-This guide covers the complete process of publishing the Creative Activities Flutter app (store name "Creative Activities Together"; formerly Golden Moments, renamed 2026-11-13) to the iOS App Store from scratch, as well as how to update existing versions. The Dart package name `golden_moments` is unchanged. The app ships as a new App Store record: bundle `com.mindfulness.creativeactivities`, App Store Connect app id `6834212782` (see [the 1.10.0 record](release/new-apps-1.10.0-build14.md)). The former Golden Moments listing (`com.mindfulness.goldenmoments`) is a separate record and stays unchanged; do not reuse its bundle ID.
+This guide covers the complete process of publishing the Creative Activities Flutter app (store name "Art Projects & Activities" from 2026-12-04; was "Creative Activities Together" and, before 2026-11-13, Golden Moments) to the iOS App Store from scratch, as well as how to update existing versions. The Dart package name `golden_moments` is unchanged. The app ships as a new App Store record: bundle `com.mindfulness.creativeactivities`, App Store Connect app id `6834212782` (see [the 1.10.0 record](release/new-apps-1.10.0-build14.md)). The former Golden Moments listing (`com.mindfulness.goldenmoments`) is a separate record and stays unchanged; do not reuse its bundle ID.
 
 ## Quick Start for Clean iOS Build
 
@@ -60,7 +60,7 @@ This script:
 ### 2. App Store Connect Configuration
 
 1. **The app record already exists**
-   - App: "Creative Activities Together" (from [metadata/app-store.en-US.json](../metadata/app-store.en-US.json)), app id `6834212782`
+   - App: "Art Projects & Activities" (from [metadata/app-store.en-US.json](../metadata/app-store.en-US.json)), app id `6834212782`
    - Bundle ID: `com.mindfulness.creativeactivities` (Apple does not allow underscores)
    - Primary Language: English (US)
    - Only create a new record for a genuinely new app; a rename never needs one.
@@ -156,7 +156,7 @@ This script:
 ### 3. Complete App Store Connect Submission
 
 1. **App Information**
-   - App Name: "Creative Activities Together"
+   - App Name: "Art Projects & Activities"
    - Subtitle: "Simple Crafts & Photo Games"
    - Description, keywords and promotional text: copy from [metadata/app-store.en-US.json](../metadata/app-store.en-US.json) (exports in `metadata/en-US`); do not write new copy here
    - Support URL: Your website/support page

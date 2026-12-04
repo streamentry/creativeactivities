@@ -1,0 +1,22 @@
+---
+import type { GetStaticPaths } from 'astro';
+import type { CollectionEntry } from 'astro:content';
+import ActivityView from '../../../views/ActivityView.astro';
+import { translatedCards } from '../../../i18n/activity-translations';
+import { localeInfo } from '../../../i18n/locales';
+
+// Only a card that has a translation into the language gets a page there; the rest are not built,
+// and the English page lists only the languages that exist.
+export const getStaticPaths = (async () =>
+  (await translatedCards()).map((card) => ({
+    params: { lang: localeInfo(card.lang).prefix, slug: card.id },
+    props: { activity: card.english, lang: card.lang },
+  }))) satisfies GetStaticPaths;
+
+interface Props {
+  activity: CollectionEntry<'activityCards'>;
+  lang: string;
+}
+const { activity, lang } = Astro.props;
+---
+<ActivityView activity={activity} lang={lang} />

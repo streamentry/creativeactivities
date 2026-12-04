@@ -16,7 +16,7 @@ class MetadataTests(unittest.TestCase):
 
     def test_current_copy_fits(self):
         self.assertEqual(module.validate(self.data, self.status), [])
-        self.assertEqual(len(self.data['name']), 28)
+        self.assertEqual(len(self.data['name']), 25)
         self.assertEqual(len(self.data['subtitle']), 27)
 
     def test_title_limit(self):

@@ -8,9 +8,9 @@ The goal is 10,000 cumulative first-time installs worldwide over 12 months (wide
 
 Positioning: **a simple shared activity, not a memory test**. Product constraints: no new backend, no account, bounded local photos, English-first, no clinical promises.
 
-## Chosen metadata
+## Current metadata draft
 
-- Name: `Creative Activities Together` (28 characters).
+- Name: `Art Projects & Activities` (25 characters; chosen 2026-12-04, was `Creative Activities Together`).
 - Subtitle: `Simple Crafts & Photo Games` (27 characters).
 - Device label: `Creative Activities`.
 - Former listing (as Golden Moments, before the 2026-11-13 rename): `Dementia Games: Golden Moments` / `Alzheimer's Photo Activities`.
@@ -34,6 +34,55 @@ The name says what the product is (creative activities done together), and the s
 Do not invent search volume, difficulty or installs. Use `keyword-research.csv` to record US storefront, language, date, source, popularity metric, relevant top results and evidence. A popularity index is not absolute searches. Record missing values as missing, not zero.
 
 The user supplied Google Keyword Planner figures including dementia 246,000/month, reminiscence therapy 2,400 and dementia caregiver 1,300, with US/English/Google settings and BDT bid currency. These are user-supplied web-search estimates, not audited App Store data. Google advertising competition is neither SEO nor ASO difficulty. Do not sum close-variant rows or convert web searches into app installs.
+
+### Art-therapy keyword export (2026-12-04)
+
+[`art-therapy-keywords.csv`](art-therapy-keywords.csv) is a Google Keyword Planner export for November 2025–October 2026. It reports VND currency but contains no storefront, language, or target-location fields, so its geography cannot be established from the file. Its search counts and competition values describe Google Ads planning, not App Store demand or Apple Ads popularity.
+
+| Query | Avg. monthly searches | Google Ads competition | 3-month change | Year-over-year change |
+| --- | ---: | --- | ---: | ---: |
+| art therapy | 40,500 | Low | +22% | -18% |
+| art therapy activities | 1,000 | Low | 0% | -38% |
+| art therapy near me | 4,400 | Medium | 0% | -45% |
+| art therapy for dementia | 210 | Low | -56% | -46% |
+| therapist near me | 368,000 | High | 0% | -18% |
+
+The large head term does not establish that people want a recreational app: the file also contains substantial therapist-seeking and treatment queries. The app provides picture matching, shared photo viewing, and recreational activity ideas; it is not a therapy service. Do not use “art therapy” as the app name, subtitle, or an app keyword on volume alone. Use these figures to plan accurate educational pages that distinguish professional art therapy from ordinary creative activities. Do not add close variants together or treat a Google search estimate as Apple search popularity.
+
+This file does not decide the app name. Any app-name change must describe the shipped mobile experience and preserve the no-therapy-claims boundary. Validate Apple-specific demand separately in Apple Ads or App Store Connect before treating a search-led title as a ranking opportunity.
+
+### Approved name and product direction (2026-12-04)
+
+The maintainer chose **Art Projects & Activities** (25 characters) as the App
+Store name, effective in the canonical metadata from 2026-12-04, and
+**Easy Crafts for Seniors** (23 characters) as the subtitle once the app ships
+offline craft guides; until then the subtitle stays `Simple Crafts & Photo Games`. Keep **Make something together**
+as the website tagline. Current metadata draft above is the canonical copy.
+
+The title leads with the intact phrase “art projects.” The word “activities”
+also describes the photo and other shared activities the app offers. Compared
+with “Art Projects Together,” the chosen title gives more space to describing
+the content, at the cost of sounding more generic. Search volume for the full
+title is unknown, as is any ranking effect of adding “activities.” The subtitle
+identifies the first audience because general art project searches may come
+from teachers or solo hobbyists. Confirm store name availability before release.
+
+The primary naming input is [the v2 keyword export](art-therapy-keywords-v2.csv). It shows Google Keyword Planner estimates for November 2025–October 2026. The file lists VND bid currency. Target geography and Apple Ads popularity are unverified.
+
+| Query | Average monthly Google searches | Year over year |
+| --- | ---: | ---: |
+| art projects | 8,100 | +22% |
+| art activities | 2,400 | +53% |
+| art projects for seniors | 1,900 | 0% |
+| art activities for seniors | 1,900 | 0% |
+| crafts for seniors | 1,000 | +14% |
+| easy crafts for seniors | 720 | +22% |
+
+The broader “art projects” estimate is about 3.4 times “art activities.” Both senior variants share identical monthly series, so use 1,900 as evidence for one possible cluster. Likewise, “art projects for adults,” “craft projects for adults,” and “crafts for adults” share the same 9,900 average and monthly series. The full proposed name, “dementia activities,” and “dementia games” do not appear in v2. Google Ads competition measures advertiser competition. Organic ranking difficulty and App Store demand require separate evidence.
+
+Start with six existing website activity cards adapted for offline use. Give each card a short materials list, three to five steps and one easier option. Keep family photo matching and viewing available when making something is a poor fit for the moment. For web search, build on the existing arts and crafts for seniors and dementia activities hubs. For the App Store, compare US Apple Ads popularity and inspect the first ten organic results for “art projects,” “art activities,” “art projects for seniors,” “crafts for seniors,” and “dementia activities.” Use that evidence to refine the subtitle, keywords and screenshots.
+
+Within seven days, show a title, subtitle and first screenshot mockup to five family caregivers, then give them one real activity card to try. Proceed if at least four understand the promise unaided, at least three start an activity within 48 hours, and nobody expects therapy. These are pilot thresholds for deciding whether to invest in the app flow. If the pilot misses them, revise the title, first activity or setup before changing store metadata.
 
 ## Reach model
 

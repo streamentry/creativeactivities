@@ -145,11 +145,11 @@ function text(html) {
 // WEB-023 and TSA-026: the approved scope note is in the footer of every English page, and each
 // card (and its printable) repeats the card scope line and the stop-and-switch note (TSA-025).
 const SCOPE_NOTE = JSON.parse(readFileSync(new URL('../src/i18n/ui/en.json', import.meta.url), 'utf8')).footer.note;
-const scopeSource = readFileSync(new URL('../src/lib/scope.ts', import.meta.url), 'utf8');
-const quoted = (name) => scopeSource.match(new RegExp(`export const ${name} =\\s*'([^']*)'`))?.[1] ?? '';
-const CARD_SCOPE_LINE = quoted('SCOPE_LINE');
-const PAUSE_LINE = quoted('PAUSE_LINE');
-if (!CARD_SCOPE_LINE || !PAUSE_LINE) err('src/lib/scope.ts', 'SCOPE_LINE or PAUSE_LINE not found');
+// The English wording lives in the `activity` section of the UI dictionary; src/lib/scope.ts reads it from there.
+const EN_ACTIVITY = JSON.parse(readFileSync(new URL('../src/i18n/ui/en.json', import.meta.url), 'utf8')).activity;
+const CARD_SCOPE_LINE = EN_ACTIVITY?.scopeLine ?? '';
+const PAUSE_LINE = EN_ACTIVITY?.pauseLine ?? '';
+if (!CARD_SCOPE_LINE || !PAUSE_LINE) err('src/i18n/ui/en.json', 'activity.scopeLine or activity.pauseLine not found');
 
 const titles = new Map();
 const descriptions = new Map();

@@ -1,4 +1,4 @@
-# Creative Activities Together: App Store listing (Hindi)
+# Art Projects & Activities: App Store listing (Hindi)
 
 The localized listing lives in [metadata/i18n/hi.json](../../metadata/i18n/hi.json), translated from the canonical US copy in [metadata/app-store.en-US.json](../../metadata/app-store.en-US.json). It is a machine translation marked unreviewed.
 

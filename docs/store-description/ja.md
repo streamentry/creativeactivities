@@ -1,4 +1,4 @@
-# Creative Activities Together: App Store listing (Japanese)
+# Art Projects & Activities: App Store listing (Japanese)
 
 The localized listing lives in [metadata/i18n/ja.json](../../metadata/i18n/ja.json), translated from the canonical US copy in [metadata/app-store.en-US.json](../../metadata/app-store.en-US.json). It is a machine translation marked unreviewed.
 

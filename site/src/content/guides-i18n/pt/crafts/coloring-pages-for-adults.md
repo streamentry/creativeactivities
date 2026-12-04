@@ -1,33 +1,32 @@
 ---
-title: "Páginas para colorear para adultos: cómo elegir diseños y materiales"
-seoTitle: "Páginas para colorear para adultos: diseños, materiales e imprimibles"
-description: "Colorear para adultos: cómo elegir diseños con líneas grandes y marcadas, qué materiales usar, dónde imprimir dibujos gratis y cómo colorear juntos en papel o en una tableta."
+title: "Páginas para colorir para adultos: como escolher desenhos e materiais"
+seoTitle: "Colorir para Adultos: Desenhos, Materiais e Imprimíveis"
+description: "Colorir para adultos: como escolher desenhos com linhas grandes, quais materiais usar, onde imprimir desenhos grátis e como colorir juntos."
 section: crafts
 order: 40
 published: 2026-11-15
 updated: 2026-11-15
 translatedFrom: 2026-11-15
 summary: >-
-  Colorear es una de las actividades creativas más sencillas para adultos. No
-  necesita habilidad para dibujar, ni lectura, ni una respuesta correcta. Elija
-  páginas con áreas grandes y simples y temas reales, como un jardín, una tetera
-  o un barco. Use materiales gruesos, una paleta pequeña y papel resistente.
-  Puede imprimir páginas de este sitio o colorear en una tableta tocando un
-  color y luego una parte del dibujo. Haga una pausa cuando la atención se
-  disperse.
+  Colorir é uma das atividades criativas mais simples para adultos. Não exige
+  habilidade para desenhar, leitura nem uma resposta certa. Escolha páginas com
+  áreas grandes e simples e temas reais, como um jardim, um bule ou um barco.
+  Use materiais grossos, uma paleta pequena e papel resistente. Você pode
+  imprimir páginas deste site ou colorir em um tablet, tocando em uma cor e
+  depois em uma parte do desenho. Pare quando a atenção se dispersar.
 keyPoints:
-  - "Elija diseños con áreas grandes y claras y temas reales. Evite los patrones pequeños y muy llenos, difíciles de rellenar."
-  - "Use crayones gruesos, marcadores anchos o lápices de colores de cuerpo ancho. Tres o cuatro colores bastan."
-  - "Sujete el papel con cinta adhesiva, o use una tabla con pinza, para que la página no se mueva mientras la persona trabaja."
-  - "Coloreen juntos empezando el primer trazo y hablando del color y del lugar, en lugar de las líneas."
-  - "Colorear en una tableta no requiere mucha precisión. Toque un color y luego una parte del dibujo."
+  - "Escolha desenhos com áreas grandes e claras e temas reais. Evite padrões pequenos e muito cheios, difíceis de preencher."
+  - "Use giz de cera grosso, marcadores largos ou lápis de cor de corpo largo. Três ou quatro cores bastam."
+  - "Prenda o papel com fita, ou use uma prancheta, para que a página não escorregue enquanto a pessoa trabalha."
+  - "Colorir junto começando o primeiro traço e depois conversando sobre a cor e o lugar, e não sobre as linhas."
+  - "Colorir em um tablet não exige controle fino. Toque em uma cor e depois em uma parte do desenho."
 faq:
-  - q: "¿Qué páginas para colorear son adecuadas para adultos?"
-    a: "Busque páginas con escenas de la naturaleza, objetos familiares, patrones grandes y paisajes sencillos. Evite las páginas de estilo caricatura si la persona podría encontrarlas infantiles. Un dibujo de un jardín, una tetera, una bicicleta o un frutero suele funcionar bien."
-  - q: "¿Dónde puedo encontrar páginas para colorear imprimibles?"
-    a: "Nuestra página de dibujos, en /pictures/, tiene imágenes para imprimir de cosas cotidianas, como frutas, animales, una tetera y una bicicleta. Imprima unas pocas a la vez en papel resistente. También puede colorear en pantalla con el juego de colorear, en /games/coloring/."
-  - q: "¿Colorear necesita una tableta?"
-    a: "No. Con papel y crayones basta. Una tableta puede ayudar cuando las manos se cansan rápido, o cuando alguien quiere colorear sin ensuciarse, porque el juego solo necesita toques."
+  - q: "Quais páginas para colorir são adequadas para adultos?"
+    a: "Procure páginas com cenas da natureza, objetos familiares, padrões grandes e paisagens simples. Evite páginas em estilo de desenho animado se a pessoa poderia achá-las infantis. Um desenho de um jardim, um bule, uma bicicleta ou uma fruteira costuma funcionar bem."
+  - q: "Onde posso encontrar páginas para colorir para imprimir?"
+    a: "Nossa página de desenhos, em /pictures/, tem desenhos para imprimir de coisas do dia a dia, como frutas, animais, um bule e uma bicicleta. Imprima algumas por vez em papel resistente. Você também pode colorir na tela com o jogo de colorir, em /games/coloring/."
+  - q: "Colorir precisa de um tablet?"
+    a: "Não. Papel e giz de cera bastam. Um tablet pode ajudar quando as mãos se cansam rápido, ou quando alguém quer colorir sem sujeira, porque o jogo só precisa de toques."
 sources:
   - title: "Music / Art Therapy, Alzheimer's & Dementia"
     publisher: "Alzheimer's Association"
@@ -43,76 +42,76 @@ related: [activities/art-supplies-for-older-adults, activities/drawing-and-paint
 health: false
 ---
 
-Colorear es una actividad creativa fácil de ofrecer a un adulto. No necesita lectura, ni memoria, ni una respuesta correcta. Las manos se mueven, aparecen los colores y hay un dibujo del que hablar. Muchos adultos que dicen no saber dibujar igualmente colorean, porque las líneas ya están ahí y las decisiones son suyas. Esta página explica cómo elegir diseños, qué preparar, cómo colorear juntos y cómo usar el juego de colorear de este sitio.
+Colorir é uma atividade criativa fácil de oferecer a um adulto. Não exige leitura, memória nem uma resposta certa. As mãos se movem, as cores aparecem e há um desenho sobre o qual conversar. Muitos adultos que dizem não saber desenhar ainda assim coloriram, porque as linhas já estão lá e as escolhas são deles. Esta página explica como escolher desenhos, o que preparar, como colorir juntos e como usar o jogo de colorir deste site.
 
-Colorear es adecuado para adultos que disfrutan haciendo cosas sentados a una mesa, para quienes tienen menos energía que antes, y para cualquiera que quiera una actividad breve y tranquila para compartir. También puede hacerse solo, en una sala de espera o en la cama. Estas son sugerencias basadas en lo que exige la actividad. No describen lo que una persona concreta puede o no puede hacer.
+Colorir combina com adultos que gostam de fazer coisas à mesa, com pessoas que têm menos energia do que antes e com quem quer uma atividade curta e tranquila para compartilhar. Também pode ser feito sozinho, em uma sala de espera ou na cama. São sugestões baseadas no que a atividade exige. Elas não descrevem o que uma pessoa específica pode ou não pode fazer.
 
-## ¿Qué necesita?
+## O que você precisa?
 
-- **Materiales gruesos y fáciles de sujetar.** Los crayones grandes, los marcadores gruesos y los lápices de colores de cuerpo ancho son más cómodos que los bolígrafos finos.
-- **Una paleta pequeña.** Tres o cuatro colores bastan. Con más colores, la elección puede parecer más grande de lo que es.
-- **Papel o cartulina resistentes.** El papel fino se rompe y se desliza. Pegue las esquinas con cinta adhesiva o use una tabla con pinza.
-- **Una mesa despejada.** Ponga una página a la vez.
-- **Algo para difuminar.** Un paño suave, un bastoncillo de algodón o una esponja dan un efecto más suave.
+- **Materiais grossos e fáceis de segurar.** Giz de cera grande, marcadores grossos e lápis de cor de corpo largo são mais fáceis do que canetas finas.
+- **Uma paleta pequena.** Três ou quatro cores bastam. Com mais cores, a escolha pode parecer maior do que é.
+- **Papel ou cartolina resistentes.** Papel fino rasga e escorrega. Prenda os cantos com fita adesiva ou use uma prancheta.
+- **Uma mesa limpa.** Coloque uma página de cada vez.
+- **Algo para esfumar.** Um pano macio, um cotonete ou uma esponja dão um efeito mais suave.
 
-## ¿Cómo elige un diseño?
+## Como escolher um desenho?
 
-Los adultos suelen rechazar las páginas que parecen demasiado infantiles. Busque páginas con temas reales y áreas grandes y sencillas:
+Adultos costumam rejeitar páginas que parecem infantis demais. Procure páginas com temas reais e áreas grandes e simples:
 
-- **Naturaleza.** Un jardín con flores grandes, un lago con un bote, pájaros en una rama.
-- **Objetos familiares.** Una tetera, una bicicleta, un frutero, un sombrero.
-- **Patrones grandes.** Formas geométricas marcadas o un mandala con pocas secciones grandes.
-- **Paisajes sencillos.** Una colina, un campo o la vista desde una ventana.
+- **Natureza.** Um jardim com flores grandes, um lago com um barco, pássaros em um galho.
+- **Objetos familiares.** Um bule, uma bicicleta, uma fruteira, um chapéu.
+- **Padrões grandes.** Formas geométricas marcadas ou um mandala com poucas seções grandes.
+- **Paisagens simples.** Uma colina, um campo ou a vista de uma janela.
 
-Evite las páginas con muchas áreas diminutas y apretadas. Son frustrantes de rellenar, y la persona puede dejarlo antes de haber disfrutado del dibujo. Una página con pocas formas grandes suele ser mejor que una muy detallada. Elija un diseño que se ajuste a los gustos de la persona. Alguien que amaba la jardinería puede disfrutar de las flores, y alguien que amaba los barcos puede disfrutar de una escena de puerto.
+Evite páginas com muitas áreas pequenas e apertadas. Elas são frustrantes de preencher, e a pessoa pode parar antes de ter aproveitado o desenho. Uma página com poucas formas grandes costuma ser melhor do que uma muito detalhada. Escolha um desenho que combine com o gosto da pessoa. Quem gostava de jardinagem pode gostar de flores, e quem gostava de barcos pode gostar de uma cena de porto.
 
-La [página de dibujos para imprimir](/pictures/) tiene dibujos sencillos de cosas cotidianas, como una tetera, un perro, una rosa o un autobús rojo. Imprima unos pocos a la vez en papel resistente, para tener una elección sin tener un montón de hojas.
+A [página de desenhos para imprimir](/pictures/) tem desenhos simpáticos de coisas do dia a dia, como um bule, um cachorro, uma rosa ou um ônibus vermelho. Imprima algumas por vez em papel resistente, para ter uma escolha sem ficar com uma pilha.
 
-## Colorear en una tableta
+## Colorir em um tablet
 
-El [juego de colorear](/games/coloring/) de este sitio funciona tocando un color y luego tocando una parte del dibujo. No necesita lápiz ni un control fino de la mano, así que puede convenir a alguien cuyo agarre se ha debilitado. Siéntese al lado de la persona para compartir la pantalla. Deje que elija los colores y que toque tantas veces como quiera. Desactive las notificaciones del dispositivo para que el dibujo permanezca en pantalla.
+O [jogo de colorir](/games/coloring/) deste site funciona tocando em uma cor e depois em uma parte do desenho. Não precisa de lápis nem de controle fino da mão, então pode servir a alguém cuja pegada enfraqueceu. Sente-se ao lado da pessoa para compartilhar a tela. Deixe que ela escolha as cores e toque quantas vezes quiser. Desative as notificações do aparelho para que o desenho continue na tela.
 
-Una tableta es adecuada para una tarde tranquila, una cama o una silla junto a una ventana. Además, no ensucia. Algunas personas prefieren el papel, y está bien. Use lo que la persona disfrute.
+Um tablet combina com uma tarde tranquila, uma cama ou uma poltrona perto da janela. Também não suja. Algumas pessoas preferem papel, e tudo bem. Use o que a pessoa gostar.
 
-## ¿Cómo colorear juntos?
+## Como colorir juntos?
 
-1. **Empiecen el primer trazo juntos.** Sujete el crayón con la persona, o ponga su mano sobre la de ella durante unos trazos, y luego suelte.
-2. **Hablen del color y del lugar.** "Ese azul es precioso. ¿Dónde ha visto agua de ese color?" invita a conversar sin convertirlo en un examen.
-3. **Elogie las elecciones, no la pulcritud.** "Eligió colores muy cálidos" se siente mejor que "No se salió de las líneas".
-4. **Deje que la persona lleve la iniciativa.** Si quiere garabatear toda la página, déjela. Sigue siendo colorear.
-5. **Pare cuando la persona pare.** Deje los crayones y proponga una taza de té o un paseo corto.
+1. **Comece o primeiro traço juntos.** Segure o giz de cera junto com a pessoa, ou coloque sua mão sobre a dela por alguns traços, e depois solte.
+2. **Converse sobre cor e lugar.** "Esse azul é lindo. Onde você já viu água dessa cor?" convida à conversa sem parecer uma prova.
+3. **Elogie as escolhas, não a perfeição.** "Você escolheu cores tão quentes" soa melhor do que "Você não saiu das linhas".
+4. **Deixe a pessoa conduzir.** Se ela quiser rabiscar a página inteira, deixe. Continua sendo colorir.
+5. **Pare quando ela parar.** Coloque os gizes de lado e sugira uma xícara de chá ou uma caminhada curta.
 
-Colorear uno al lado del otro puede sentirse como algo compartido en lugar de supervisado. Trabaje en su propia página, junto a la de la persona.
+Colorir lado a lado pode parecer algo compartilhado, e não supervisionado. Trabalhe na sua própria página, ao lado da dela.
 
-## ¿Qué versiones más fáciles puede probar?
+## Quais versões mais fáceis você pode experimentar?
 
-- **Sentados.** Colorear es una actividad sentada, así que ponga la mesa a una altura que se ajuste a la persona y a su silla.
-- **Más fácil de sujetar.** Use crayones o marcadores grandes, o envuelva un lápiz fino con cinta de espuma para hacerlo más grueso. Se puede sostener una tabla con pinza en el regazo.
-- **Visión reducida.** Elija contornos gruesos con alto contraste, y use un solo color intenso a la vez. Una buena lámpara sobre la mesa ayuda.
-- **Menos opciones.** Ofrezca dos colores, o una página con los colores ya elegidos. Deje que la persona escoja un solo color para un área grande.
-- **Más corto.** Pida una sola forma, o una sola esquina de la página. Terminar después de dos minutos es una buena sesión.
-- **Sin palabras.** Muestre dos páginas, o dos colores, y observe si la persona extiende la mano o mira fijamente. Señalar o asentir también son respuestas.
+- **Sentado.** Colorir é uma atividade sentada, então ajuste a mesa à altura da pessoa e da cadeira dela.
+- **Mais fácil de segurar.** Use giz de cera ou marcadores grandes, ou enrole um lápis fino com fita de espuma para deixá-lo mais grosso. Uma prancheta pode ser apoiada no colo.
+- **Baixa visão.** Escolha contornos grossos com alto contraste, e use uma cor forte de cada vez. Uma boa luminária sobre a mesa ajuda.
+- **Menos opções.** Ofereça duas cores, ou uma página com as cores já escolhidas. Deixe a pessoa escolher uma única cor para uma área grande.
+- **Mais curto.** Peça uma só forma, ou um único canto da página. Terminar depois de dois minutos é uma boa sessão.
+- **Sem palavras.** Mostre duas páginas, ou duas cores, e observe se a pessoa estende a mão ou olha fixamente. Apontar ou acenar com a cabeça também são respostas.
 
-## Notas de seguridad
+## Cuidados de segurança
 
-- Use crayones, marcadores y lápices de colores no tóxicos. Compruebe que la etiqueta diga no tóxico. El [Art & Creative Materials Institute](https://www.acmiart.org/classroom-art-materials-safety) explica qué significa el sello AP en los materiales de arte.
-- Mantenga los sacapuntas y los tapones pequeños lejos de quien pueda llevárselos a la boca.
-- Si la persona se lleva objetos a la boca, use piezas más grandes y no tóxicas, y revíselas con frecuencia.
-- La tableta debe mantenerse lejos del agua y de la comida y las bebidas.
+- Use giz de cera, marcadores e lápis de cor não tóxicos. Confira se o rótulo diz não tóxico. O [Art & Creative Materials Institute](https://www.acmiart.org/classroom-art-materials-safety) explica o que o selo AP significa para materiais de arte.
+- Mantenha apontadores e tampinhas pequenas longe de quem possa levá-las à boca.
+- Se a pessoa leva objetos à boca, use peças maiores e não tóxicas, e confira-as com frequência.
+- O tablet deve ficar longe da água e de comida e bebida.
 
-## Si no funciona
+## Se não estiver funcionando
 
-- **La página está demasiado llena.** Cámbiela por un diseño más sencillo con áreas más grandes.
-- **Se nota frustración.** Deje el crayón y ofrezca rellenar juntos la siguiente área. O pare y vuelva otro día.
-- **La persona aparta la página.** Es una respuesta clara. Proponga otra actividad, como una conversación o un paseo.
-- **Quiere colorear, pero no con ese material.** Pruebe un marcador grueso, un crayón de punta ancha o un dedo mojado en acuarela.
+- **A página está cheia demais.** Troque por um desenho mais simples, com áreas maiores.
+- **A frustração aparece.** Deixe o giz de lado e ofereça preencher juntos a próxima área. Ou pare e volte em outro dia.
+- **A pessoa afasta a página.** É uma resposta clara. Proponha outra atividade, como uma conversa ou uma caminhada.
+- **Quer colorir, mas não com esse material.** Experimente um marcador grosso, um giz de cera grosso ou um dedo mergulhado em aquarela.
 
-## Hacerlo con alguien que vive con demencia
+## Fazer com alguém que vive com demência
 
-Colorear se ofrece a menudo a personas mayores, incluidas las que viven con demencia, porque no necesita memoria ni una respuesta correcta. En las etapas iniciales, muchas personas disfrutan de páginas detalladas y eligen sus propios colores. En la etapa intermedia, las imágenes grandes y menos opciones ayudan. En las etapas avanzadas, basta con una sola forma grande, una hoja de colores suaves o simplemente sostener un crayón mientras tararea una canción. A algunas personas les gusta mirar un dibujo terminado más que hacer uno.
+Colorir costuma ser oferecido a pessoas mais velhas, inclusive às que vivem com demência, porque não exige memória nem uma resposta certa. Nas fases iniciais, muitas pessoas gostam de páginas detalhadas e escolhem as próprias cores. Na fase intermediária, imagens grandes e menos opções ajudam. Nas fases mais avançadas, uma única forma grande, uma folha de cores suaves ou simplesmente segurar um giz de cera enquanto você cantarola uma música podem bastar. Algumas pessoas gostam mais de olhar um desenho pronto do que de fazer um.
 
-Las actividades funcionan mejor cuando se ajustan a lo que una persona aún puede hacer, y se adaptan a medida que cambian sus capacidades. La [página de actividades](https://www.nhs.uk/conditions/dementia/living-with-dementia/activities/) del NHS señala que las actividades de las etapas avanzadas suelen centrarse en los sentidos. Para más ideas, consulte nuestra [guía de actividades para la etapa avanzada](/activities/late-stage/).
+As atividades funcionam melhor quando combinam com o que a pessoa ainda consegue fazer, e quando são ajustadas conforme as capacidades mudam. A [página de atividades do NHS](https://www.nhs.uk/conditions/dementia/living-with-dementia/activities/) observa que as atividades das fases avançadas costumam focar nos sentidos. Para mais ideias, veja nosso [guia de atividades para fases avançadas](/activities/late-stage/).
 
-Si busca un juego tranquilo para seguir a una sesión de colorear, pruebe el [bingo de imágenes](/games/picture-bingo/), que usa dibujos claros en lugar de números.
+Se você procura um jogo tranquilo para seguir uma sessão de colorir, experimente o [bingo de imagens](/games/picture-bingo/), que usa figuras claras em vez de números.
 
-Creative Activities no es terapia. Colorear es una actividad para disfrutar juntos, no un tratamiento.
+O Creative Activities não é terapia. Colorir é uma atividade para aproveitar juntos, não um tratamento.

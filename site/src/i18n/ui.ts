@@ -46,10 +46,7 @@ export function ui(code: string): Ui {
   return merged;
 }
 
-/** Replaces `{name}` placeholders. */
-export function fill(text: string, values: Record<string, string | number>): string {
-  return text.replace(/\{(\w+)\}/g, (match, key: string) => (key in values ? String(values[key]) : match));
-}
+export { fill, templateParts } from './fill';
 
 /** getStaticPaths entries for every translated language. */
 export function localeStaticPaths(): { params: { lang: string }; props: { lang: string } }[] {

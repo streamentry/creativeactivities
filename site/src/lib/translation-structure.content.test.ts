@@ -71,7 +71,10 @@ function compareCards(): Map<string, Mismatch[]> {
       continue;
     }
     const en = activityCardLike(parseYamlSubset(readFrontmatterText(english)));
-    const tr = activityCardLike(parseYamlSubset(readFrontmatterText(file)));
+    // A translation file holds words only (lib/activity-translation.ts): safety flags, supervision and the
+    // picture-to-step map come from the English card at build time, so only the lists it translates are compared.
+    const written = activityCardLike(parseYamlSubset(readFrontmatterText(file)));
+    const tr = { ...written, safetyFlags: en.safetyFlags, supervision: en.supervision, imageSteps: en.imageSteps };
     const mismatches = compareActivityCards(en, tr);
     if (mismatches.length) results.set(rel, mismatches);
   }
