@@ -153,7 +153,7 @@ void main() {
 
   test('the rating link goes to the right store, without tracking', () {
     final apple = storeReviewUrl(platform: TargetPlatform.iOS);
-    expect(apple, startsWith('https://apps.apple.com/app/id6749312459'));
+    expect(apple, startsWith('https://apps.apple.com/app/id6834212782'));
     expect(apple, endsWith('action=write-review'));
     expect(
       storeReviewUrl(platform: TargetPlatform.android),
