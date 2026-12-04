@@ -127,7 +127,7 @@ translated pages for now, and are marked as English where they appear.
   every hedge ("may", "linked with", "the evidence is mixed").
 - **Keep exactly:** JSON keys, `{placeholders}`, HTML tags and every `href`
   value, `href`/`icon`/`id` fields, the brand name `Creative Activities` and the
-  store name `Dementia Games: Creative Activities`.
+  store name `Art Projects & Activities`.
 - **Localize, don't transplant:** replace US-only details with local ones where
   the text gives advice (for example "call 911" becomes "call your local
   emergency number"). Keep source titles, publishers and URLs of cited studies

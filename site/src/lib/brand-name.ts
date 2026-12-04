@@ -124,7 +124,7 @@ export const BRAND_ALLOWLIST: AllowedHits[] = [
     hits: 1,
     kind: 'store-url',
     reason:
-      'App Store link path keeps the listing slug from the old name. Apple resolves the link by app ID (id6749312459), and the store listing name is now Creative Activities Together. A maintainer should confirm the live listing name.',
+      'App Store link path keeps the listing slug from the old name. Apple resolves the link by app ID (id6749312459), and the canonical listing name is now Art Projects & Activities (2026-12-04); the live listing keeps the older name until the next approved submission. A maintainer should confirm the live listing name.',
   },
   {
     file: 'site/redirect-www/index.js',

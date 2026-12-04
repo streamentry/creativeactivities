@@ -59,6 +59,25 @@ Store name, effective in the canonical metadata from 2026-12-04, and
 offline craft guides; until then the subtitle stays `Simple Crafts & Photo Games`. Keep **Make something together**
 as the website tagline. Current metadata draft above is the canonical copy.
 
+What applies where (2026-12-04):
+
+- **US listing, both stores:** name `Art Projects & Activities` in
+  `metadata/app-store.en-US.json` and `metadata/google-play.en-US.json`; the
+  live listings keep the older name until an approved submission.
+- **Website:** the app is named `Art Projects & Activities` in app facts, FAQ,
+  structured data and `llms.txt` (`site/src/lib/app.ts`, checked against the
+  canonical metadata by `site/src/lib/app-store-name.test.ts`). The site brand
+  stays **Creative Activities** with the tagline **Make something together**.
+- **Device label:** `Creative Activities`; identifiers unchanged.
+- **Localized listings** (`metadata/i18n/*.json`, 64 languages, unreviewed):
+  names stay `Creative Activities` or the existing localized form until each
+  storefront's name is chosen per [the language plan](../plan/detail.md#a5-distribution-per-language).
+  US search evidence does not establish demand in other languages.
+- **Subtitle switch for the craft release:** when the offline craft guides ship,
+  set the subtitle to `Easy Crafts for Seniors` and drop `seniors` from the
+  keywords in the same change (`scripts/release_metadata.py` rejects a keyword
+  that repeats a name or subtitle word), then regenerate the exports.
+
 The title leads with the intact phrase “art projects.” The word “activities”
 also describes the photo and other shared activities the app offers. Compared
 with “Art Projects Together,” the chosen title gives more space to describing
