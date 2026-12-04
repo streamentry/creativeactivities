@@ -1,4 +1,4 @@
-# Creative Activities Together: App Store listing (Swedish)
+# Art Projects & Activities: App Store listing (Swedish)
 
 The localized listing lives in [metadata/i18n/sv.json](../../metadata/i18n/sv.json), translated from the canonical US copy in [metadata/app-store.en-US.json](../../metadata/app-store.en-US.json). It is a machine translation marked unreviewed.
 

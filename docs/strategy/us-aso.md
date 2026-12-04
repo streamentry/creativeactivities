@@ -10,7 +10,7 @@ Positioning: **a simple shared activity, not a memory test**. Product constraint
 
 ## Current metadata draft
 
-- Name: `Creative Activities Together` (28 characters).
+- Name: `Art Projects & Activities` (25 characters; chosen 2026-12-04, was `Creative Activities Together`).
 - Subtitle: `Simple Crafts & Photo Games` (27 characters).
 - Device label: `Creative Activities`.
 - Former listing (as Golden Moments, before the 2026-11-13 rename): `Dementia Games: Golden Moments` / `Alzheimer's Photo Activities`.
@@ -53,11 +53,11 @@ This file does not decide the app name. Any app-name change must describe the sh
 
 ### Approved name and product direction (2026-12-04)
 
-The maintainer chose **Art Projects & Activities** (25 characters) with
-**Easy Crafts for Seniors** (23 characters) as the App Store subtitle. Use this
-pairing once the app ships offline craft guides. Keep **Make something together**
-as the website tagline. The table under Current metadata draft describes the
-existing canonical draft.
+The maintainer chose **Art Projects & Activities** (25 characters) as the App
+Store name, effective in the canonical metadata from 2026-12-04, and
+**Easy Crafts for Seniors** (23 characters) as the subtitle once the app ships
+offline craft guides; until then the subtitle stays `Simple Crafts & Photo Games`. Keep **Make something together**
+as the website tagline. Current metadata draft above is the canonical copy.
 
 The title leads with the intact phrase “art projects.” The word “activities”
 also describes the photo and other shared activities the app offers. Compared

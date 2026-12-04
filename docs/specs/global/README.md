@@ -86,6 +86,6 @@ Writers follow [_WRITER_BRIEF.md](_WRITER_BRIEF.md): ID scheme, priorities (`P0`
 
 ## Open questions
 
-- Brand architecture: does the app keep "Creative Activities Together" as its store name while the site covers all pillars?
+- Brand architecture: does the app keep "Art Projects & Activities" as its store name while the site covers all pillars?
 - Which second language launches first in S3 (evidence in [localization](13-localization.md))?
 - Who are the first named credentialed reviewers (art therapist, occupational therapist, early-years educator, dementia specialist)?
