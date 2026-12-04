@@ -34,6 +34,13 @@
         "scripts/visual_smoke.cjs",
         "docs/packs.md"
       ]
+    },
+    "activity_cards": {
+      "status": "implemented_unverified",
+      "evidence": [
+        "test/features/activity_cards",
+        "site/src/lib/app-cards.test.ts"
+      ]
     }
   },
   "gates": {

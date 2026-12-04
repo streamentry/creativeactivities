@@ -32,9 +32,10 @@ A story appearing here is not proof of full device verification. Import errors r
 ## Boundaries and expansion
 
 The store name is **Art Projects & Activities** (maintainer decision 2026-12-04).
-The subtitle becomes **Easy Crafts for Seniors** for the craft release. Adapt
-six existing website craft cards for offline use as the first slice. Each card
-should have a short materials list, three to five steps, and an easier version.
+The subtitle is **Easy Crafts for Seniors** from 1.11.0: the maintainer decided
+on 2026-12-04 that the 56 activity cards the app already bundles (APP-001) are
+the offline craft guides, in place of a separate six-card short form. A shorter
+three-to-five-step version with an easier option remains a possible later slice.
 Offer photo matching and viewing alongside the projects. See the
 [naming decision and search evidence](../strategy/us-aso.md#approved-name-and-product-direction-2026-12-04).
 
