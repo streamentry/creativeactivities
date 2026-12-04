@@ -1,26 +1,26 @@
 ---
-title: "Materiais de arte para pessoas idosas: um kit barato"
-seoTitle: "Materiais de Arte para Pessoas Idosas: Um Kit Barato"
-description: "Um kit de arte curto e barato para pessoas idosas: para que serve cada item, substitutos, adaptações para artrite e baixa visão, e arrumação simples."
+title: "Materiais de arte para pessoas idosas: um kit curto e económico"
+seoTitle: "Materiais de arte para pessoas idosas: um kit económico"
+description: "Um kit de arte curto e económico para pessoas idosas: para que serve cada item, substitutos baratos, adaptações para artrite, visão reduzida e uso na cama, e uma arrumação simples."
 section: activities
 order: 36
 updated: 2026-11-13
 translatedFrom: 2026-11-13
 summary: >-
-  Um kit básico de arte para pessoas idosas precisa de cerca de dez itens de baixo custo: pincéis grossos, aguarela em godês, papel grosso, cola em bastão, lápis macios, pastéis a óleo, argila de secagem ao ar, fita-cola de pintor, um tabuleiro com rebordo e um avental. Escolha produtos não tóxicos, evite objetos pequenos e ferramentas cortantes, e adapte os cabos e o contraste à pessoa. Guarde tudo numa caixa com tampa para que o kit esteja pronto em um minuto.
+  Um kit de arte básico para pessoas idosas precisa de cerca de dez itens económicos: pincéis grossos, uma caixa de aguarelas, papel grosso, cola em bastão, lápis macios, pastéis de óleo, barro de secagem ao ar, fita-cola de pintor, um tabuleiro com rebordo e um avental. Escolha produtos não tóxicos, evite objetos pequenos e ferramentas cortantes, e adapte as pegas e o contraste à pessoa. Guarde tudo numa caixa com tampa, para o kit estar pronto num minuto.
 keyPoints:
-  - "Dez itens de baixo custo cobrem a maioria das necessidades: pincéis, aguarela, papel grosso, cola, lápis, pastéis, argila, fita, tabuleiro e avental."
-  - "Escolha produtos não tóxicos e confirme nos rótulos os alergénios, sobretudo em colas e argilas."
-  - "Para artrite, use cabos acolchoados e ferramentas leves. Para baixa visão, use cores de alto contraste e boa iluminação."
-  - "Evite purpurina, contas pequenas, tintas à base de solventes e ferramentas cortantes que possam causar danos."
-  - "Guarde o kit inteiro num tabuleiro com tampa para que possa ser montado em cerca de um minuto."
+  - "Dez itens económicos cobrem a maioria das necessidades: pincéis, aguarela, papel grosso, cola, lápis, pastéis, barro, fita-cola, tabuleiro e avental."
+  - "Escolha produtos não tóxicos e verifique os rótulos da cola e do barro quanto a alergénios."
+  - "Para artrite, use pegas acolchoadas e ferramentas leves. Para visão reduzida, use cores de alto contraste e boa luz."
+  - "Evite purpurina, contas pequenas, tintas com solventes e ferramentas cortantes que possam causar danos."
+  - "Guarde todo o kit num tabuleiro com tampa, para o montar em cerca de um minuto."
 faq:
-  - q: "Qual é o kit de arte útil mais barato?"
-    a: "Uma cola em bastão, alguns lápis macios, uma resma de papel grosso e uma caixa de lápis de cera grossos cobrem muita coisa. Acrescente um pincel de espuma e um tabuleiro com rebordo quando puder. Os materiais de marca branca funcionam bem, desde que estejam identificados como não tóxicos."
+  - q: "Qual é o kit de arte mais barato e útil?"
+    a: "Uma cola em bastão, alguns lápis macios, um bloco de papel grosso e uma caixa de lápis de cera grossos cobrem muito. Acrescente um pincel de espuma e um tabuleiro com rebordo quando puder. Os produtos de marca branca funcionam bem, desde que estejam identificados como não tóxicos."
   - q: "Que materiais de arte não são seguros para pessoas idosas?"
-    a: "Evite purpurina, contas soltas e autocolantes pequenos que possam ir parar à boca. Evite tintas à base de solventes, colas em spray e verniz, a menos que a divisão tenha boa ventilação. Mantenha longe x-ato e pistolas de cola quente; faça você mesmo qualquer corte, com antecedência."
-  - q: "Dá para pintar na cama?"
-    a: "Sim, com uma bandeja de colo ou uma prancheta apoiada em almofadas, um tapete antiderrapante por baixo do papel e um pequeno candeeiro de pinça. Mantenha o kit reduzido, com algumas cores, um pincel e um cartão para pintar."
+    a: "Evite purpurina, contas soltas e autocolantes pequenos, que podem ir parar à boca. Evite tintas com solventes, colas em spray e verniz, a não ser que a divisão tenha boa ventilação. Mantenha afastadas as facas de bricolage e as pistolas de cola quente; faça os cortes antecipadamente."
+  - q: "Pode a pessoa pintar na cama?"
+    a: "Sim, com uma bandeja de colo ou uma prancheta apoiada em almofadas, um tapete antiderrapante por baixo do papel e um pequeno candeeiro de pinça. Mantenha o kit pequeno, com poucas cores, um pincel e um cartão para pintar."
 sources:
   - title: "Music / Art Therapy, Alzheimer's & Dementia"
     publisher: "Alzheimer's Association"
@@ -36,46 +36,46 @@ related: [activities/arts-and-crafts, activities/sensory, caregiving/home-safety
 health: false
 ---
 
-Um kit pequeno e barato é mais fácil de usar do que um ateliê completo, e a maioria das pessoas nunca precisa de mais de cerca de dez itens. Esta página indica o que comprar, substitutos baratos, adaptações para artrite, baixa visão e para trabalhar na cama, o que evitar e como guardar o kit para que esteja pronto a qualquer momento.
+Um kit pequeno e económico é mais fácil de usar do que um estúdio completo, e a maioria das pessoas nunca precisa de mais de cerca de dez itens. Esta página indica o que comprar, substitutos baratos, adaptações para artrite, visão reduzida e trabalho na cama, o que evitar e como guardar o kit para que esteja pronto a qualquer momento.
 
-## O que deve haver num kit básico de arte?
+## Que itens deve ter um kit de arte básico?
 
-A tabela seguinte indica os itens essenciais. Cada um é comum, barato e útil em muitas atividades. Os substitutos são produtos que encontra na maioria das lojas de desconto ou de ferragens.
+A tabela seguinte indica os itens essenciais. Cada um é comum, barato e útil em muitas atividades. Os substitutos são produtos que se encontram na maioria das lojas de desconto ou de ferragens.
 
-| Item | Porque ajuda | Substituto barato |
+| Item | Para que serve | Substituto económico |
 | --- | --- | --- |
-| Pincéis grossos, de 1 polegada ou mais | Traços largos, fáceis de segurar | Pincéis de espuma |
-| Jogo de aguarela em godês, 12 cores | Cores prontas a usar, sem misturar | Jogo de marca branca ou alguns tubos |
-| Papel grosso, 140 lb ou 300 gsm | Aguenta a água sem enrugar | Cartolina grossa ou bloco de técnica mista |
-| Cola em bastão | Colagem limpa, sem pingar | Qualquer cola em bastão não tóxica |
-| Lápis macios, 2B ou 4B | Marcas escuras com pouca pressão | Lápis de grafite comuns |
-| Pastéis a óleo | Cor intensa, sem água nem pincel | Lápis de cera grossos |
-| Argila de secagem ao ar | Apertar e moldar, sem forno | Massa de modelar, identificada como não tóxica |
-| Fita-cola de pintor | Mantém o papel no sítio | Fita de pintor |
-| Tabuleiro com rebordo | Mantém os materiais juntos e apanha derrames | Tabuleiro de forno com rebordo |
+| Pincéis grossos, 1 polegada ou mais | Traços largos, fáceis de segurar | Pincéis de espuma |
+| Caixa de aguarelas, 12 cores | Cores prontas a usar, sem misturar | Caixa de marca branca ou alguns tubos |
+| Papel grosso, 140 lb ou 300 gsm | Aguenta a água sem enrugar | Cartão grosso ou bloco de técnicas mistas |
+| Cola em bastão | Colagem limpa, sem pingos | Qualquer cola em bastão não tóxica |
+| Lápis macios, 2B ou 4B | Traços escuros com pouca pressão | Lápis de grafite comuns |
+| Pastéis de óleo | Cor intensa, sem água nem pincel | Lápis de cera grossos |
+| Barro de secagem ao ar | Apertar e moldar, sem forno | Massa de modelar, identificada como não tóxica |
+| Fita-cola de pintor | Mantém o papel no lugar | Fita de pintor |
+| Tabuleiro com rebordo | Mantém o material junto e apanha derrames | Tabuleiro de forno com rebordo |
 | Avental ou camisola velha de algodão | Protege a roupa | Uma camisola velha vestida ao contrário |
 
-Confirme nos rótulos da cola, da argila e da tinta se há alergénios, e procure a indicação de não tóxico. Os cartões de atividade, como [Mosaico com papel rasgado](/activity/tear-paper-mosaic/) e [Pintar com aguarela](/activity/paint-with-watercolors/), usam apenas estes itens básicos.
+Convém verificar os rótulos da cola, do barro e da tinta quanto a alergénios, e procurar a indicação de não tóxico. Os cartões de atividade, como [Mosaico de papel rasgado](/activity/tear-paper-mosaic/) e [Pintar com aguarelas](/activity/paint-with-watercolors/), usam apenas estes materiais básicos.
 
-## Que adaptações ajudam com artrite, baixa visão ou trabalhar na cama?
+## Que adaptações ajudam em caso de artrite, visão reduzida ou trabalho na cama?
 
-**Artrite.** Envolva os cabos com fita de espuma para os tornar mais grossos e fáceis de segurar. Escolha pincéis e marcadores leves. Use uma pinça ou fita-cola para prender o papel, para que a pessoa não tenha de carregar com força. Apoie o antebraço na mesa.
+**Artrite.** Envolva as pegas em fita de espuma para as tornar mais grossas e mais fáceis de agarrar. Escolha pincéis e marcadores leves. Use um clipe ou fita-cola para prender o papel, de modo a não ser preciso pressionar. Apoie o antebraço na mesa.
 
-**Baixa visão.** Use cores de alto contraste, como um marcador preto em papel branco, e temas simples e bem definidos, como uma única flor. Coloque um bom candeeiro ao lado para reduzir o encandeamento. O cartão [Arranjar flores juntos](/activity/arrange-flowers-together/) inclui uma versão para baixa visão.
+**Visão reduzida.** Use cores de alto contraste, como um marcador preto sobre papel branco, e temas simples e bem marcados, como uma única flor. Coloque um bom candeeiro ao lado, para reduzir o reflexo. O cartão [Arranjar flores em conjunto](/activity/arrange-flowers-together/) inclui uma versão para visão reduzida.
 
-**Trabalhar na cama.** Use uma bandeja de colo ou uma prancheta apoiada em almofadas. Coloque um tapete antiderrapante por baixo do papel. Um pequeno candeeiro de pinça que se prende à cabeceira ou a uma prateleira ajuda. Mantenha o kit com poucos itens, como pastéis a óleo, uma cola em bastão e um cartão para trabalhar.
+**Trabalhar na cama.** Use uma bandeja de colo ou uma prancheta apoiada em almofadas. Coloque um tapete antiderrapante por baixo do papel. Um pequeno candeeiro de pinça, que se prende à cabeceira ou a uma prateleira, ajuda. Mantenha o kit reduzido a poucos itens, como pastéis de óleo, uma cola em bastão e um cartão para trabalhar.
 
 ## O que deve evitar?
 
 - Purpurina, contas soltas e autocolantes pequenos, que podem ir parar à boca.
-- Tintas à base de solventes, colas em spray e verniz sem boa ventilação.
-- X-ato e pistolas de cola quente. Faça você mesmo qualquer corte, com antecedência.
-- Frascos abertos de líquidos que possam tombar.
-- Kits infantis de arte com desenhos animados. Muitos adultos acham isso desmotivador.
-- Kits grandes que sente pressão para usar por inteiro.
+- Tintas com solventes, colas em spray e verniz sem boa ventilação.
+- Cutters e pistolas de cola quente. Faça os cortes antecipadamente.
+- Frascos abertos de líquidos que possam entornar-se.
+- Conjuntos de arte infantis com desenhos animados. Muitos adultos acham-nos pouco apelativos.
+- Kits grandes que a pessoa sente pressão para usar por completo.
 
-## Como guardar o kit para que esteja pronto em um minuto?
+## Como guardar o kit para estar pronto num minuto?
 
-Use uma única caixa ou tabuleiro transparente com tampa para tudo. Deixe os pincéis num copo, com as cerdas para cima. Guarde lápis e pastéis num compartimento de caixa de sapatos, e deixe o papel plano por baixo da tampa. Guarde a caixa num sítio de fácil acesso e fora do alcance de animais de estimação e crianças pequenas. Verifique a argila e a tinta todos os meses e substitua o que tiver secado. Cole uma lista curta por dentro da tampa, para que qualquer pessoa saiba o que falta. Na hora de pintar, pegue no tabuleiro e pronto, já pode começar.
+Use uma caixa ou tabuleiro transparente, com tampa, para tudo. Guarde os pincéis num copo, com as cerdas para cima. Mantenha os lápis e os pastéis num compartimento de caixa de sapatos, e deixe o papel plano por baixo da tampa. Guarde a caixa num sítio de fácil acesso e fora do alcance de animais de estimação e de crianças pequenas. Verifique o barro e a tinta todos os meses, e substitua o que tiver secado. Prenda dentro da tampa uma lista curta, para que qualquer pessoa perceba o que falta. Quando chegar a altura de pintar, levante o tabuleiro e está pronto para começar.
 
-O [guia de atividades sensoriais](/creative-calm/sensory-activities-for-adults/) tem mais ideias de materiais para tocar e manusear, e o cartão [Fazer um painel de texturas](/activity/make-a-texture-board/) usa muitos dos mesmos itens básicos. Para uma visão mais completa da atividade, veja o [guia de artes e artesanato](/crafts/easy-crafts-for-adults/).
+O [guia de atividades sensoriais](/creative-calm/sensory-activities-for-adults/) tem mais ideias de materiais para tocar e manusear, e o cartão [Fazer um painel de texturas](/activity/make-a-texture-board/) usa muitos dos mesmos materiais básicos. Para uma visão mais completa da atividade, veja o [guia de artes e artesanato](/crafts/easy-crafts-for-adults/).

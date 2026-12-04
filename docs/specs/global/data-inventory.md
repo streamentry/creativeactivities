@@ -19,9 +19,11 @@ These are written by the site's own code. None is sent to Creative Activities. E
 | Name | Kind | Written by | What it holds | Sent off the device? | Kept until |
 |---|---|---|---|---|---|
 | `ca-saved-activities-v1` | local storage | `site/src/lib/saved-activities.ts` (activity page, Save) | Short names of activities saved for later, up to 60 | No | The reader removes them or clears site data |
+| `ca-collections-v1` | local storage | `site/src/lib/saved-collections.ts` (activity page, Collections, WEB-028) | Named collections of saved activities, up to 20 collections of 60 activities each: each collection's name and the short names of its activities, plus a format version. Names can contain personal information; the page warns about this | No. Downloaded files, made on the device, hold the same names and short names and are not sent anywhere | The reader removes them or clears site data |
 | `ca-paths-v1` | local storage | `site/src/lib/paths.ts` (the four-week path pages) | For each path, the week a person chose to start at and the weeks they skipped, as week numbers (stored as 0 to 3) | No | The reader forgets a path's place on its page or removes it on `/your-data/`, or clears site data |
 | `ca-what-i-have-v1` | local storage | `site/src/lib/what-i-have.ts` (What I have page) | Short names of the everyday items ticked on the What I have page, from a fixed list | No | The reader clears the list on the page or removes it on `/your-data/`, or clears site data |
 | `ca-tried-activities-v1` | local storage | `site/src/lib/activity-feedback.ts` (activity page, "We tried this") | Short names of activities marked as tried, up to 200 | The first mark for each activity sends `activity_started_confirmed` (section 3) | As above |
+| `ca-made-notes-v1` | local storage | `site/src/lib/made-list.ts` (My made list page, `/made/`, COM-024) | An optional short note the reader wrote for each activity on My made list, up to 280 characters of plain text each, up to 200 notes, keyed by activity short name. The list of tried activities is `ca-tried-activities-v1` | No | As above; the reader clears a note by emptying it, or removes all notes on `/your-data/` |
 | `ca-analytics-consent-v1` | local storage | `site/src/lib/consent.ts`, set by `ConsentBar.astro` and the privacy page choice | `granted` or `denied`; absent until the visitor answers | No. It decides whether Google Tag Manager loads at all | As above; deleting it on `/your-data/` makes the site ask again |
 | `gm-today-notes-v1` | local storage | `site/src/lib/today/notes.ts` (Today page) | The reader's own notes, up to 280 characters each, with the day, outcome and time of day | No | As above |
 | `gm-text-size` | local storage | `site/src/components/TextSize.astro` | `standard` or `large` | No | As above |
@@ -31,6 +33,7 @@ These are written by the site's own code. None is sent to Creative Activities. E
 | `gm-line-length` | local storage | `site/src/lib/display-settings.ts` (`LINE_LENGTH_KEY`), set by `site/src/components/TextSize.astro` | `short`; absent means standard lines | No | As above |
 | `gm-spacing` | local storage | `site/src/lib/display-settings.ts` (`SPACING_KEY`), set by `site/src/components/TextSize.astro` | `more`; absent means standard spacing | No | As above |
 | `gm-play-settings` | local storage | `site/src/games/shared/settings.ts` | Game sound on or off | No | As above |
+| `gm-place-v1-` plus the game's short name (one key per game, not the photo games) | local storage | `site/src/games/shared/place.ts`, written when a person rests in a game (`GameFrame.tsx`), removed by Start again or Start fresh | The game's own board as JSON, in an envelope with version 1; no timestamps, scores or photos. Absent until the person rests in that game | No | As above |
 | `gm_lang` | cookie, one year, `SameSite=Lax`, path `/` | `site/src/components/LanguageChoice.astro` through `site/src/lib/language-choice.ts`, and expired by `site/src/pages/your-data.astro` | The language code the reader chose | Sent to the site's host with each page request, as every cookie is | One year, or until removed |
 
 Not used by the site: `sessionStorage`, IndexedDB, Cache Storage, service workers, and any other cookie. Only two files write a cookie (`LanguageChoice.astro` and `your-data.astro`); the test checks this.
@@ -59,6 +62,8 @@ Source: `lib/`. All of this stays on the device, in the app's own storage. The a
 | `gm.gentle.preferences` | `features/gentle_activities/data/gentle_preferences.dart` | Gentle activity preferences |
 | `reminder_enabled`, `reminder_weekdays`, `reminder_hour`, `reminder_minute` | `features/reminders/data/reminder_settings.dart` | Optional reminder time and days, if the reader set one |
 | `wellbeing.momentDays.v1` | `features/wellbeing/data/moment_history.dart` | Days on which the reader recorded a moment |
+| `personal_plan.v1` | `features/plan/data/personal_plan.dart` | The reader's plan for a visit: a title, a short note and up to five activities |
+| `material_ticks.v1` | `features/materials/data/material_ticks.dart` | Which materials the reader ticked as "I have this", per activity |
 | `review_finished_games`, `review_play_days`, `review_last_play_day`, `review_finished_since_home`, `review_last_asked_ms` | `shared/rating/review_request.dart` | Counts used to decide when to ask for a store review; no identifier is sent |
 | `share_completed_games`, `share_has_shared`, `share_declines`, `share_last_asked_ms` | `shared/sharing/share_invitation.dart` | Counts used to decide when to offer sharing |
 | `Music_Key`, `Sound_Key` | `data/models/sound_setting.dart` | Music and sound on or off |

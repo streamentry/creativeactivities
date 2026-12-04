@@ -1,25 +1,30 @@
 ---
-title: "Mga Aktibidad sa Grupong Sining para sa mga Nakatatanda"
-seoTitle: "Grupong Sining para sa mga Adulto at Nakatatanda"
-description: "Grupong sining para sa mga adulto at nakatatanda: pumili ng proyekto para sa tatlo hanggang walong tao, ihanda ang mesa, at bigyan ng papel ang bawat isa."
+title: "Mga Gawaing Pansining sa Grupo para sa mga Nakatatanda"
+seoTitle: "Mga Gawaing Pansining sa Grupo para sa Adulto at Nakatatanda"
+description: "Sining sa grupo para sa adulto at nakatatanda: paano pumili ng proyekto para sa tatlo hanggang walong tao, ayusin ang mesa, at bigyan ang bawat isa ng makabuluhang papel. Payak, mura at madaling itigil."
 section: activities
 order: 34
 updated: 2026-11-13
 translatedFrom: 2026-11-13
 summary: >-
-  Ang mabubuting grupong sining para sa mga nakatatanda ay simple, angkop sa mga adulto, at madaling itigil. Pumili ng proyektong may kaunting hakbang, ihanda ang isang mesa para sa tatlo hanggang walong tao, at magpasya nang maaga kung ang lahat ay gagawa ng iisang likhang-sining o kani-kaniyang likha. Bigyan ng tunay na papel ang mga mas gustong manood, at tapusin nang mahinahon ang sesyon bago pa mapagod ang sinuman. Ito ay mga karaniwang aktibidad sa sining, hindi art therapy.
+  Ang magandang sining sa grupo para sa mga nakatatanda ay payak, pang-adulto at
+  madaling itigil. Pumili ng proyektong kaunti ang hakbang, ihanda ang isang mesa
+  para sa tatlo hanggang walong tao, at magpasya nang maaga kung iisang likha ang
+  gagawin ng lahat o kanya-kanyang likha. Bigyan ng tunay na papel ang mga mas
+  gustong manood, at tapusin nang maayos ang sesyon bago pa mapagod ang sinuman.
+  Ito ay ordinaryong malikhaing gawain, hindi art therapy.
 keyPoints:
-  - "Pumili ng proyektong may kaunting hakbang, isang mesa, at murang materyales, tulad ng kadena ng papel, mosaic ng pinunit na papel, o garapong may bulaklak."
-  - "Ayusin ang upuan ng lahat para makita nila ang gitna ng mesa, na may magandang ilaw at plastic na mantel sa ilalim ng ginagawa."
-  - "Magpasya nang maaga kung ang grupo ay gagawa ng iisang likha o kani-kaniyang piraso na pagsasamahin sa dulo."
-  - "Bigyan ng tunay na papel ang mga mas gustong manood, tulad ng tagapili ng kulay o tagabantay ng tray, at isang upuan sa bilog."
-  - "Tapusin bago mapagod ang mga tao, pasalamatan ang lahat sa kanilang oras, at ituring na magandang sesyon ang maagang pagtigil."
+  - "Pumili ng proyektong kaunti ang hakbang, isang mesa lang at murang materyales, gaya ng kadena ng papel, mosaic na gawa sa punit na papel, o garapong may bulaklak."
+  - "Paupuin ang lahat na kita ang gitna ng mesa, na may magandang ilaw at plastik na tela sa ilalim ng ginagawa."
+  - "Magpasya nang maaga kung iisang likha ang gagawin ng grupo o hiwa-hiwalay na likha na pagsasamahin sa dulo."
+  - "Bigyan ng tunay na papel ang mga mas gustong manood, gaya ng tagapili ng kulay o tagapag-ingat ng tray, at ng upuan sa bilog."
+  - "Tapusin bago mapagod ang mga tao, pasalamatan ang lahat sa kanilang oras, at ituring na magandang sesyon ang maagang pagtatapos."
 faq:
-  - q: "Ilang tao ang angkop sa isang grupong aktibidad sa sining?"
-    a: "Ang tatlo hanggang walong tao ay magandang bilang para sa isang katulong. Kung higit sa walo, gumamit ng dalawang mesa at ikalawang katulong para walang masyadong maghintay ng tulong. Maayos ang halo-halong kakayahan kapag may maliit at malinaw na gawain ang bawat tao."
-  - q: "Pareho ba ang grupong sining sa art therapy?"
-    a: "Hindi. Ang art therapy ay propesyon sa kalusugang pangkaisipan na isinasagawa ng sinanay at lisensyadong therapist. Ang mga grupong aktibidad sa sining ay karaniwang malikhaing gawain na maaaring pamunuan ng mga pamilya at kawani. Hindi ito therapy at hindi lunas sa anumang kondisyon."
-  - q: "Ano ang gagawin kung ayaw sumali ng isang tao?"
+  - q: "Ilang tao ang angkop sa gawaing pansining sa grupo?"
+    a: "Ang tatlo hanggang walong tao ay magandang bilang para sa isang tagatulong. Kapag higit sa walo, gumamit ng dalawang mesa at pangalawang tagatulong upang hindi masyadong maghintay ang sinuman. Maayos ang halo-halong kakayahan kapag may maliit at malinaw na gawain ang bawat isa."
+  - q: "Pareho ba ang sining sa grupo at art therapy?"
+    a: "Hindi. Ang art therapy ay propesyon sa kalusugan ng isip na isinasagawa ng mga sinanay at sertipikadong therapist. Ang mga gawaing pansining sa grupo ay ordinaryong malikhaing gawain na maaaring pangasiwaan ng pamilya at kawani. Hindi ito therapy at hindi ito paggamot sa anumang kondisyon."
+  - q: "Paano kung ayaw sumali ng isang tao?"
     a: "Mag-alok ng papel o upuan na malapit sa mesa. Ang panonood ay tunay na paraan ng pakikilahok. Huwag pilitin ang sinuman na sumali, at manatiling bukas ang imbitasyon para sa susunod na pagkakataon."
 sources:
   - title: "Music / Art Therapy, Alzheimer's & Dementia"
@@ -42,54 +47,54 @@ related: [activities/care-home-groups, activities/ideas, activities/arts-and-cra
 health: false
 ---
 
-Ang sesyon ng grupong sining ay nagbibigay sa maliit na pangkat ng bagay na magagawa nang magkakasama, sa bilis na angkop sa bawat tao. Para ito sa mga coordinator ng aktibidad, mga boluntaryo, at mga pamilyang nagpapatakbo ng mesa para sa tatlo hanggang walong tao. Tinatalakay nito ang pagpili ng proyekto, ang pag-aayos ng silid, at ang pagbibigay ng bahagi sa lahat, kasama ang mga mas gustong manood.
+Ang sesyon ng sining sa grupo ay nagbibigay sa maliit na bilog ng mga tao ng gawaing magkakasama, sa bilis na angkop sa bawat isa. Para ang pahinang ito sa mga tagapag-ugnay ng aktibidad, boluntaryo at pamilyang nangangasiwa ng mesa para sa tatlo hanggang walong tao. Tinatalakay nito ang pagpili ng proyekto, pag-aayos ng silid, at pagbibigay ng bahagi sa bawat isa, kasama ang mga mas gustong manood.
 
-Una, isang paglilinaw sa mga termino. Ang [art therapy](/activities/art-therapy-or-creative-activity/) ay propesyon sa kalusugang pangkaisipan na isinasagawa ng mga sinanay na therapist, na marami sa kanila ay may kredensyal para sa gawaing iyon. Ang pahinang ito ay tungkol sa mga karaniwang malikhaing aktibidad. Walang dito na therapy.
+Isang paalala muna tungkol sa mga termino. Ang [art therapy](/activities/art-therapy-or-creative-activity/) ay propesyon sa kalusugan ng isip na isinasagawa ng mga sinanay na therapist, na marami ay may kredensiyal para sa gawaing iyon. Ang pahinang ito ay tungkol sa ordinaryong malikhaing gawain. Walang dito na therapy.
 
-## Paano pumili ng grupong aktibidad sa sining?
+## Paano pumili ng gawaing pansining sa grupo?
 
-Pumili ng bagay na kaunti ang kailangang kasanayan, may kaunting hakbang, at maaaring itigil anumang oras. Ayon sa [gabay sa aktibidad](https://www.alz.org/help-support/caregiving/daily-care/activities) ng Alzheimer's Association, ang mga aktibidad ay dapat tumugma sa kakayahan at dating interes ng mga tao, panatilihing simple, at ang pokus ay ang proseso sa halip na ang resulta. Ang mabubuting pagpipilian ay gumagamit ng isang mesa at mga materyales na kayang linisin sa loob ng ilang minuto. Para sa higit pang impormasyon tungkol sa pagpapatakbo ng grupo sa mga pasilidad ng pangangalaga, tingnan ang [gabay sa mga grupo sa care home](/crafts/craft-group-sessions/) at ang [gabay sa mga ideya ng aktibidad](/activities/ideas/).
+Pumili ng bagay na kaunti ang kasanayang kailangan, kaunti ang hakbang, at maaaring itigil anumang oras. Ipinapayo ng [gabay sa mga aktibidad](https://www.alz.org/help-support/caregiving/daily-care/activities) ng Alzheimer's Association na itugma ang mga aktibidad sa kakayahan at nakaraang interes ng mga tao, panatilihing payak ang mga ito, at tumuon sa proseso sa halip na sa resulta. Ang magagandang pagpipilian ay gumagamit ng isang mesa at mga materyales na kayang linisin sa loob ng ilang minuto. Para sa higit pang impormasyon tungkol sa pagpapatakbo ng grupo sa mga pasilidad ng pangangalaga, tingnan ang [gabay sa mga grupo sa care home](/crafts/craft-group-sessions/) at ang [gabay sa mga ideya ng aktibidad](/activities/ideas/).
 
-## Paano dapat ayusin ang silid at ang mesa?
+## Paano dapat ayusin ang silid at mesa?
 
-- Ayusin ang upuan ng mga tao nang magkakaharap, o sa maluwag na bilog, para makita ng lahat ang gitna.
-- Gumamit ng isang mesa para sa hindi hihigit sa apat na tao. Para sa walo, gumamit ng dalawang maliit na mesa na magkatabi.
-- Ilagay ang materyales ng bawat tao sa parehong lugar tuwing sesyon, para matutunan nila kung nasaan ang mga gamit.
-- Takpan ang mesa ng plastic na mantel, at gumamit ng pantay na ilaw na walang silaw sa papel.
+- Paupuin ang mga tao nang magkaharap, o sa maluwag na bilog, upang makita ng lahat ang gitna.
+- Gumamit ng isang mesa para sa hindi lalampas sa apat na tao. Para sa walo, gumamit ng dalawang maliit na mesa na magkatabi.
+- Ilagay ang materyales ng bawat isa sa iisang lugar tuwing sesyon, upang matutunan nila kung nasaan ang mga gamit.
+- Takpan ang mesa ng plastik na tela, at gumamit ng pantay na ilaw na walang silaw sa papel.
 - Panatilihing malinaw ang daan papunta sa pinto, at mag-alok ng upuang may sandalan sa braso para sa sinumang kailangang tumayo.
-- Maghugas ng kamay bago at pagkatapos, at panatilihing malapit ang basang tela.
+- Maghugas ng kamay bago at pagkatapos, at ilapit ang basang tela.
 
-## Dapat bang iisang likha ang gawin ng lahat o kani-kaniya?
+## Dapat bang gumawa ang lahat ng iisang likha o kanya-kanya?
 
-Parehong gumagana. Ang iisang likha, tulad ng kadena ng papel o mosaic, ay nagbibigay ng dahilan para mag-usap at ng resultang magkakasama nilang ginawa. Ang kani-kaniyang piraso ay nagpapahintulot sa bawat tao na itakda ang sariling bilis. Maraming grupo ang gumagawa ng pareho: bawat tao ay gumagawa ng tile o kard, at pinagsasama ang mga tile sa isang display sa dulo. Magtanong muna bago ipakita ang gawa ng sinuman, at ipakita lamang kung saan gugustuhin ng taong iyon na makita ito.
+Parehong gumagana. Ang iisang likha, gaya ng kadena ng papel o mosaic, ay nagbibigay ng dahilan para mag-usap at ng resultang magkakasama ninyong ginawa. Ang kanya-kanyang likha naman ay nagbibigay-daan sa bawat isa na magtakda ng sariling bilis. Madalas gawin ng maraming grupo ang pareho: bawat isa ay gumagawa ng tile o kard, at pinagsasama ang mga tile sa isang display sa dulo. Magtanong muna bago ipakita ang likha ng sinuman, at ipakita lamang ito kung saan gusto ng taong iyon na makita.
 
-## Anong mga papel ang nakatutulong sa mga mas gustong manood?
+## Anong mga papel ang nakakatulong sa mga mas gustong manood?
 
-Hindi lahat ay gustong humawak ng brotsa, at ayos lang iyon. Mag-alok ng mga papel na totoo at hindi pekeng gawain:
+Hindi lahat ay gustong humawak ng brush, at ayos lang iyon. Mag-alok ng mga papel na totoo, hindi kunwari:
 
 - **Tagapili ng kulay.** Itaas ang mga garapon at itanong kung aling kulay ang susunod.
-- **Tagabantay ng tray.** Panatilihing abot ng grupo ang dagdag na papel at pandikit.
-- **Mambabasa.** Basahin ang susunod na hakbang, o isang maikling tula sa pagitan ng mga piraso.
-- **Tagamasid.** Ang panonood at pagbibigay ng puna sa gawa ay buong papel. Sabihin ito nang malakas para walang makaramdam na naiiwan.
+- **Tagapag-ingat ng tray.** Panatilihing abot ng grupo ang dagdag na papel at pandikit.
+- **Tagabasa.** Basahin ang susunod na hakbang, o maikling tula sa pagitan ng mga likha.
+- **Tagamasid.** Ang panonood at pagbibigay ng puna sa gawa ay buong papel. Sabihin ito nang malakas para walang makaramdam na naiwan.
 
-Bigyan ang tagamasid ng upuan sa bilog, hindi sa likuran ng silid.
+Bigyan ang tagamasid ng upuan sa bilog, hindi sa likod ng silid.
 
-## Aling mga ideya ng grupong sining ang pinakamahusay?
+## Aling mga ideya ng sining sa grupo ang pinakamahusay?
 
-| Aktibidad | Materyales | Pinakaangkop para sa |
+| Aktibidad | Mga materyales | Pinakaangkop para sa |
 | --- | --- | --- |
-| [Gumawa ng kadena ng papel na palamuti](/activity/make-a-paper-chain-garland/) | Mga piraso ng kulay na papel, glue stick | Mga grupo ng anumang laki |
-| [Mosaic ng pinunit na papel](/activity/tear-paper-mosaic/) | Kulay na papel, glue stick, kard | Mga taong mas gustong walang gunting |
-| [Mag-ayos ng bulaklak nang magkasama](/activity/arrange-flowers-together/) | Isang garapon at ilang tangkay | Palamuti sa gitna ng mesa |
+| [Gumawa ng kadena ng papel na palamuti](/activity/make-a-paper-chain-garland/) | Mga guhit ng kulay na papel, pandikit na stick | Grupo ng anumang laki |
+| [Mosaic na gawa sa punit na papel](/activity/tear-paper-mosaic/) | Kulay na papel, pandikit na stick, karton | Mga mas gustong walang gunting |
+| [Magsaayos ng bulaklak nang magkakasama](/activity/arrange-flowers-together/) | Isang garapon at ilang tangkay | Palamuti sa gitna ng mesa |
 | [Gumawa ng family tree ng mga kamay](/activity/make-a-family-tree-of-hands/) | Lapis, papel, iginuhit na puno | Mga pamilya at halo-halong edad |
-| [Pinturahan ang batong pampamamahay](/activity/paint-a-garden-stone/) | Non-toxic na acrylic na pintura, makinis na bato | Maaraw na silid o labas sa lilim |
-| [Gumawa ng kard ng pagbati](/activity/make-a-greeting-card/) | Nakatuping kard, ilang larawan, maikling mensahe | Pagpapadala ng bagay sa isang tao |
-| [Gumuhit habang may musika](/activity/draw-to-music/) | Papel, krayola, isang recording | Tahimik na grupo na may halo-halong kasanayan |
+| [Magpinta ng bato para sa hardin](/activity/paint-a-garden-stone/) | Non-toxic na acrylic na pintura, makinis na bato | Maaraw na silid o labas sa lilim |
+| [Gumawa ng greeting card](/activity/make-a-greeting-card/) | Nakatuping kard, ilang larawan, maikling mensahe | Pagpapadala ng bagay sa isang tao |
+| [Gumuhit habang may musika](/activity/draw-to-music/) | Papel, krayola, isang recording | Tahimik na grupo na magkakaiba ang kasanayan |
 
-Nakalista sa bawat kard ang mas madaling bersyon. Simulan sa isa na tumutugma sa sigla ng grupo sa araw na iyon.
+Nakalista sa bawat kard ang mas madadaling bersyon. Simulan sa isang angkop sa sigla ng grupo sa araw na iyon.
 
-## Paano tapusin nang mahinahon ang sesyon?
+## Paano tatapusin nang maayos ang sesyon?
 
-Magbigay ng malinaw na paalala bago matapos, sa mahinahong tinig: "May mga sampung minuto pa tayo." Pagkatapos, hayaang tapusin ng mga tao ang isang linya o isang tupi, sa halip na huminto sa gitna ng guhit. Ilagay ang tapos nang gawa kung saan makikita ng lahat, o hayaang iuwi ng bawat tao ang kanilang piraso. Pasalamatan ang grupo sa kanilang oras, hindi sa resulta.
+Magbigay ng malinaw na paunang abiso bago matapos, sa mahinahong boses: "Mga sampung minuto na lang ang natitira." Pagkatapos, hayaang tapusin ng mga tao ang isang linya o tupi, sa halip na tumigil sa gitna ng pagguhit. Ilagay ang tapos na gawa kung saan makikita ng lahat, o hayaang iuwi ng bawat isa ang kanyang likha. Pasalamatan ang grupo sa kanilang oras, hindi sa resulta.
 
-Ayos lang ang maagang pagtigil. Kung may sinumang mabalisa, huminto muna, mag-alok ng tahimik na upuan at isang tasa ng tsaa, at subukan ulit sa ibang araw. Ang sesyong nagtatapos sa maikling usapan at may kapanatagan ay magandang sesyon.
+Okay lang ang maagang pagtatapos. Kung may sinumang mabahala, huminto, mag-alok ng tahimik na upuan at isang tasa ng tsaa, at subukan ulit sa ibang araw. Magandang sesyon ang nagtatapos sa maikling usapan at may kapanatagan.

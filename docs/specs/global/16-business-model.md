@@ -230,7 +230,7 @@ Risks / not doing: any course that teaches therapy techniques. Not in scope.
 ### Children
 
 ### BIZ-018 · No paid child content and no in-app purchases for children
-Priority P0 · Phase S2 · Status new · Pillars: GROW
+Priority P0 · Phase S2 · Status partial · Pillars: GROW
 Why: [R2 §5] shows that the trusted kids' apps (Khan Academy Kids, PBS KIDS, CBeebies Learn) have no ads and no purchases. [R5 §5.1] names COPPA and the UK Age Appropriate Design Code, which set high-privacy defaults and ban nudges to share data.
 What: all child-directed content is free, with no purchases inside it. No child accounts. Paid products for families (BIZ-007) are sold to adults, and their pages make no child-directed claim.
 Acceptance:
@@ -239,6 +239,7 @@ Acceptance:
 - Compliance review by counsel before any child-directed paid product is sold.
 Depends on: [trust, safety, accessibility and privacy](14-trust-safety-accessibility-privacy.md).
 Risks / not doing: paid kids' subscription boxes. Not in scope; [R2 §2] shows the price opacity this category often has.
+Status note (2026-11-22): guard added. `site/scripts/child-purchase-rules.mjs` holds the patterns; `check-site` checks every `/kids/` page in `dist/` (English and translated) and `site/src/lib/child-purchase.test.ts` checks the kids sources, the components and layouts they render, and the shared UI strings. Built site: 0 hits. Open: translated wording is not matched by the English patterns; the App Store and Google Play download buttons on kids pages are free-app links, not purchase links, so they are not flagged; counsel review (acceptance) not done.
 
 ---
 

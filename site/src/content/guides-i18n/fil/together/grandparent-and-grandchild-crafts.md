@@ -1,27 +1,33 @@
 ---
-title: "Mga Craft ng Lolo at Apo: May Papel ang Bawat Isa"
-seoTitle: "Mga Craft na Gagawin ng Lolo at Apo Nang Magkasama"
-description: "Mga craft na magagawa ng lolo o lola at bata nang magkasama, may malinaw na papel ang bawat isa, at mga paalala sa kaligtasan para sa maliliit na bata."
+title: "Sining ng Lolo o Lola at Apo: Malinaw na Papel para sa Bawat Isa, Ligtas para sa Bata"
+seoTitle: "Sining ng Lolo o Lola at Apo na Gagawin Nang Magkasama"
+description: "Mga sining na magagawa ng lolo o lola at bata nang magkasama, may malinaw na papel para sa bawat isa, mga paalala sa kaligtasan para sa maliliit na bata, at mas madaling bersyon para sa limitadong hawak."
 section: together
 order: 70
 published: 2026-11-15
 updated: 2026-11-15
 translatedFrom: 2026-11-15
 summary: >-
-  Ang magandang craft ay nagbibigay sa lolo o lola at bata ng gagawin nang magkasama. Ang lolo o lola ang pumipili, nagkukuwento at nagpapasya kung saan ilalagay ang mga bagay. Ang bata ang gumagawa ng mga bahaging gamit ang kamay. Itinatakda ng pahinang ito ang papel ng bawat isa, inililista ang mga craft na angkop sa iba't ibang edad at kakayahan sa paghawak, at ipinapaliwanag ang mga hakbang sa kaligtasan para sa maliliit na bata, kasama kung ano ang dapat iwasan para sa mga batang wala pang tatlong taong gulang.
+  Ang magandang sining ay nagbibigay sa lolo o lola at bata ng gagawin nang
+  magkasama. Ang lolo o lola ang pumipili, nagkukuwento at nagpapasya kung saan
+  ilalagay ang mga bagay. Ang bata ang gumagawa ng mga bahaging nangangailangan ng
+  kamay. Inilalatag ng pahinang ito ang papel ng bawat isa, naglilista ng mga sining
+  na angkop sa iba-ibang edad at hawak, at ipinapaliwanag ang mga hakbang sa
+  kaligtasan para sa maliliit na bata, kasama kung ano ang dapat iwan para sa mga
+  wala pang tatlong taon.
 keyPoints:
-  - "Itakda ang mga papel bago magsimula. Ang lolo o lola ang pumipili at nagkukuwento, at ang bata ang gumagawa ng mga bahaging gamit ang kamay."
-  - "Para sa batang wala pang tatlong taong gulang, huwag gumamit ng maliliit na bahagi gaya ng kuwintas, butones, maliliit na bato at tuyong beans, at manatiling malapit ang isang matanda."
-  - "Gumamit ng mga materyales na mahuhugasan at non-toxic, at pumunit ng papel sa halip na gupitin ito kung kaya."
-  - "Pumili ng mga craft na maaaring gawin habang nakaupo, na may iisang tapos na gawa na pinagsasaluhan, gaya ng kard, papel na bangka o puno ng pamilya na gawa sa mga kamay."
-  - "Iangkop ang paghawak at mga kasangkapan para sa lolo o lola, sa halip na baguhin ang craft."
+  - "Itakda ang papel bago magsimula. Ang lolo o lola ang pumipili at nagkukuwento, at ang bata ang gumagawa ng bahaging gamit ang kamay."
+  - "Para sa mga batang wala pang tatlong taon, iwan ang maliliit na piyesa gaya ng kuwintas, butones, maliliit na bato at tuyong beans, at manatili ang adulto sa malapit."
+  - "Gumamit ng materyales na madaling hugasan at non-toxic, at punitin ang papel sa halip na gupitin kung kaya."
+  - "Pumili ng sining na puwedeng gawin nang nakaupo, na may iisang tapos na produkto, gaya ng kard, bangkang papel o family tree ng mga kamay."
+  - "I-angkop ang hawak at kagamitan para sa lolo o lola, sa halip na baguhin ang sining mismo."
 faq:
   - q: "Paano ko ipapaliwanag sa bata na may pagbabago sa alaala ang lolo o lola?"
-    a: "Gumamit ng maikli at tapat na salita, gaya ng 'Nagbabago ang alaala ni Lola, kaya maaaring makalimutan niya ang ilang bagay o maikwento ang parehong kuwento nang dalawang beses. Gusto pa rin niyang marinig ang tungkol sa araw mo.' Mahusay na nakakaangkop ang mga bata kapag malinaw ang isang katotohanan at malinaw ang kanilang gawain."
+    a: "Gumamit ng maikli at tapat na salita, gaya ng 'Nagbabago ang alaala ni Lola kaya baka makalimutan niya ang ilang bagay o maikuwento nang dalawang beses ang isang kuwento. Gusto pa rin niyang marinig ang tungkol sa araw mo.' Nakakaya ng mga bata ang malinaw na katotohanan at malinaw na papel."
   - q: "Paano kung ulitin ng lolo o lola ang isang kuwento habang gumagawa?"
-    a: "Ayos lang iyon. Sabihin sa bata na 'Ikuwento mo pa sa akin,' at muling tamasahin ang kuwento. Ang craft ay tungkol sa oras na magkasama, hindi sa pagtiyak na tama ang lahat."
-  - q: "Gaano katagal dapat ang craft?"
-    a: "Maglaan ng labinlima hanggang tatlumpung minuto sa paggawa, at pagkatapos ay magpahinga sa isang bagay na madali, gaya ng meryenda o maikling lakad. Tumigil habang gusto pa rin nilang dalawa magpatuloy, kung maaari."
+    a: "Ayos lang iyon. Sabihin sa bata na itanong ang 'Ikuwento mo pa,' at i-enjoy muli ang kuwento. Ang sining ay tungkol sa oras na magkasama, hindi sa tamang pagkakasagot."
+  - q: "Gaano katagal dapat ang sining?"
+    a: "Magplano ng labinlimang hanggang tatlumpung minutong paggawa, saka sumunod ang isang bagay na magaan, gaya ng meryenda o maikling lakad. Tumigil habang gusto pa nilang dalawa magpatuloy, kung kaya."
 sources:
   - title: "Music and art"
     publisher: "Alzheimer's Association"
@@ -32,71 +38,71 @@ health: false
 crisisRoute: false
 ---
 
-Madalas naghahanap ang mga lolo o lola at apo ng gagawin nang magkasama na hindi screen. Ang craft ay nagbibigay sa bawat isa ng gawain. Itinuturing na nasa hustong gulang at may sariling papel at opinyon ang lolo o lola, at pinagkakatiwalaan ang bata ng totoong gawain. Itinatakda ng pahinang ito ang papel ng bawat isa, maikling listahan ng mga craft na angkop sa iba't ibang edad at kakayahan sa paghawak, at ang mga hakbang sa kaligtasan para sa maliliit na bata. Para sa iba pang pares ng gawain, tingnan ang [hub ng mga gawain ng lolo o lola at apo](/grandparent-grandchild-activities/).
+Madalas humanap ng gagawin nang magkasama ang mga lolo o lola at apo na hindi screen. Nagbibigay ang sining ng gawain sa bawat isa. Itinuturing na adultong may papel at opinyon ang lolo o lola, at pinagkakatiwalaan ang bata ng totoong gawain. Inilalatag ng pahinang ito ang papel ng bawat isa, isang maikling listahan ng sining na angkop sa iba-ibang edad at hawak, at ang mga hakbang sa kaligtasan para sa maliliit na bata. Para sa iba pang pares ng gawain, tingnan ang [hub ng mga aktibidad ng lolo o lola at apo](/grandparent-grandchild-activities/).
 
-## Itakda ang mga papel bago magsimula
+## Itakda ang papel bago magsimula
 
-Sabihin nang malakas kung sino ang pumipili, sino ang humahawak, sino ang sumusulat, at sino ang nag-aayos pagkatapos. Mas matagal manatili sa gawain ang batang may tungkulin. Ang lolo o lolang hinihingan ng opinyon ay makadarama ng pagiging kapaki-pakinabang sa halip na pinamamahalaan lang.
+Sabihin nang malakas kung sino ang pumipili, sino ang humahawak, sino ang sumusulat, at sino ang nagliligpit. Mas matagal manatili sa gawain ang batang may trabaho. Ang lolo o lola na hinihingan ng opinyon ay makakaramdam na may silbi siya, hindi na parang pinamamahalaan lang.
 
-| Craft | Bahagi ng lolo o lola | Bahagi ng bata |
+| Sining | Bahagi ng lolo o lola | Bahagi ng bata |
 | --- | --- | --- |
-| [Puno ng pamilya na gawa sa mga kamay](/activity/make-a-family-tree-of-hands/) | Pumipili ng puno at binibigkas ang bawat pangalan | Ginagaya ang mga kamay gamit ang lapis at idinaragdag ang edad |
-| [Postcard na may larawan](/activity/make-a-photo-postcard/) | Sinasabi ang mensahe at kung para kanino ito | Pumipili ng larawan at isinusulat ang pangalan |
-| [Papel na bangka](/activity/fold-a-paper-boat/) | Ipinapakita ang bawat tupi, nang dahan-dahan | Sinusundan ang mga tupi, saka pinalulutang ang mga bangka |
-| [Magpinta ng bato para sa hardin](/activity/paint-a-garden-stone/) | Pumipili ng mga kulay at disenyo | Nagpipinta, habang may matandang malapit |
-| [Maghabi ng papel na laso](/activity/weave-paper-strips/) | Humahawak ng frame at nagtatakda ng disenyo | Pumupunit at sumisinulid ng mga laso |
-| [Gumuhit ng paulit-ulit na disenyo](/activity/draw-repeating-patterns/) | Gumuguhit ng unang hanay | Itinutuloy ang disenyo |
+| [Family tree ng mga kamay](/activity/make-a-family-tree-of-hands/) | Pumipili ng puno at binabanggit ang bawat pangalan | Iginuguhit ang kamay gamit ang lapis at isinusulat ang edad |
+| [Photo postcard](/activity/make-a-photo-postcard/) | Sinasabi ang mensahe at kung kanino ito | Pinipili ang litrato at isinusulat ang pangalan |
+| [Bangkang papel](/activity/fold-a-paper-boat/) | Ipinapakita ang bawat tupi nang dahan-dahan | Sinusundan ang mga tupi, saka pinalulutang ang mga bangka |
+| [Magpinta ng bato para sa hardin](/activity/paint-a-garden-stone/) | Pumipili ng mga kulay at disenyo | Nagpipinta, may adultong nasa malapit |
+| [Maghabi ng guhit na papel](/activity/weave-paper-strips/) | Hawak ang frame at itinatakda ang disenyo | Pinupunit at isinasalpak ang mga guhit |
+| [Gumuhit ng paulit-ulit na disenyo](/activity/draw-repeating-patterns/) | Gumuhit ng unang hilera | Ipinagpapatuloy ang disenyo |
 
-Ituring ang lolo o lola bilang nakatatandang may papel. Itanong ang kanilang opinyon, at payagan silang itama ka. Ang kanilang mga kuwento ang pangunahing bahagi ng pagbisita. Ang craft ang dahilan para magkaupo nang magkasama.
+Ituring ang lolo o lola bilang nakatatandang may papel. Itanong ang opinyon nila, at hayaan silang magtama sa iyo. Ang kanilang mga kuwento ang pangunahing bahagi ng pagbisita. Ang sining ang dahilan para magkaupo nang magkasama.
 
-## Mga craft para sa halo-halong edad
+## Mga sining para sa mesang may halong edad
 
-Ilang kard sa site na ito ay angkop sa iba't ibang henerasyon. Piliin ang isa na akma sa oras, sa kuwarto at sa edad ng bata.
+Maraming kard sa site na ito ang angkop sa iba-ibang henerasyon. Pumili ng isa na akma sa oras, sa silid at sa edad ng bata.
 
-- [Mosaic ng punit na papel](/activity/tear-paper-mosaic/) ay gumagamit ng punit na papel at pandikit. Pumupunit ang bata, at inilalagay ito ng lolo o lola.
-- [Gumawa ng greeting card](/activity/make-a-greeting-card/) ay puwedeng ipadala sa ibang miyembro ng pamilya. Gumamit ng mga hugis na pinutol na nang maaga para sa lolo o lola, kung makatutulong.
-- [Gumawa ng garland na kadena ng papel](/activity/make-a-paper-chain-garland/) ay mainam para sa grupo. Pumupunit ang bata ng mga laso, at ipinipilipit at pinagdudugtong ito ng lolo o lola.
-- [Pumalakpak ng ritmo nang magkasama](/activity/tap-a-rhythm-together/) ay walang kailangang materyales, at mainam itong pangsimula o pangwakas ng pagbisita.
+- Ang [mosaic na gawa sa punit na papel](/activity/tear-paper-mosaic/) ay gumagamit ng punit na papel at pandikit. Pinupunit ng bata, at inilalagay ng lolo o lola.
+- Ang [greeting card](/activity/make-a-greeting-card/) ay puwedeng ipadala sa ibang kapamilya. Gumamit ng mga hugis na nakagupit na, kung makakatulong ito sa lolo o lola.
+- Ang [garland na kadena ng papel](/activity/make-a-paper-chain-garland/) ay mainam para sa grupo. Pinupunit ng bata ang mga guhit, at tinatali at dinudugtong ng lolo o lola.
+- Ang [pumalakpak sa ritmo nang magkasama](/activity/tap-a-rhythm-together/) ay hindi nangangailangan ng anumang materyales, at mahusay itong simula o pagtatapos ng pagbisita.
 
 ## Kaligtasan para sa maliliit na bata
 
-Panatilihing malapit ang matanda at simple ang mga materyales.
+Panatilihing malapit ang adulto at payak ang materyales.
 
-- **Wala pang tatlong taong gulang: walang maliliit na bahagi.** Iwasan ang kuwintas, butones, maliliit na bato, buto, tuyong beans at anumang kasya sa loob ng roll ng toilet paper. Ilan sa mga card sa site na ito ang naglilista ng maliliit na bahagi, kaya suriin ang mga materyales bago magsimula.
-- **Walang lobo** at walang maliliit na piraso ng foam o plastik sa craft.
-- **Mga materyales na mahuhugasan at non-toxic** lang, na may matandang nagbabantay sa anumang pintura o pandikit.
-- **Walang mainit na pandikit o mainit na kasangkapan.** Gumamit ng glue stick o mahuhugasang school glue.
-- **Gunting** para lang sa may kasamang matanda, at para lang sa mas matatandang bata na sanay nang gumamit nito. Ang pagpunit ng papel ay mainam na alternatibo.
-- **Walang pagkain** bilang materyales sa craft. Itabi ang nakakain para sa pagkain, at malayo sa mesang pinagtatrabahuhan.
-- **Ilagay ang tubig ng pintura sa tasa,** hindi sa palanggana, at ligpitin ito kapag tapos na ang bata.
+- **Wala pang tatlong taon: walang maliliit na piyesa.** Iwan ang kuwintas, butones, maliliit na bato, buto, tuyong beans at anumang kasya sa tubo ng toilet paper. Maraming kard sa site na ito ang naglilista ng maliliit na piyesa, kaya suriin ang materyales bago magsimula.
+- **Walang lobo** at walang maliliit na piraso ng foam o plastik sa sining.
+- **Madaling hugasan at non-toxic na materyales** lang, at may adultong nagbabantay sa anumang pintura o pandikit.
+- **Walang mainit na pandikit o mainit na kagamitan.** Gumamit ng glue stick o madaling hugasang school glue.
+- **Gunting** para lang sa adulto, at para lang sa mas matatandang bata na nakagamit na nito dati. Magandang alternatibo ang pagpunit ng papel.
+- **Walang pagkain** bilang materyales sa sining. Itabi ang nakakain para sa pagkain, at ilayo sa mesang pinagtatrabahuhan.
+- **Ilagay ang tubig ng pintura sa tasa,** hindi sa palanggana, at ligpitin ito pagkatapos tapusin ng bata.
 - **Maghugas ng kamay** pagkatapos ng pintura, pandikit o lupa.
 
-Huwag kunan ng litrato ang mga bata para ibahagi, at huwag mag-post online ng pangalan, edad o paaralan ng bata nang walang pagsang-ayon ng mga magulang. Panatilihin sa loob ng pamilya ang puno ng pamilya, ang aklat ng resipe at ang songbook.
+Huwag kumuha ng litrato ng bata para ibahagi, at huwag mag-post online ng pangalan, edad o paaralan ng bata nang walang pagsang-ayon ng mga magulang. Itago sa pamilya ang family tree, ang aklat ng recipe at ang songbook.
 
-## Pag-aangkop para sa lolo o lola na may limitadong paghawak o paningin
+## Pag-aangkop para sa lolo o lola na limitado ang hawak o paningin
 
-- Gumamit ng jumbo crayons, makapal na marker at malalaking brotse na may malambot na hawakan.
-- Idikit sa mesa ang papel gamit ang tape para hindi ito dumulas.
-- Gupitin na nang maaga ang mga hugis, o punitin na nang maaga ang mga laso, para mailagay ng lolo o lola ang mga ito sa halip na gupitin.
-- Gumamit ng malakas na kaibahan, gaya ng itim na marker sa puting papel, at malaking titik sa anumang label.
+- Gumamit ng jumbo na krayola, makapal na marker at malalaking brush na may padded na hawakan.
+- I-tape ang papel sa mesa para hindi dumulas.
+- Gupitin nang maaga ang mga hugis, o punitin nang maaga ang mga guhit, para mailagay na lang ng lolo o lola sa halip na gupitin.
+- Gumamit ng matingkad na kaibahan, gaya ng itim na marker sa puting papel, at malaking print sa anumang label.
 - Umupo nang magkatabi para makita ng bata at ng lolo o lola ang ginagawa.
 
-Ang [gabay sa sining at musika](https://www.alz.org/help-support/caregiving/daily-care/art-music) mula sa Alzheimer's Association ay nagsasabing maaaring magbigay ng pakiramdam ng tagumpay at layunin ang mga proyektong sining. Pinapayuhan din nito ang paggamit ng ligtas na materyales at pag-iwas sa nakalalasong sangkap at matutulis na kasangkapan. Angkop na angkop sa halo-halong edad ang mga patakarang iyon.
+Sinasabi ng [gabay sa sining at musika](https://www.alz.org/help-support/caregiving/daily-care/art-music) ng Alzheimer's Association na maaaring magbigay ng pakiramdam ng tagumpay at layunin ang mga proyektong pansining. Pinapayuhan din nito ang paggamit ng ligtas na materyales at pag-iwas sa nakalalasong sangkap at matutulis na kagamitan. Bagay na bagay sa mesang may halong edad ang mga tuntuning iyon.
 
 ## Kung may pagbabago sa alaala ang lolo o lola
 
-Gumamit ng simple at tapat na salita bago ang pagbisita. Sabihin kung ano ang nagbago at kung ano ang nananatili: maaaring makalimutan ni Lolo ang isang pangalan o maikwento ang parehong kuwento, at gusto pa rin niya ng kasama. Hilingin sa bata na magbahagi ng maliit na bahagi ng kuwento, sa halip na pagsubok. Hikayatin silang magtanong, "Ano ang pakiramdam noong maliit ka pa?" Iwasang itanong kung naaalala ng lolo o lola ang isang bagay.
+Gumamit ng simple at tapat na salita bago ang pagbisita. Sabihin kung ano ang iba at kung ano ang nananatili: maaaring makalimutan ni Lolo ang isang pangalan o maikuwento muli ang parehong kuwento, at gusto pa rin niya ng kasama. Hingan ang bata ng maliit na bahagi ng kuwento, sa halip na pagsusulit. Anyayahan silang magtanong, "Ano ang itsura noong bata ka pa?" Iwasang itanong kung naaalala ng lolo o lola ang isang bagay.
 
-Kung magtanong ang bata ng bagay na hindi mo masagot, sabihin mo iyon. "Hindi ko alam, pero puwede nating itanong kay Lola kapag handa na siya." Ang tapat na sagot ay nakatutulong para maramdamang ligtas ang mga bata.
+Kung may tanong ang bata na hindi mo masasagot, sabihin iyon. "Hindi ko alam, pero puwede nating itanong kay Lola kapag handa na siya." Nakakatulong ang tapat na sagot para maramdamang ligtas ang mga bata.
 
-## Kung hindi ito gumagana
+## Kung hindi gumagana
 
-Paikliin ang craft, palitan ang gawain, o itigil. Hindi kailangang tapusin ng batang nawalan na ng interes. Ilagay ang mga materyales sa kahon at bumalik sa ibang araw. Kung pagod ang lolo o lola, palakihin ang bahagi ng bata at hayaang manood at magkomento ang lolo o lola.
+Paikliin ang sining, baguhin ang gawain, o tumigil. Hindi kailangang tapusin ng batang nawalan na ng interes. Ilagay ang mga materyales sa kahon at bumalik sa ibang araw. Kung pagod ang lolo o lola, palakihin ang bahagi ng bata at hayaang manood at magkomento ang lolo o lola.
 
 ## Mga tip para sa magandang sesyon
 
-- Ihanda ang lahat ng materyales bago dumating ang bata.
-- Pumili ng mesang may magandang ilaw at may telang panakip para protektahan ito.
-- Magsimula sa pinakasimpleng hakbang, para maramdaman ng bata ang tagumpay nang maaga.
-- Tapusin sa isang bagay na maitatago, maipapakita o maibibigay.
-- Magtapos sa meryenda at lakad, o sa tahimik na kuwento.
+- Ilatag ang lahat ng materyales bago dumating ang bata.
+- Pumili ng mesang may magandang ilaw at tela na nagpoprotekta rito.
+- Magsimula sa pinakapayak na hakbang, para maramdaman agad ng bata ang tagumpay.
+- Tapusin sa isang bagay na maitatabi, maipapakita o maibibigay.
+- Magtapos sa meryenda at lakad, o tahimik na kuwento.

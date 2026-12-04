@@ -1,27 +1,27 @@
 ---
-title: "Mga Palaisipan at Larong Mesa para sa Iba't Ibang Edad: Mga Banayad na Bersyon Nang Walang Puntos"
-seoTitle: "Palaisipan at Larong Mesa: Banayad na Bersyon, Walang Puntos"
-description: "Jigsaw, palaisipang salita, pagtutugma at larong mesa para sa iba't ibang edad, na may mga banayad na bersyong walang puntos at timer. Paano pumili ng laki ng piyesa, larawan at patakaran."
+title: "Mga Puzzle at Larong Pangmesa para sa Halong Edad: Mga Banayad na Bersyon na Walang Puntos"
+seoTitle: "Mga Puzzle at Larong Pangmesa: Banayad na Bersyon, Walang Puntos"
+description: "Jigsaw, word puzzle, matching, at larong pangmesa para sa halong edad, may banayad na bersyon na walang puntos at timer. Paano pumili ng laki ng piyesa, larawan, at tuntunin."
 section: together
 order: 30
 published: 2026-11-15
 updated: 2026-11-15
 translatedFrom: 2026-11-15
 summary: >-
-  Ang isang jigsaw sa mesa ng kainan, isang larong pagtutugma na may nakalantad na mga larawan, o isang set ng baraha na pinagsasaluhan ng tatlong henerasyon ay makapupuno ng isang hapon. Tinatalakay ng pahinang ito kung paano pumili at mag-ayos ng mga palaisipan at larong mesa para sa mga taong may iba't ibang edad at kakayahan, at kung paano alisin ang mga puntos, timer at nanalo para walang maramdamang sinusubok siya. Ipinapaliwanag din nito kung ano ang gagawin kapag naging masyadong mahirap ang palaisipan.
+  Ang jigsaw sa hapag-kainan, larong matching na nakalantad ang mga larawan, o isang set ng baraha na pinagsasaluhan ng tatlong henerasyon ay makakapuno ng isang hapon. Tinatalakay ng pahinang ito kung paano pumili at ihanda ang mga puzzle at larong pangmesa para sa mga taong magkakaiba ang edad at kakayahan, at kung paano alisin ang mga puntos, timer, at panalo para walang makaramdam na sinusubok. Ipinapaliwanag din nito ang gagawin kapag naging masyadong mahirap ang puzzle.
 keyPoints:
-  - "Pumili ayon sa kung ano ang gusto ng tao at kung paano natapos ang huling palaisipan, hindi ayon sa edad. Iakma ang bilang ng piyesa."
-  - "Panatilihing nakikita ang mga larawan, gumamit ng mas kaunting pares at maglaro bilang koponan. Ang pagtutugmang nakikita ninyo ay totoo pa ring laro."
-  - "Alisin ang timer, puntos at nanalo. Kung may magtanong kung sino ang nanalo, sapat nang sagot ang 'sabay natin itong nagawa'."
-  - "Mag-ingat sa maliliit na piyesa. Ilayo ang mga ito sa sinumang maaaring maglagay ng bagay sa bibig, kabilang ang mga batang maliliit pa."
-  - "Tumigil habang maganda pa ang takbo, habang kaaya-aya pa ang laro, at iwan ang palaisipan para balikan."
+  - "Pumili ayon sa gusto ng tao at kung paano natapos ang huling puzzle, hindi ayon sa edad. Ayusin ang bilang ng piyesa ayon dito."
+  - "Panatilihing nakikita ang mga larawan, gumamit ng mas kaunting pares, at maglaro bilang koponan. Ang matching na nakikita mo ay tunay pa ring laro."
+  - "Alisin ang timer, puntos, at panalo. Kung may magtanong kung sino ang nanalo, sapat na ang “Nagawa natin nang sama-sama.”"
+  - "Bantayan ang maliliit na piyesa. Ilayo ang mga ito sa sinumang maaaring maglagay ng bagay sa bibig, kasama ang maliliit na bata."
+  - "Huminto sa magandang punto, habang kasiya-siya pa ang laro, at iwan ang puzzle para balikan."
 faq:
-  - q: "Ilang piyesa ang dapat magkaroon ng jigsaw para sa nakatatandang adulto?"
-    a: "Walang tamang bilang. Kung parang trabaho ang huling palaisipan, pumili ng may halos kalahating bilang ng piyesa. Kung mabilis itong natapos at gusto pa nila ng higit, dagdagan nang kaunti."
-  - q: "Makakatulong ba ang palaisipan sa alaala ng isang tao?"
-    a: "Ang mga palaisipan at laro ay para sa kasiyahan at samahan. Hindi ito paggamot sa anumang kondisyon, at hindi sinasabi ng site na ito na nababago ng mga ito ang alaala. Piliin ang mga ito dahil gusto ito ng tao."
-  - q: "Paano naman ang mga online na palaisipan sa tablet?"
-    a: "Walang nawawalang piyesa sa mga palaisipan sa tablet at maaari nitong ipakita ang malalaking larawan. Pumili ng bersyong walang timer, at panatilihing nakikita ang larawan kung gusto ito ng tao."
+  - q: "Ilang piyesa dapat ang jigsaw para sa nakatatandang adulto?"
+    a: "Walang tamang bilang. Kung parang trabaho ang huling puzzle, pumili ng may mga kalahati ng bilang nito. Kung mabilis itong natapos at gusto pa nila, dagdagan nang kaunti."
+  - q: "Nakakatulong ba ang puzzle sa alaala ng isang tao?"
+    a: "Para sa kasiyahan at pagsasama ang mga puzzle at laro. Hindi ito paggamot sa anumang kondisyon, at hindi sinasabi ng site na ito na binabago ng mga ito ang alaala. Piliin ang mga ito dahil gusto ito ng tao."
+  - q: "Paano naman ang mga online na puzzle sa tablet?"
+    a: "Walang nawawalang piyesa ang mga puzzle sa tablet, at maaaring magpakita ng malalaking larawan. Pumili ng bersyong walang timer, at panatilihing nakikita ang larawan kung gusto ito ng tao."
 sources:
   - title: "Activities for dementia"
     publisher: "NHS"
@@ -35,85 +35,85 @@ health: false
 crisisRoute: false
 ---
 
-Nakakasundo ang mga palaisipan at larong mesa sa mga pangkat na magkakaiba ang edad. Ang jigsaw sa mesa ay nagbibigay-daan para magkatabi ang mga tao nang hindi kailangang mag-usap, at ang larawan ay nagbibigay sa lahat ng maipupuna. Ang isang round ng pagtutugma o simpleng larong baraha ay babagay sa isang lolo o lola, sa isang tinedyer at sa isang batang paslit na magkakasama sa iisang kuwarto, basta maluwag ang mga patakaran. Tinatalakay ng pahinang ito ang jigsaw, palaisipang salita, larong pagtutugma at larong mesa, at kung paano gawing kasiya-siya sa halip na nakapapagod ang bawat isa.
+Angkop ang mga puzzle at larong pangmesa sa halong grupo. Ang jigsaw sa mesa ay nagpapahintulot sa mga tao na magkatabi nang hindi kailangang mag-usap, at ang larawan ay nagbibigay sa lahat ng mapag-uusapan. Gumagana ang isang round ng matching o simpleng larong baraha para sa lolo o lola, tinedyer, at batang musmos na magkakasama sa iisang kuwarto, basta maluwag ang mga tuntunin. Tinatalakay ng pahinang ito ang jigsaw, word puzzle, larong matching, at larong pangmesa, at kung paano gawing kasiya-siya sa halip na nakakapagod ang bawat isa.
 
-## Bakit gumagana ang mga larong ito sa iisang mesa
+## Bakit gumagana ang mga larong ito sa pinagsasaluhang mesa?
 
-Binibigyan nila ang mga tao ng gagawin gamit ang kamay at mata, at isang madaling simulan. Madali rin silang ihinto at tapusin mamaya. Sinasabi ng [pahina ng aktibidad](https://www.nhs.uk/conditions/dementia/living-with-dementia/activities/) ng NHS na isa sa mga paraan para manatiling aktibo ang mga tao ang mga larong online at palaisipan. Iminumungkahi naman ng [pahina ng aktibidad](https://www.alz.org/help-support/caregiving/daily-care/activities) ng Alzheimer's Association na ituon ang pansin sa kasiyahan sa halip na sa tagumpay.
+Nagbibigay ang mga ito ng gagawin sa kamay at mata, at madaling simulan. Madali rin itong ihinto at madaling tapusin sa ibang araw. Sinasabi ng [pahina ng mga gawain ng NHS](https://www.nhs.uk/conditions/dementia/living-with-dementia/activities/) na isa sa mga paraan para manatiling aktibo ang mga tao ang mga online na laro at puzzle. Iminumungkahi naman ng [pahina ng mga gawain ng Alzheimer's Association](https://www.alz.org/help-support/caregiving/daily-care/activities) na tumuon sa kasiyahan sa halip na sa pagkamit ng layunin.
 
-Ang mga palaisipan at laro ay para sa kasiyahan at samahan. Hindi ito paggamot, at ang layunin ay isang oras na masayang magkasama.
+Para sa kasiyahan at pagsasama ang mga puzzle at laro. Hindi ito paggamot, at ang layunin ay isang oras na lubos na nakakaaliw nang magkasama.
 
 ## Paano pumili ng jigsaw?
 
-Piliin ayon sa gusto ng tao. Tingnan ang apat na bagay na ito.
+Ayon sa gusto ng tao ang pagpili. Tingnan ang apat na ito.
 
-- **Bilang ng piyesa.** Magsimula sa halos kalahati ng bilang na ginamit noong nakaraan, at dagdagan kung masyadong madali.
-- **Laki ng piyesa.** Mas madaling makita at pulutin ang mas malalaking piyesa. Ang makapal at matitibay na piyesa ay hindi basta-basta nagagalaw.
-- **Larawan.** Pumili ng mga paksang pang-adulto gaya ng hardin, kusina, bangka, hayop sa bukid o paboritong libangan. Iwasan ang cartoon at mga eksenang masyadong magulo. Mas madali ang mga magkakaibang bahagi ng kulay, gaya ng pulang kamalig sa berdeng bukid, kaysa sa payak na kalangitan.
-- **Tapos ng ibabaw.** Nababawasan ang silaw mula sa ilaw at bintana kung matte ang tapos.
+- **Bilang ng piyesa.** Magsimula sa mga kalahati ng bilang na ginamit noong nakaraan, saka dagdagan kung masyadong madali.
+- **Laki ng piyesa.** Mas madaling makita at kunin ang malalaking piyesa. Ang makapal at matibay na piyesa ay hindi basta-basta gumagalaw.
+- **Larawan.** Pumili ng paksang pang-adulto, gaya ng hardin, kusina, bangka, hayop sa bukid, o paboritong libangan. Iwasan ang cartoon at masyadong magulong eksena. Mas madali ang malinaw na bahagi ng kulay, gaya ng pulang kamalig sa berdeng bukid, kaysa sa payak na langit.
+- **Tapos.** Nababawasan ng matte na tapos ang silaw mula sa lampara at bintana.
 
-Ang nakalimbag na litrato mula sa bahay ay maaaring maging napakagandang palaisipan. May ilang print shop na nag-aalok ng serbisyong ito.
+Maaaring maging napakagandang puzzle ang larawang kuha sa bahay na ipinrint. May ilang print shop na nag-aalok ng serbisyong ito.
 
-## Paano mag-ayos ng jigsaw nang magkasama?
+## Paano ihahanda ang jigsaw nang magkasama?
 
-1. **Pumili ng magandang puwesto** na may liwanag mula sa gilid at upuang may sandalan sa braso.
-2. **Itayo ang takip ng kahon** para makita ninyong dalawa ang larawan.
-3. **Ihayag ang mga piyesa** bago magsimula.
-4. **Hanapin ang mga gilid** nang sabay, o ikaw ang gumawa ng hangganan at iwan sa kanila ang gitna.
+1. **Pumili ng magandang lugar** na may liwanag mula sa gilid at upuang may armrest.
+2. **Itayo ang takip ng kahon** para makita ninyo pareho ang larawan.
+3. **Ilapat nang nakaharap ang mga piyesa** bago magsimula.
+4. **Hanapin nang sama-sama ang mga gilid**, o gawin mo ang hangganan at iwan sa kanila ang gitna.
 5. **Pagsamahin ang mga piyesa ayon sa kulay** sa ilang mababaw na tray.
-6. **Ibigay ang isang piyesa sa bawat pagkakataon** kung parang sobra ang tambak: "Sa tingin ko, bahagi ito ng kamalig."
-7. **Pag-usapan ang larawan,** hindi ang pag-usad: "Mukhang bangka iyan na dating meron ang tatay ko."
-8. **Iwan ito sa mesa.** Balikan ito sa loob ng ilang araw. Walang kailangang madaliin.
+6. **Iabot ang isang piyesa sa bawat pagkakataon** kung sobra ang tumpok: “Sa tingin ko, bahagi ito ng kamalig.”
+7. **Pag-usapan ang larawan,** hindi ang progreso: “Mukhang bangka iyan na dating meron ang tatay ko.”
+8. **Iwan ito sa mesa.** Balikan sa loob ng ilang araw. Walang pagmamadali.
 
-## Palaisipang salita at word search
+## Word puzzle at word search
 
-Angkop sa maraming taong mahilig sa salita ang word search at simpleng krosword na malalaki ang letra. Bilugan o i-highlight ang mga salita sa maliwanag na kulay, at basahin nang malakas ang mga salita nang sama-sama. Pumili ng listahan ng salita tungkol sa paksang alam ng tao: prutas, bulaklak, sasakyan, barko, bayan. Laktawan ang timer. Ang salitang walang nakakita ay maaaring iwan muna, o ituro ninyo ito nang magkasama.
+Angkop ang word search at simpleng crossword na malaki ang print sa maraming taong mahilig sa salita. Bilugan o i-highlight ang mga salita sa maliwanag na kulay, at basahin nang malakas ang mga salita nang magkasama. Pumili ng listahan ng salita tungkol sa paksang alam ng tao: prutas, bulaklak, sasakyan, barko, bayan. Laktawan ang timer. Ang salitang walang nakakita ay maaaring iwan para sa susunod, o ituro ninyo nang sabay.
 
 Ang libreng [word search](/games/word-search/) sa site na ito ay walang timer at walang puntos.
 
-## Mga larong pagtutugma at larong parang memory
+## Mga larong matching at larong pang-alaala
 
-Ang klasikong memory game, kung saan nakabaligtad ang mga baraha at kailangang tandaan kung nasaan ang bawat pares, ay maaaring maging mahirap. Humihingi ito ng bagong bagay na hahawakan at aalalahanin, na kadalasan ang unang bagay na nagiging mahirap. Masaya pa rin ang pagtutugma kapag binago ninyo ang takbo nito.
+Mahirap para sa maraming tao ang klasikong memory game, kung saan nakataob ang mga baraha at kailangang tandaan kung nasaan ang bawat pares. Hinihingi nito ang pag-alala ng bagong bagay, at kadalasan ito ang unang nakakaramdam ng hirap. Maaari pa ring maging kasiya-siya ang matching kung babaguhin ang paraan ng paglalaro.
 
-- **Panatilihing nakalantad ang mga larawan.** Ang pagtutugma ng mga larawang nakikita ninyo ay totoong laro.
-- **Magsimula sa dalawa o tatlong pares.** Dagdagan lang kung gusto pa nila.
-- **Pumili ng malalaki, pamilyar at pang-adultong larawan,** gaya ng tasa ng tsaa, bangkang de-layag o bulaklak na mirasol.
-- **Maglaro bilang koponan.** Mas mainam ang "Hanapin natin ang mga aso" kaysa sa "ikaw naman."
+- **Panatilihing nakaharap ang mga larawan.** Tunay na laro ang pagtutugma ng mga larawang nakikita.
+- **Magsimula sa dalawa o tatlong pares.** Dagdagan lamang kung gusto nila ng mas marami.
+- **Pumili ng malalaki, pamilyar, at pang-adultong larawan,** gaya ng tasa ng tsaa, bangkang de-layag, o girasol.
+- **Maglaro bilang koponan.** Mas mainam ang “Hanapin natin ang mga aso” kaysa “Ikaw ang turn.”
 - **Alisin ang puntos at orasan.** Walang kailangang manalo.
 
-Subukan ang [picture pairs](/games/picture-pairs/) na nakalantad ang mga larawan, o ang [find the same](/games/find-the-same/) para sa mas simpleng pagpili ng isang larawan laban sa dalawa o tatlo. Hinihiling ng [sort together](/games/sort-together/) na ilagay ninyo ang bawat larawan sa tamang lugar, gaya ng kusina o hardin, na gumagamit ng kaalamang taglay na ng tao.
+Subukan ang [magkapares na larawan](/games/picture-pairs/) na nakalantad ang mga larawan, o ang [hanapin ang magkapareho](/games/find-the-same/) para sa mas simpleng pagpili ng isang larawan laban sa dalawa o tatlo. Hinihiling ng [pag-uri-uriin nang magkasama](/games/sort-together/) na ilagay mo ang bawat larawan sa tamang lugar, gaya ng kusina o hardin, na gumagamit ng kaalamang mayroon na ang tao.
 
-## Mga larong mesa para sa halo-halong grupo
+## Mga larong pangmesa para sa halong grupo
 
-Maraming simpleng larong mesa ang bagay sa iba't ibang edad. Subukan ang larong baraha na katulad ng simpleng pagtutugma o snap, na walang tinatalang puntos, o ang picture bingo kung saan sabay-sabay na sinasabi ng lahat ang nakikita nila. Ang [picture bingo](/games/picture-bingo/) ay gumagamit ng malalaking larawan at puwedeng pagsaluhan ng buong mesa. Puwedeng laruin ang domino nang magkapares o sa koponang dalawa, na may patakarang tutulungan ninyo ang isa't isa.
+Maraming simpleng larong pangmesa ang gumagana sa iba't ibang edad. Subukan ang larong baraha na simpleng pagtutugma o parang snap na walang tala ng puntos, o picture bingo kung saan sinasabi ng lahat ang nakikita nila. Gumagamit ang [bingo ng larawan](/games/picture-bingo/) ng malalaking larawan at maaaring pagsaluhan ng buong mesa. Maaaring laruin ang dominoes nang magkapares o sa koponang dalawa, na may tuntuning tumutulong kayo sa isa't isa.
 
-Para sa bawat larong mesa, pagkasunduan ang mga patakarang ito sa simula:
+Para sa bawat larong pangmesa, pagkasunduan ang mga tuntuning ito sa simula:
 
-1. Walang magtatala ng puntos maliban kung hihilingin ito ng lahat.
-2. Puwedeng humingi ng tulong ang mga manlalaro, at puwedeng ituro o iabot ng katulong ang baraha.
-3. Puwedeng manood ang sinuman at umalis sa mesa anumang oras.
-4. Nagtatapos ang laro kapag tumigil nang magustuhan ng mga tao, hindi kapag may nanalo.
+1. Walang magtatala ng puntos maliban kung hihingin ng lahat.
+2. Puwedeng humingi ng tulong ang manlalaro, at maaaring ituro ng katulong o iabot ang baraha.
+3. Puwedeng manood ang sinuman, at umalis sa mesa anumang oras.
+4. Natatapos ang laro kapag tumigil nang mag-enjoy ang mga tao, hindi kapag may nanalo.
 
 ## Mas madaling bersyon
 
-- Gumamit ng mas kaunting piyesa, mas kaunting baraha o mas kaunting pares.
-- Gumamit ng tray na may nakataas na gilid para hindi madulas ang mga piyesa.
-- Paunang ayusin ang mga piyesa ayon sa kulay o hugis.
-- Ibigay sa bawat tao ang isang baraha sa bawat pagkakataon.
+- Gumamit ng mas kaunting piyesa, mas kaunting baraha, o mas kaunting pares.
+- Gumamit ng tray na may nakataas na gilid para hindi dumulas ang mga piyesa.
+- I-ayos nang maaga ang mga piyesa ayon sa kulay o hugis.
+- Iabot sa bawat tao ang isang baraha sa bawat pagkakataon.
 - Maglaro habang nakaupo, na ang board ay nasa komportableng taas.
-- Pumili ng mga piyesang may matingkad na kaibahan para sa mahinang paningin, at malalaking letra para sa mga larong salita.
+- Pumili ng mga piyesang may mataas na kontrast para sa mahina ang paningin, at malaking print para sa mga word game.
 
 ## Mga paalala sa kaligtasan
 
-- Ilayo ang maliliit na piyesa, gaya ng piyesa ng jigsaw, token ng laro at dice, sa sinumang wala pang tatlong taong gulang at sa sinumang maaaring maglagay ng bagay sa bibig.
-- Itabi ang mga piyesa sa tray o kahon na maisasara ninyo. Bilangin ang mga piyesa sa dulo ng sesyon.
-- Gumamit lang ng mga larong walang maliliit na magnetic na bahagi o button battery.
-- Kung mabalisa ang manlalaro, tumigil, palitan ang laro at mag-alok ng inumin.
+- Ilayo ang maliliit na piyesa, gaya ng piyesa ng jigsaw, token ng laro, at dice, sa sinumang nasa ilalim ng tatlong taong gulang at sa sinumang maaaring maglagay ng bagay sa bibig.
+- Itago ang mga piyesa sa tray o kahon na maisasara. Bilangin ang mga piyesa sa dulo ng sesyon.
+- Gumamit ng mga larong walang maliliit na magnetikong bahagi o button battery.
+- Kung mabagabag ang manlalaro, huminto, palitan ang laro, at mag-alok ng inumin.
 
-## Kung hindi ito gumagana
+## Kung hindi gumagana
 
-Baguhin ang bilang ng piyesa, ang larawan o ang mga patakaran, o umupo na lang nang magkasama at ayusin ang mga piyesa. Kung parang trabaho na ang laro, itabi ito. Iwan ang palaisipang hindi pa tapos sa mesa o tray at balikan ito sa ibang pagkakataon. Maraming tao ang nasisiyahang bumalik sa palaisipang sinimulan nila noong nakaraang linggo.
+Baguhin ang bilang ng piyesa, ang larawan, o ang tuntunin, o umupo na lang nang magkasama at ayusin ang mga piyesa. Kung parang trabaho na ang laro, itabi ito. Iwan ang kalahating tapos na puzzle sa mesa o tray, at balikan ito sa ibang pagkakataon. Maraming tao ang nag-eenjoy bumalik sa puzzle na sinimulan nila noong nakaraang linggo.
 
 ## Kasama ang taong may dementia
 
-Para sa taong dati nang nasisiyahan sa palaisipan, kadalasang bumabalik ang kasiyahan sa pamilyar na larawan at ilang malalaking piyesa. Panatilihing nakikita ang larawan, umupo sa tabi nila sa halip na nakaharap, at ibigay ang isang piyesa sa bawat pagkakataon. Bantayan ang mga senyales na sobrang hirap na ang gawain, gaya ng pagtalikod o pagtulak sa mga piyesa palayo. Mag-alok na gawin ninyo nang magkasama ang susunod na piyesa, o lumipat sa mas simpleng gawain. Pumili ng sandaling nakapagpahinga sila at hindi gutom o nagmamadali.
+Para sa taong dating nag-eenjoy sa puzzle, kadalasang bumabalik ang kasiyahan sa pamilyar na larawan at ilang malalaking piyesa. Panatilihing nakikita ang larawan, umupo sa tabi nila sa halip na sa tapat, at iabot ang isang piyesa sa bawat pagkakataon. Bantayan ang mga senyales na sobrang hirap ng gawain, gaya ng pag-iwas ng tingin o pagtulak sa mga piyesa palayo. Mag-alok na sabay ninyong gawin ang susunod na piyesa, o lumipat sa mas simpleng gawain. Pumili ng sandaling nakapagpahinga na sila at hindi gutom o nagmamadali.

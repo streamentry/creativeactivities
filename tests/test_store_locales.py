@@ -9,8 +9,9 @@ GOOD = {
     'app_store_locales': ['es-MX', 'es-ES'],
     'google_play_locales': ['es-419', 'es-US', 'es-ES'],
     'review': 'unreviewed',
+    'name_from': 'Art Projects & Activities',
     'app_store': {
-        'name': 'Demencia: Creative Activities',
+        'name': 'Arte, proyectos y actividades',
         'subtitle': 'Actividades con fotos',
         'keywords': 'alzheimer,memoria,mayores,abuelos',
         'promotional_text': 'Actividades sencillas para disfrutar juntos.',
@@ -18,7 +19,7 @@ GOOD = {
         'release_notes': 'Ahora en 20 idiomas. Estas traducciones aún no las han revisado hablantes nativos.',
     },
     'google_play': {
-        'name': 'Demencia: Creative Activities',
+        'name': 'Arte, proyectos y actividades',
         'short_description': 'Actividades sencillas con fotos para disfrutar juntos.',
         'full_description': 'Actividades sencillas con fotos grandes.',
         'release_notes': 'Ahora en 20 idiomas. Estas traducciones aún no las han revisado hablantes nativos.',
@@ -52,7 +53,7 @@ class StoreLocaleTests(unittest.TestCase):
         self.assertEqual(store_locales.validate('es', GOOD), [])
 
     def test_store_limits(self):
-        long_name = variant(app_store__name='x' * 16 + ' Creative Activities')
+        long_name = variant(app_store__name='x' * 31)
         self.assertTrue(store_locales.validate('es', long_name))
         long_short = variant(google_play__short_description='x' * 81)
         self.assertTrue(store_locales.validate('es', long_short))
@@ -69,8 +70,16 @@ class StoreLocaleTests(unittest.TestCase):
                 data = variant(app_store__keywords=keywords)
                 self.assertTrue(store_locales.validate('es', data))
 
-    def test_brand_and_tone(self):
-        self.assertTrue(store_locales.validate('es', variant(app_store__name='Juegos de memoria')))
+    def test_name_follows_the_us_store_name_and_tone(self):
+        # Naming direction 2026-12-04: each listing translates the US name.
+        self.assertEqual(store_locales.validate('es', GOOD), [])
+        self.assertTrue(any('name_from' in e for e in store_locales.validate(
+            'es', variant(name_from='Creative Activities Together'))))
+        missing = copy.deepcopy(GOOD)
+        del missing['name_from']
+        self.assertTrue(any('name_from' in e for e in store_locales.validate('es', missing)))
+        self.assertTrue(any('names differ' in e for e in store_locales.validate(
+            'es', variant(google_play__name='Juegos de memoria'))))
         self.assertTrue(store_locales.validate(
             'es', variant(app_store__promotional_text='¡Juegue ya!')))
 

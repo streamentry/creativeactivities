@@ -1,27 +1,27 @@
 ---
-title: "Mga Gawain Kasama ang Nakatatandang Magulang o Lolo/Lola sa Bahay"
-seoTitle: "Mga Gawain Kasama ang Nakatatandang Magulang sa Bahay"
-description: "Madadaling gawain kasama ang nakatatandang magulang o lolo/lola sa bahay, ayon sa lakas at kakayahan. Upo, gawa, musika, lakad at kuwentuhan, may mas madaling bersyon."
+title: "Mga Gawain na Maaaring Gawin kasama ang Nakatatandang Magulang o Lolo at Lola sa Bahay"
+seoTitle: "Mga Gawain kasama ang Nakatatandang Magulang o Lolo at Lola sa Bahay"
+description: "Madaling gawain kasama ang tumatandang magulang o lolo at lola sa bahay, nakaayos ayon sa enerhiya at kakayahan. Pag-upo, paggawa, musika, lakad, at usapan, may mas madaling bersyon."
 section: together
 order: 10
 published: 2026-11-15
 updated: 2026-11-15
 translatedFrom: 2026-11-15
 summary: >-
-  Karamihan sa mga nakatatanda ay nasisiyahan pa rin sa paggawa ng mga bagay, pakikinig ng musika, paglabas at pagkukuwento tungkol sa kanilang buhay, kahit nagbago na ang kanilang lakas, pagkakahawak o paningin. Inaayos ng pahinang ito ang mga ideya ayon sa lakas at kakayahan para makapili ka ng angkop sa araw na iyon. May mas madaling bersyon ang bawat ideya. Kung ang magulang mo ay nabubuhay na may dementia, angkop pa rin ang mga ideyang ito kung babaguhin mo ang bilis, ang pagpili at ang haba ng gawain.
+  Karamihan sa mga nakatatandang adulto ay nag-eenjoy pa rin sa paggawa ng mga bagay, pakikinig ng musika, paglabas, at pag-uusap tungkol sa kanilang buhay, kahit nagbago na ang enerhiya, hawak, o paningin nila. Inaayos ng pahinang ito ang mga ideya ayon sa enerhiya at kakayahan, para makapili ka ng angkop sa araw na iyon. May mas madaling bersyon ang bawat ideya. Kung ang magulang ay may dementia, gumagana pa rin ang parehong ideya, may pagbabago lamang sa bilis, pagpili, at haba.
 keyPoints:
-  - "Pumili ayon sa lakas at kakayahan ngayon, hindi ayon sa edad. Maaaring maganda ang umaga ng isang tao at pagod naman ang hapon."
-  - "Magsimula sa dati na niyang kinagigiliwan, gaya ng musika, paghahalaman, pagluluto o paboritong laro."
-  - "Mag-alok ng dalawa o tatlong pagpipilian, at hayaang sabihin niyang ayaw niya o manood na lang."
-  - "Panatilihing maikli ang bawat sesyon, na may malinaw na simula at malinaw na wakas. Ayos lang ang maagang pagtigil."
-  - "Ayusin muna ang hawakan, ang mesa, ang haba o ang tunog bago baguhin ang buong gawain."
+  - "Pumili ayon sa enerhiya at kakayahan ngayon, hindi ayon sa edad. Maaaring maganda ang umaga ng iisang tao at pagod naman ang hapon."
+  - "Magsimula sa kung ano ang dati nang ikinasisiya ng tao, gaya ng musika, paghahardin, pagluluto, o paboritong laro."
+  - "Mag-alok ng dalawa o tatlong pagpipilian, at hayaang tumanggi ang tao o manood na lang."
+  - "Panatilihing maikli ang sesyon, may malinaw na simula at malinaw na wakas. Ayos lang ang maagang paghinto."
+  - "Ayusin muna ang hawak, mesa, haba, o tunog bago baguhin ang buong gawain."
 faq:
-  - q: "Paano kung sabihin ng magulang ko na wala siyang gustong gawin?"
-    a: "Huwag makipagtalo. Umupo kasama niya habang gumagawa ka ng sarili mong gawain, gaya ng pag-aayos ng butones o pagtutupi ng tuwalya, at anyayahan siyang sumali sa isang maliit na hakbang. Madalas sumasali ang mga tao kapag nakaandar na ang gawain. Kung tumanggi pa rin siya, subukan ulit sa ibang araw."
+  - q: "Paano kung sabihin ng magulang ko na wala siyang interes sa anuman?"
+    a: "Huwag makipagtalo. Umupo sa tabi niya habang gumagawa ka ng bagay, gaya ng pag-aayos ng butones o pagtutupi ng tuwalya, at anyayahan siyang sumali sa isang maliit na hakbang. Maraming tao ang sumasali kapag tuloy-tuloy na ang gawain. Kung tumanggi pa rin, subukan muli sa ibang araw."
   - q: "Gaano dapat katagal ang isang gawain?"
-    a: "Sampu hanggang tatlumpung minuto ang magandang haba para sa karamihan. Bantayan ang paghikab, pagtingin sa malayo o pagkabalisa, at tapusin bago siya mapagod."
-  - q: "Kailangan ba ng espesyal na materyales?"
-    a: "Hindi. Karamihan sa mga ideya ay gumagamit ng mga bagay na mayroon ka na sa bahay, gaya ng papel, lapis, radyo o telepono, baraha, bola ng sinulid, o ilang bulaklak."
+    a: "Sampu hanggang tatlumpung minuto ang magandang saklaw para sa karamihan ng tao. Bantayan ang paghikab, pag-iwas ng tingin, o pagkabalisa, at tapusin bago sila mapagod."
+  - q: "Kailangan ko ba ng espesyal na materyales?"
+    a: "Hindi. Karamihan sa mga ideya ay gumagamit ng mga bagay na mayroon na sa bahay, gaya ng papel, lapis, radyo o telepono, baraha, bola ng sinulid, o ilang bulaklak."
 sources:
   - title: "Activities for dementia"
     publisher: "NHS"
@@ -35,69 +35,69 @@ health: false
 crisisRoute: false
 ---
 
-Maraming tao ang gustong magkaroon ng kasiya-siyang gawain kasama ang nakatatandang magulang o lolo/lola na nakatira sa kanila, nakatira malapit sa kanila, o binibisita nila minsan sa isang linggo. Para sa ganitong sandali ang pahinang ito. Nakapangkat ang mga ideya ayon sa dami ng lakas ng tao at kung gaano karami ang ginagawa ng kanyang mga kamay, mata o tainga. Mungkahi lang ang mga ito. Ikaw ang lubos na nakakakilala sa kanya.
+Maraming tao ang gustong magkaroon ng kasiya-siyang gawain kasama ang nakatatandang magulang o lolo at lola na nakatira sa kanila, nakatira malapit, o binibisita minsan sa isang linggo. Para sa sandaling ito ang pahinang ito. Nakapangkat ang mga ideya ayon sa dami ng enerhiya ng tao at kung gaano karami ang ginagawa ng kanyang mga kamay, mata, o tainga. Mga mungkahi lamang ang mga ito. Ikaw ang pinakakilala ang tao.
 
-## Ano ang kailangan mo?
+## Ano ang kailangan?
 
-Karamihan sa mga ideya ay gumagamit ng mga bagay na nasa bahay na: papel at lapis, radyo o telepono na may musika, bola ng sinulid, lalagyan ng butones, baraha, ilang bulaklak, o bintanang may mga ibon sa labas. Nakalista sa bawat naka-link na card ang sarili nitong kagamitan. Basahin muna ang listahan bago magsimula, para hindi ka maghanap ng kailangan sa gitna ng gawain.
+Karamihan sa mga ideya ay gumagamit ng mga bagay na nasa bahay na: papel at lapis, radyo o telepono na may musika, basket ng sinulid, lalagyan ng butones, baraha, ilang bulaklak, o bintanang may ibong nasa labas. Nakalista sa bawat naka-link na card ang sarili nitong materyales. Basahin muna ang listahan bago magsimula, para hindi ka maghanap ng gamit sa kalagitnaan.
 
-## Mga gawain para sa araw na mababa ang lakas
+## Mga gawain para sa araw na mababa ang enerhiya
 
-May mga araw na napakaliit ng lakas ng isang tao. Tumatagal ng sampu hanggang dalawampung minuto ang mga ideyang ito, at puwedeng gawin habang nakaupo.
+May mga araw na napakakaunti ng enerhiya ng tao. Tumatagal ng sampu hanggang dalawampung minuto ang mga ideyang ito, at puwedeng gawin nang nakaupo.
 
-1. **Makinig ng musika nang magkasama.** Pumili ng dalawa o tatlong kanta mula sa kanyang kabataan, at siya na ang pumili ng susunod. Nagdaragdag ang [Draw to music](/activity/draw-to-music/) ng lapis kung gusto niyang gumuhit habang nakikinig.
-2. **Tingnan ang album ng mga larawan.** Magtanong ng, "Ikuwento mo naman ang isang ito," sa halip na "Sino ito?" May higit pang tanong ang [photo album card](/activity/look-through-a-photo-album/).
-3. **Ipaikid ang bola ng sinulid.** Hawakan nang maluwag ang skein sa pagitan ng kanyang mga kamay habang ikaw ang nagpapaikid. Simpleng gawaing may ritmo at malinaw na wakas. Tingnan ang [wind a ball of yarn](/activity/wind-a-ball-of-yarn/).
-4. **Manood ng ibon mula sa bintana.** Umupo sa lugar na maliwanag at ituro ang nakikita ninyo. Tingnan ang [watch birds from a window](/activity/watch-birds-from-a-window/).
-5. **Sabayang tumapik ng ritmo.** Salitan kayong tumatapik sa mesa. Panatilihing maikli. Nasa [Tap a rhythm together](/activity/tap-a-rhythm-together/) ang mga hakbang.
+1. **Makinig ng musika nang magkasama.** Pumili ng dalawa o tatlong kanta mula sa kanilang kabataan, saka hayaan silang pumili ng susunod. Nagdaragdag ang [gumuhit kasabay ng musika](/activity/draw-to-music/) ng lapis kung gusto nilang gumuhit habang nakikinig.
+2. **Tingnan ang album ng larawan.** Itanong, “Ikuwento po ninyo ang tungkol dito,” sa halip na “Sino ito?” May mas maraming tanong ang [card ng album ng larawan](/activity/look-through-a-photo-album/).
+3. **Paikutin ang bola ng sinulid.** Hawakan nang maluwag ang sinulid sa pagitan ng kanilang mga kamay habang ikaw ang nagpapaikot. Simple itong gawaing may ritmo at malinaw na katapusan. Tingnan ang [paikutin ang bola ng sinulid](/activity/wind-a-ball-of-yarn/).
+4. **Panoorin ang mga ibon sa bintana.** Umupo sa lugar na maganda ang liwanag at ituro ang nakikita ninyo. Tingnan ang [panoorin ang mga ibon mula sa bintana](/activity/watch-birds-from-a-window/).
+5. **Tumapik ng ritmo nang magkasama.** Magpalitan sa pagtapik sa mesa. Panatilihing maikli. Nasa [tumapik ng ritmo nang magkasama](/activity/tap-a-rhythm-together/) ang mga hakbang.
 
-Para sa taong gustong hinahawakan, puwedeng tapusin nang payapa ang gawain sa pamamagitan ng [give a hand massage](/activity/give-a-hand-massage/). Magtanong muna, at huminto agad kapag hinila niya ang kamay niya.
+Para sa taong nag-eenjoy sa paghawak, ang [masahe sa kamay](/activity/give-a-hand-massage/) ay maaaring maging kalmadong pagtatapos. Magtanong muna, at huminto agad kapag hinila nila ang kamay.
 
-## Mga gawain para sa araw na maganda ang lakas
+## Mga gawain para sa araw na maganda ang enerhiya
 
-Sa magandang araw, puwede kang mag-alok ng gawain na may mas maraming ginagawa.
+Sa magandang araw, maaari kang mag-alok ng gawaing may mas maraming ginagawa.
 
-- **Mag-ayos ng bulaklak nang magkasama.** Gupitin ang mga tangkay, pumili ng plorera, at ilagay ang bawat bulaklak nang paisa-isa. Tingnan ang [arrange flowers together](/activity/arrange-flowers-together/).
-- **Magpinta gamit ang watercolor.** Gumamit ng malaking papel at malaking brush, at hayaang kumalat ang mga kulay. Tingnan ang [paint with watercolors](/activity/paint-with-watercolors/).
-- **Magtupi ng tuwalya nang magkasama.** Kapaki-pakinabang na gawain ito, at malinaw ang wakas. Tingnan ang [fold towels together](/activity/fold-towels-together/).
-- **Gumawa ng collage ng alaala** mula sa mga larawan at papel, isang larawan sa bawat pagkakataon. Tingnan ang [make a memory collage](/activity/make-a-memory-collage/).
-- **Pag-uriin ang mga butones ayon sa kulay** sa mababaw na lalagyan, para sa taong gusto ng kaayusan at maliliit na gawain. Tingnan ang [sort buttons by color](/activity/sort-buttons-by-color/).
-- **Gumawa ng playlist nang magkasama** sa telepono o speaker, isang kanta sa bawat pagkakataon. Tingnan ang [make a playlist together](/activity/make-a-playlist-together/).
+- **Mag-ayos ng bulaklak nang magkasama.** Putulin ang mga tangkay, pumili ng plorera, at ilagay ang bawat bulaklak nang paisa-isa. Tingnan ang [mag-ayos ng bulaklak nang magkasama](/activity/arrange-flowers-together/).
+- **Magpinta gamit ang watercolor.** Gumamit ng malaking papel at malaking brush, at hayaang kumalat ang mga kulay. Tingnan ang [magpinta gamit ang watercolor](/activity/paint-with-watercolors/).
+- **Magtupi ng tuwalya nang magkasama.** Kapaki-pakinabang na gawain ito at malinaw ang tapos. Tingnan ang [magtupi ng tuwalya nang magkasama](/activity/fold-towels-together/).
+- **Gumawa ng collage ng alaala** mula sa mga larawan at papel, isang larawan sa bawat pagkakataon. Tingnan ang [gumawa ng collage ng alaala](/activity/make-a-memory-collage/).
+- **Ayusin ang mga butones ayon sa kulay** sa mababaw na platito, para sa taong gustong may ayos at maliliit na gawain. Tingnan ang [ayusin ang mga butones ayon sa kulay](/activity/sort-buttons-by-color/).
+- **Gumawa ng playlist nang magkasama** sa telepono o speaker, isang kanta sa bawat pagkakataon. Tingnan ang [gumawa ng playlist nang magkasama](/activity/make-a-playlist-together/).
 
-## Pag-aayos para sa pagkakahawak, paningin, pandinig at paggalaw
+## Pag-aangkop para sa hawak, paningin, pandinig, at paggalaw
 
 Isipin muna kung ano ang humahadlang bago baguhin ang gawain.
 
-**Pagkakahawak.** Gumamit ng makapal na marker, malalaking krayola, malapad na brush na may makapal na hawakan, o foam tape na ibinalot sa manipis na hawakan. Idikit ang papel para hindi ito dumulas. Puwedeng gumamit ng mga hugis na nakagupit na nang maaga sa halip na gunting.
+**Hawak.** Gumamit ng makapal na marker, jumbo crayons, malaking brush na may malapad na hawakan, o foam tape na ibinalot sa manipis na hawakan. Idikit ang papel gamit ang tape para hindi dumulas. Maaaring pumalit sa gunting ang mga hugis na naunang hiniwa.
 
-**Paningin.** Gumamit ng malakas na kontras, gaya ng itim na marker sa puting papel. Gumamit ng malalaking letra at maliwanag na ilaw na galing sa gilid, hindi galing sa likod. Ang simpleng mantel ng mesa ay nagpapadali sa pagkakita ng maliliit na bagay.
+**Paningin.** Gumamit ng matapang na kontrast, gaya ng itim na marker sa puting papel. Gumamit ng malaking print at magandang liwanag mula sa gilid, hindi mula sa likod. Nakakatulong ang simpleng tablecloth para mas madaling makita ang maliliit na piraso.
 
-**Pandinig.** Umupo nang nakaharap, magsalita nang dahan-dahan, at patayin ang telebisyon o radyo kung nakikipagtunggali ito sa boses mo.
+**Pandinig.** Umupo nang nakaharap, magsalita nang mabagal, at patayin ang telebisyon o radyo kung nakikipagkompetensya ito sa boses mo.
 
-**Paggalaw.** Dalhin ang gawain sa upuan o kama sa halip na ipagawang gumalaw siya. Ilagay ang tubig at tisyu sa abot-kamay, at tiyaking tama ang taas ng mesa para sa kanyang upuan.
+**Paggalaw.** Dalhin ang gawain sa upuan o kama imbes na hilingin sa kanilang gumalaw. Ilagay sa abot ang tubig at tissue, at tingnan kung angkop sa upuan nila ang taas ng mesa.
 
-**Pagsasalita.** Mag-alok ng pagpipilian gamit ang larawan o galaw. Sapat na ang tango o turo para masabing lumahok siya. Puwede mo ring gawin ang gawain sa tabi niya at pag-usapan ang ginagamit ninyo.
+**Pagsasalita.** Mag-alok ng pagpipilian gamit ang larawan o kilos. Ang pagtango o pagturo ay pagsali na rin. Maaari mo ring gawin ang gawain sa tabi nila at pag-usapan ang ginagamit ninyo.
 
-## Kapag ang magulang ay nabubuhay na may dementia
+## Kapag may dementia ang magulang
 
-Madalas gamitin ang ilan sa mga ideyang ito para sa mga taong nabubuhay na may dementia. Ilang pagbabago ang pinakanakakatulong: mag-alok ng isang hakbang sa bawat pagkakataon, hayaan siyang pumili mula sa dalawang pagpipilian, gumamit ng pamilyar na bagay at musika, at asahan na mas tatagal ang gawain o magbabago ito sa kalagitnaan. Kung mapunta sa hindi inaasahang direksyon ang kuwento, pakinggan ito nang may kasiyahan at magtanong tungkol sa damdamin: "Parang mahalaga iyon sa iyo."
+Ilan sa mga ideyang ito ay madalas gamitin sa mga taong may dementia. Ilang pagbabago ang pinakanakakatulong: mag-alok ng isang hakbang sa bawat pagkakataon, hayaang pumili mula sa dalawang opsyon, gumamit ng pamilyar na bagay at musika, at asahang tatagal ang gawain o magbabago sa kalagitnaan. Kung mapunta sa hindi inaasahang lugar ang kuwento, i-enjoy ito at magtanong tungkol sa damdamin: “Parang mahalaga iyon sa inyo.”
 
-Sinasabi ng [activities page](https://www.alz.org/help-support/caregiving/daily-care/activities) ng Alzheimer's Association na panatilihin sa isip ang mga kakayahan ng tao, dumikit sa mga gawaing lagi na niyang kinagigiliwan, at baguhin ang mga ito kung kinakailangan. Sinasabi naman ng [activities page](https://www.nhs.uk/conditions/dementia/living-with-dementia/activities/) ng NHS na ang sama-samang gawain ay maaaring magpasaya sa parehong tao at makatulong na mag-enjoy sila sa oras na magkasama.
+Iminumungkahi ng [pahina ng mga gawain ng Alzheimer's Association](https://www.alz.org/help-support/caregiving/daily-care/activities) na tandaan ang kakayahan ng tao, manatili sa mga gawaing dati na nilang ikinasisiya, at ayusin ang mga ito kung kinakailangan. Sinasabi naman ng [pahina ng mga gawain ng NHS](https://www.nhs.uk/conditions/dementia/living-with-dementia/activities/) na ang pinagsasaluhang gawain ay makapagpapasaya sa parehong tao at makakatulong sa kanilang mag-enjoy ng oras na magkasama.
 
-Para sa mas maraming ideya, tingnan ang [activities for people with dementia](/activities/ideas/) at ang [dementia activities hub](/dementia-activities/).
+Para sa mas marami pang ideya, tingnan ang [mga gawain para sa taong may dementia](/activities/ideas/) at ang [sentro ng mga gawain para sa dementia](/dementia-activities/).
 
 ## Mga paalala sa kaligtasan
 
-- Itago ang maliliit na bagay, gaya ng butones, kuwintas, buto at pin, sa mga tray o lalagyan na may takip. Iligpit ang mga ito pagkatapos.
-- Ilayo sa abot ang gunting at kutsilyo, maliban kung nakaupo ka sa tabi ng tao at kailangan ito ng gawain.
-- Gumamit ng mga materyales na mahuhugasan at non-toxic. Tiyakin muna ang allergy bago gumamit ng bulaklak, damo o mabangong bagay.
-- Ilayo ang mga baso ng tubig sa pintura, at huwag hayaang mapagkamalang inumin ang garapon ng tubig.
-- Kung mabalisa ang tao, huminto, mag-alok ng tsaa, at baguhin ang gawain. Mas maraming impormasyon tungkol dito sa [gabay tungkol sa kapag tumanggi ang isang tao](/caregiving/when-they-say-no/).
+- Itago ang maliliit na bagay, gaya ng butones, kuwintas, buto, at pin, sa mga tray o platitong may takip. Iligpit ang mga ito kapag tapos na.
+- Ilayo ang gunting at kutsilyo sa abot maliban kung nakaupo ka sa tabi ng tao at kailangan ito ng gawain.
+- Gumamit ng materyales na madaling hugasan at non-toxic. Tingnan muna ang allergy bago gumamit ng bulaklak, damo, o mga bagay na may amoy.
+- Ilayo ang tasa ng tubig sa pintura, at huwag hayaang mapagkamalang inumin ang garapon ng tubig.
+- Kung mabagabag ang tao, huminto, mag-alok ng tasa ng tsaa, at palitan ang gawain. May higit pang impormasyon tungkol dito ang [gabay tungkol sa kapag tumanggi ang tao](/caregiving/when-they-say-no/).
 
-## Kung hindi ito gumagana
+## Kung hindi gumagana
 
-Baguhin ang isang bagay lang: ang gawain, ang oras ng araw, ang mesa, ang haba o dami ng pagpipilian. Kung tumanggi pa rin siya, huwag siyang pilitin. Ang pag-upo sa iisang kuwarto na may bukas na radyo ay bilang na ring oras na magkasama. Subukan ulit sa ibang araw. Marami ang bumabalik sa gawaing tinanggihan nila noong nakaraang linggo.
+Baguhin ang isang bagay: ang gawain, ang oras ng araw, ang mesa, ang haba, o ang dami ng pagpipilian. Kung tumanggi pa rin ang tao, huwag pilitin. Ang pag-upo nang magkasama sa kuwarto habang nakabukas ang radyo ay bilang oras na magkasama rin. Subukan muli sa ibang araw. Marami ang bumabalik sa gawaing tinanggihan nila noong nakaraang linggo.
 
-## Para rin sa iyo
+## Para sa iyo rin
 
-Bahagi ka rin ng gawain. Mas mabuti ang maikling sesyon na pareho ninyong ikinasisiya kaysa mahabang sesyon na nag-iiwan sa inyong dalawa ng pagod. Panatilihing maliit ang layunin: isang kanta, isang larawan, isang hanay ng nakatuping tuwalya. Ayos lang na doon na magtapos.
+Bahagi ka ng gawain. Mas mabuti ang maikling sesyon na pareho ninyong ikinasisiya kaysa sa mahabang sesyon na nagpapagod sa inyong dalawa. Panatilihing maliit ang layunin: isang kanta, isang larawan, o isang hilera ng natupi na tuwalya. Ayos lang na doon na magtapos.

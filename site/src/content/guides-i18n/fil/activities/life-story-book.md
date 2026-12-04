@@ -1,34 +1,29 @@
 ---
-title: "Paggawa ng Aklat ng Buhay Nang Magkasama, Isang Pahina sa Bawat Sesyon"
-seoTitle: "Aklat ng Buhay Nang Magkasama: Isang Pahina sa Bawat Sesyon"
-description: "Paano gumawa ng simpleng aklat ng buhay nang magkasama, isang pahina sa bawat sesyon, sa pamamagitan ng paggawa ng mga bagay sa halip na pagtatanong."
+title: "Paggawa ng Aklat ng Buhay nang Sama-sama, Isang Pahina sa Isang Pagkakataon"
+seoTitle: "Aklat ng Buhay nang Sama-sama: Isang Pahina sa Bawat Pagkakataon"
+description: "Paano makakagawa ang isang miyembro ng pamilya at isang nakatatanda ng simpleng aklat o kahon ng buhay sa maiikling sesyon, isang pahina sa bawat pagkakataon, sa pamamagitan ng paggawa ng mga bagay sa halip na pagtatanong."
 section: activities
 order: 38
 published: 2026-11-19
 updated: 2026-11-19
 translatedFrom: 2026-11-19
 summary: >-
-  Ang aklat ng buhay ay maliit na album ng mga larawan, drawing, rubbings at
-  maikling caption tungkol sa mga pang-araw-araw na bagay mula sa buhay ng isang
-  tao. Gawin ito sa ilang maikling sesyon, isang pahina sa bawat pagkakataon, sa
-  pamamagitan ng paghawak at paggawa ng mga bagay nang magkasama sa halip na
-  pagtatanong. Opsyonal ang bawat pahina, okay lang ang blankong pahina, at
-  mananatili ang aklat sa pamilya.
+  Ang aklat ng buhay ay maliit na album ng mga larawan, drawing, rubbing at maikling caption tungkol sa mga pang-araw-araw na bagay sa buhay ng isang tao. Gawin ito sa ilang maiikling sesyon, isang pahina sa bawat pagkakataon, sa pamamagitan ng paghawak at paggawa ng mga bagay nang sama-sama sa halip na magtanong. Puwedeng laktawan ang bawat pahina, okay lang ang blangkong pahina, at nananatili sa pamilya ang aklat.
 keyPoints:
   - "Gawin ang aklat na isang pahina bawat sesyon, sa pamamagitan ng paghawak at paggawa ng mga bagay, hindi sa pagtatanong."
-  - "Ang bawat pahina ay may iisang bagay: isang larawan o drawing, isang rubbing, ilang salita, o kopya ng maliit na bagay."
-  - "Ang mga tanong ay tungkol sa mga tasa, kusina, kalye, kagamitan at resipe. Maaaring laktawan ang alinmang tanong."
-  - "Ang blankong pahina o hindi pa tapos na aklat ay magandang resulta."
-  - "Kung ang isang pahina ay magdulot ng lungkot, huminto, magkasamang umupo, at bumalik sa ibang araw, o hindi na."
+  - "Isang bagay ang laman ng bawat pahina: larawan o drawing, rubbing, ilang salita, o kopya ng maliit na bagay."
+  - "Ang mga tanong ay tungkol sa tasa, kusina, kalye, kagamitan at resipe. Puwedeng laktawan ang bawat isa."
+  - "Ang blangkong pahina o hindi pa tapos na aklat ay magandang resulta na."
+  - "Kung may pahinang magdala ng lungkot, huminto, umupo nang magkasama, at bumalik sa ibang araw, o hindi na kailanman."
 faq:
-  - q: "Kailangan ba namin ng lumang larawan para makagawa ng aklat ng buhay?"
-    a: "Hindi. Gumagana ang mga larawan mula sa magasin, postcard, mabilisang drawing, o kopya ng pang-araw-araw na bagay. Piliin ang anumang gustong tingnan ng tao, at iwan ang anumang hindi ka sigurado."
+  - q: "Kailangan ba ng lumang litrato para makagawa ng aklat ng buhay?"
+    a: "Hindi. Puwede ang mga larawan mula sa magasin, postcard, mabilisang drawing o kopya ng pang-araw-araw na bagay. Piliin ang anumang gustong tingnan ng tao, at iwan ang anumang hindi ninyo tiyak."
   - q: "Gaano dapat katagal ang bawat sesyon?"
-    a: "Maaaring sapat na ang ilang minuto para sa isang pahina. Huminto kapag mukhang pagod o nagsasawa ang tao, at ituloy sa ibang araw. Hindi layunin ang matapos ang aklat."
-  - q: "Paano kung malungkot sila sa isang pahina?"
-    a: "Huminto, itabi ang pahina, at magkasamang umupo. Huwag siyang pilitin na ipaliwanag ito. Bumalik sa aklat sa ibang araw, o iwan na lang ang pahinang iyon nang tuluyan."
-  - q: "Isang aktibidad ba sa kalusugan ang aklat ng buhay?"
-    a: "Hindi. Isa itong karaniwang paraan ng pagsasama ng oras sa paggawa ng isang bagay. Walang anumang pahayag tungkol sa kalusugan, at hindi ito kapalit ng pangangalaga."
+    a: "Maaaring sapat na ang ilang minuto para sa isang pahina. Tumigil kapag mukhang pagod o nababagot ang tao, at ituloy sa ibang araw. Hindi layunin ang pagtapos ng aklat."
+  - q: "Paano kung nalulungkot sila sa isang pahina?"
+    a: "Tumigil, itabi ang pahina, at umupo nang magkasama. Huwag silang pilitin na ipaliwanag ito. Bumalik sa aklat sa ibang araw, o iwan na lang nang tuluyan ang pahinang iyon."
+  - q: "Isang aktibidad ba pangkalusugan ang aklat ng buhay?"
+    a: "Hindi. Isa itong karaniwang paraan ng pagsasama-sama at paggawa ng isang bagay. Wala itong inaangking benepisyo sa kalusugan, at hindi ito kapalit ng pag-aalaga."
 sources:
   - title: "Activities for dementia"
     publisher: "NHS"
@@ -42,67 +37,67 @@ health: false
 crisisRoute: true
 ---
 
-Ang aklat ng buhay ay maliit na album tungkol sa mga pang-araw-araw na bagay mula sa buhay ng isang tao: isang paboritong tasa, ang kalyeng pinamimilhan niya, o isang kagamitang ginamit niya. Madalas subukan ng mga pamilya na gumawa nito sa pamamagitan ng pag-upo at pagtatanong. Iba ang daang tinatahak ng gabay na ito. Gawin ninyo ang aklat nang magkasama, isang pahina sa bawat sesyon, sa pamamagitan ng paghawak, pagguhit at paggawa ng mga bagay. Walang kailangang sumagot ng kahit ano.
+Ang aklat ng buhay ay maliit na album tungkol sa mga pang-araw-araw na bagay sa buhay ng isang tao: paboritong tasa, kalyeng pinamimilhan niya, o kagamitang ginamit niya. Madalas subukan ng mga pamilya na gawin ito sa pamamagitan ng pag-upo at pagtatanong. Ibang landas ang tinatahak ng gabay na ito. Sama-sama ninyong gagawin ang aklat, isang pahina sa bawat sesyon, sa pamamagitan ng paghawak, pagguhit at paggawa ng mga bagay. Walang sinuman ang kailangang sumagot ng anuman.
 
 ## Bakit isang pahina sa bawat pagkakataon?
 
-Angkop ang maikling sesyon sa karamihan ng mga taong may dementia, at ang isang pahina ay buong sesyon na. Tapusin ang isang pahina, itabi ang aklat, at tagumpay na iyon. Lumalaki ang aklat sa loob ng ilang linggo, hindi sa isang mahabang upuan.
+Angkop ang maiikling sesyon sa karamihan ng taong nabubuhay na may dementia, at kumpleto na ang isang sesyon kapag isang pahina lang. Tapusin ang isang pahina, itabi ang aklat, at tagumpay na iyon. Lumalaki ang aklat sa loob ng ilang linggo, hindi sa iisang mahabang upuan.
 
-## Ano ang nilalaman ng isang pahina?
+## Ano ang inilalagay sa isang pahina?
 
-Iisang bagay ang laman ng bawat pahina. Pumili ng isa sa mga ito:
+Isang bagay ang laman ng bawat pahina. Pumili ng isa sa mga ito:
 
-1. **Isang larawan o drawing.** Kopya ng larawan, o mabilisang sketch ng tasa, upuan o bintana.
-2. **Isang rubbing.** Ilagay ang dahon, tiles na may disenyo, o piraso ng lace sa ilalim ng manipis na papel, at dahan-dahang kuskusin gamit ang gilid ng krayola.
-3. **Ilang salita.** Caption na limang salita o mas kaunti, malalaking titik. "Asul na kusina. Nakasalang ang takure sa kalan."
-4. **Isang maliit na bagay.** Laso, pakete ng binhi, o tiket. Gumamit ng kopya ng anumang mahalaga, at ingatan ang orihinal.
+1. **Larawan o drawing.** Kopya ng litrato, o mabilisang sketch ng tasa, upuan o bintana.
+2. **Rubbing.** Ilagay ang dahon, textured na tile o piraso ng lace sa ilalim ng manipis na papel at dahan-dahang kuskusin ng gilid ng krayola.
+3. **Ilang salita.** Caption na limang salita o mas kaunti, sa malalaking letra. "Asul na kusina. Nasa kalan ang takure."
+4. **Maliit na bagay.** Laso, supot ng binhi o tiket. Gumamit ng kopya ng anumang mahalaga, at ingatan ang orihinal.
 
 ## Mga tanong tungkol sa mga bagay, hindi sa damdamin
 
 Gamitin ang mga ito bilang paanyaya. Maaaring laktawan ng tao ang alinman sa mga ito.
 
-- **Isang tasa:** "Kung gusto niya, hawakan ito at itanong, 'Ano ang inilalagay ninyo sa tasang ganito?'"
-- **Isang kusina:** gamit ang larawan ng kusina, "Alin dito ang gusto mong nasa mesa?"
-- **Isang kalye:** gamit ang larawan ng mga tindahan, "Alin ang papasukan mo muna?"
-- **Isang kagamitan:** "Para saan mo ito gagamitin? Ipakita mo kung paano mo ito hahawakan."
-- **Isang resipe:** "May ulam ba na gustong-gusto mo ang amoy?"
-- **Pamagat ng kanta:** "Gusto mo bang pakinggan ang isang ito? Maaari kang humimig kasabay, o makinig lang."
-- **Isang mapa:** "Gusto mo bang iguhit ang daan papunta sa parke na gusto mo?"
+- **Tasa:** "Kung gusto nila, itaas ito at itanong: 'Ano ang inilalagay ninyo sa ganitong tasa?'"
+- **Kusina:** gamit ang larawan ng kusina, "Alin dito ang gusto ninyong nasa mesa?"
+- **Kalye:** gamit ang larawan ng mga tindahan, "Alin ang papasukan ninyo muna?"
+- **Kagamitan:** "Para saan ninyo ito gagamitin? Ipakita ninyo kung paano ninyo ito hahawakan."
+- **Resipe:** "May ulam ba kayong gusto ang amoy?"
+- **Pamagat ng kanta:** "Gusto ninyo bang pakinggan ang isang ito? Puwede kayong sumabay sa paghuni o makinig lang."
+- **Mapa:** "Gusto ba ninyong iguhit ang daan papunta sa parkeng gusto ninyo?"
 
-Huwag magsagawa ng pagsusulit: huwag humingi ng pangalan o petsa, huwag itanong kung sino ang tao sa larawan, at huwag sabihin kung tama o mali ang sagot. Tungkol sa bagay na nasa harap ninyo ang bawat tanong, hindi tungkol sa nakaraan. Hindi pagsusulit ang pahina. Kung iba ang sabihin ng tao sa inaasahan ninyo, isulat ito gaya ng pagkakasabi niya.
+Huwag gawing pagsusulit: huwag magtanong ng pangalan o petsa, huwag itanong kung sino ang tao sa larawan, at huwag sabihing tama o mali ang sagot. Ang bawat tanong ay tungkol sa bagay na nasa harap ninyo, hindi sa nakaraan. Hindi ito pagsusulit. Kung may sabihin ang tao na iba sa inaasahan ninyo, isulat ito gaya ng pagkakasabi niya.
 
 ## Sino ang nagtatago ng aklat?
 
-Isang miyembro ng pamilya ang nagtatago ng aklat at sumusulat ng mga caption, habang ang tao ang pumipili kung ano ang ilalagay sa bawat pahina. Nasa bahay ang aklat, sa binder na may sheet protector o sa simpleng kahon, kung saan kayang kunin ng tao ito anumang oras na gusto niya.
+Isang miyembro ng pamilya ang nagtatago ng aklat at sumusulat ng mga caption, habang ang tao ang pumipili ng ilalagay sa bawat pahina. Nasa bahay ang aklat, sa binder na may sheet protector o sa simpleng kahon, kung saan puwede itong kunin ng tao anumang oras na gusto niya.
 
-## Paano gawin, hakbang-hakbang
+## Paano ito gawin, hakbang-hakbang
 
-1. **Pumili ng binder o kahon**, na may ilang blankong pahina o kard.
-2. **Pagkasunduan ang unang paksa.** Pumili ng isang pang-araw-araw na bagay o lugar.
-3. **Gawin ang isang pahina sa isang upuan lang.** Huminto kapag napagod ang tao, kahit kalahati pa lang.
-4. **Idagdag ang pahina at ipakita ito** sa susunod na pagbisita, bago magsimula ng bago.
-5. **Hayaang may puwang.** Okay lang ang mga blankong pahina, o mga pahinang hindi pa tapos.
+1. **Pumili ng binder o kahon**, kasama ang ilang blangkong pahina o card.
+2. **Pagkasunduan nang magkasama ang unang paksa.** Pumili ng isang pang-araw-araw na bagay o lugar.
+3. **Gumawa ng isang pahina sa isang upuan.** Huminto kapag napagod ang tao, kahit kalahati pa lang.
+4. **Idagdag ang pahina at ipakita ito** sa susunod na pagbisita, bago magsimula ng bagong pahina.
+5. **Mag-iwan ng puwang.** Ayos lang ang mga blangkong pahina, o mga pahinang hindi pa tapos.
 
 Ipinapaliwanag ng [gabay sa reminiscence](/activities/reminiscence/) ang mas malawak na ideya ng aklat ng buhay. Ang pahinang ito ay tungkol sa paggawa nito, isang pahina sa bawat pagkakataon.
 
 ## Mga aktibidad na nagbibigay ng pahina
 
-Bawat kard dito ay makakagawa ng bagay na maaari ninyong ilagay sa aklat:
+Ang bawat isa sa mga card na ito ay nakagagawa ng bagay na maisisingit sa aklat:
 
-- [Tingnan ang album ng larawan](/activity/look-through-a-photo-album/) para piliin kung aling larawan ang kokopyahin.
-- [Simulan ang aklat ng pamilyang resipe](/activity/start-a-family-recipe-book/) para sa mga pahina tungkol sa pagkain.
-- [Gumuhit ng mapa ng paboritong lugar](/activity/draw-a-map-of-a-favorite-place/) para sa pahina ng mapa.
-- [Gumawa ng collage ng alaala](/activity/make-a-memory-collage/) para sa pahina ng collage.
-- [Gumawa ng photo postcard](/activity/make-a-photo-postcard/) o [sumulat ng liham nang magkasama](/activity/write-a-letter-together/) para sa pahinang ipadadala sa pamilya.
+- [Tingnan ang album ng mga larawan](/activity/look-through-a-photo-album/) para piliin kung aling litrato ang kokopyahin.
+- [Simulan ang aklat ng resipe ng pamilya](/activity/start-a-family-recipe-book/) para sa mga pahina ng pagkain.
+- [Gumuhit ng mapa ng paborito nilang lugar](/activity/draw-a-map-of-a-favorite-place/) para sa pahinang mapa.
+- [Gumawa ng memory collage](/activity/make-a-memory-collage/) para sa pahinang collage.
+- [Gumawa ng photo postcard](/activity/make-a-photo-postcard/) o [sumulat ng liham nang sama-sama](/activity/write-a-letter-together/) para sa pahinang ipapadala sa pamilya.
 - [Palamutian ang kahon ng alaala](/activity/decorate-a-keepsake-box/) para paglagyan ng aklat at mga maluwag na pahina.
-- [Ayusin ang kahon ng postcard](/activity/sort-a-box-of-postcards/) kapag gustong hawakan at pumili ng mga larawan ng tao.
+- [Ayusin ang kahon ng postcard](/activity/sort-a-box-of-postcards/) kapag gusto ng tao na humawak ng mga larawan at pumili.
 
-Para sa mas maraming panimulang usapan, tingnan ang [mga aktibidad sa reminiscence](/reminiscence-activities/) at ang [gabay sa reminiscence](/activities/reminiscence/).
+Para sa higit pang panimulang usapan, tingnan ang [mga aktibidad sa reminiscence](/reminiscence-activities/) at ang [gabay sa reminiscence](/activities/reminiscence/).
 
-## Kung ang isang pahina ay magdulot ng lungkot
+## Kapag may pahinang nagdadala ng lungkot
 
-May ilang bagay at larawang nagdadala ng lungkot. Kung mangyari ito, huminto. Magkasamang umupo at magsabi ng mainit na salita, gaya ng "Tingnan muna natin ito sandali." Itabi ang pahina at bumalik sa ibang araw, o hindi na. Huwag ipaliwanag ng tao kung ano ang nararamdaman niya, at huwag maglagay ng caption tungkol dito.
+May ilang bagay at larawan na nagdadala ng lungkot. Kapag nangyari ito, huminto. Umupo nang magkasama at magsabi ng bagay na mainit ang dating, gaya ng "Tingnan natin ito sandali." Itabi ang pahina at bumalik sa ibang araw, o huwag na kailanman. Huwag pilitin ang tao na ipaliwanag ang nararamdaman niya, at huwag magdagdag ng caption tungkol dito.
 
 ## Privacy
 
-Mananatili sa pamilya ang mga larawan, drawing, at ang tapos na aklat. Hindi kailangang mag-upload para makagawa ng aklat, at hindi hinihiling ng gabay na ito na magpadala ka ng kahit ano kahit saan. Gumamit ng kopya ng mga mahalagang larawan, ingatan ang orihinal, at itanong muna sa tao bago ibahagi ang alinmang pahina sa ibang tao.
+Mananatili sa pamilya ang mga litrato, drawing at ang tapos na aklat. Hindi kailangan ng pag-upload para gawin ang aklat, at hindi ka hinihiling ng gabay na ito na magpadala ng anuman kahit saan. Gumamit ng kopya ng mga mahahalagang litrato, ingatan ang mga orihinal, at magtanong muna sa tao bago ibahagi ang alinmang pahina sa ibang tao.

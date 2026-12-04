@@ -60,7 +60,7 @@ Rules:
 - Say the local equivalent of "people living with dementia" / "the person you care for". Never "patients", "sufferers", "demented", or baby talk. Use the polite-but-warm adult form of address.
 - Never claim or imply any activity treats, slows, prevents, cures or "trains" anything. Keep every hedge ("may", "linked with").
 - Write numbers of 1,000 and over with this language's own thousands separator (German 1.972, French 1 972, English 1,972); never change the digits.
-- Keep EXACTLY: {placeholders} such as {name}, HTML tags and every href/URL, markdown link targets, the brand "Creative Activities", and the store name "Dementia Games: Creative Activities". Keep every number as the same digits, in the same quantity: never spell a number out as a word, never drop or add one (phone numbers, years, counts, minutes).
+- Keep EXACTLY: {placeholders} such as {name}, HTML tags and every href/URL, markdown link targets, the brand "Creative Activities", and the store name "Art Projects & Activities". Keep every number as the same digits, in the same quantity: never spell a number out as a word, never drop or add one (phone numbers, years, counts, minutes).
 - Use the language's own punctuation and quotation marks. No emoji, no exclamation-mark praise, no ALL CAPS.
 - Never add an emergency number or clinical detail that the English source does not provide. Localize a number only when the source explicitly gives one; if it asks readers to contact local urgent care or services without a number, keep it number-free. Keep cited source titles, publishers and URLs unchanged.
 """
@@ -78,6 +78,11 @@ def languages() -> list[dict]:
                 raise ValueError(f'duplicate language code in {CSV}: {code}')
             seen.add(code)
             out.append({'code': code, 'english': row[3].strip(), 'native': row[4].split(',')[0].strip()})
+    # Regional variants (pt-BR, pt-PT, zh-Hans, zh-Hant, fil) are site languages but not ISO 639-1
+    # rows, so take them from the site's locales.ts; leaving them out once skipped their re-translation.
+    for code, m in locale_codes().items():
+        if code not in seen and code != 'en':
+            out.append({'code': code, 'english': m['english'], 'native': m['native']})
     return out
 
 
@@ -425,6 +430,19 @@ def translate_chunk(lang: dict, chunk: dict, cats: list[str], extra: str, depth=
     raise RuntimeError(f'{lang["code"]}: {keys[0]} failed: {last}')
 
 
+def is_play_identifier(path: tuple) -> bool:
+    """Play strings that name a picture, a theme or a word group for the code. They are never translated:
+    the model rewrote some, which put a card's prompt on the wrong picture."""
+    return path[:2] in (('content', 'conversation'), ('content', 'wordSearch')) and path[-1] in ('theme', 'picture', 'value')
+
+
+def is_play_held(path: tuple) -> bool:
+    """Play strings the machine does not write: the picture labels the Flutter app exports (the app's own
+    reviewed set, checked against picture_library.g.dart) and the photo-pairs setup and consent copy, which
+    stays English until a reviewer signs a translation (PhotoPairs.test.ts)."""
+    return path[:1] == ('illustrations',) or path[:2] == ('ui', 'photoPairs')
+
+
 def translate_json(kind: str, lang: dict, cats: list[str], only: set | None = None) -> Path:
     code = lang['code']
     en = json.loads((I18N / kind / 'en.json').read_text())
@@ -435,14 +453,16 @@ def translate_json(kind: str, lang: dict, cats: list[str], only: set | None = No
         if gap:  # a translated file that lacks English strings (a whole section such as `activity`, or single keys): translate only those and keep the rest
             only = gap
     if only is not None and existing.exists():
-        # Keep the current translation and refresh only the changed English strings.
+        # Keep the current translation and refresh only the changed English strings. A string the
+        # language does not have yet is translated too; leaving it out kept it in English for good.
         old = json.loads(existing.read_text())
+        only = set(only)
         for path, _ in list(units(en)):
             if path not in only:
                 try:
                     set_path(work, path, get_path(old, path))
                 except (KeyError, IndexError, TypeError):
-                    pass
+                    only.add(path)
     extra = ''
     if kind == 'play':
         content = work.get('content', {})
@@ -456,7 +476,7 @@ def translate_json(kind: str, lang: dict, cats: list[str], only: set | None = No
         if code in NO_LETTER_GRID:
             extra = 'Picture names: short concrete nouns, the noun first. Conversation prompts are open invitations, never quiz questions.'
         work['content'] = content
-    items = [(p, v) for p, v in units(work) if only is None or p in only]
+    items = [(p, v) for p, v in units(work) if (only is None or p in only) and not (kind == 'play' and (is_play_identifier(p) or is_play_held(p)))]
     chunk, size, chunks = {}, 0, []
     for path, v in items:
         k = '/'.join(map(str, path))

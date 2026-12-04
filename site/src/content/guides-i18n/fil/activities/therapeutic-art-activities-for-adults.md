@@ -1,32 +1,26 @@
 ---
-title: "Mga Nakakarelaks na Gawaing Sining sa Bahay para sa Adulto"
-seoTitle: "Nakakarelaks na Gawaing Sining para sa Adulto sa Bahay"
-description: "Nakakarelaks na gawaing sining sa bahay para sa mga nasa hustong gulang, mula watercolor hanggang pinatuyong bulaklak. Para sa kasiyahan at oras na magkasama."
+title: "Mga Nakakarelaks na Gawaing Sining para sa mga Adulto na Puwedeng Subukan sa Bahay"
+seoTitle: "Mga Nakakarelaks na Gawaing Sining para sa mga Adulto sa Bahay"
+description: "Mga nakakarelaks na gawaing sining para sa mga adulto sa bahay, mula watercolor hanggang pinatuyong bulaklak. Simpleng libangang malikhain para sa kasiyahan at oras na magkasama."
 section: activities
 order: 33
 updated: 2026-11-13
 translatedFrom: 2026-11-13
 summary: >-
-  Ito ang mga nakakarelaks na gawaing malikhain para sa mga nasa hustong gulang na
-  puwedeng subukan sa bahay, hindi ito therapy. Gumagamit ang bawat isa ng mga
-  karaniwang materyales at hindi kailangan ng kakayahang gumuhit: mga lapad ng
-  watercolor, pinunit na papel, pinatuyong bulaklak, photo collage at iba pa. Mabuti
-  ito para sa oras na magkasama at para sa tahimik na paglikha sa isang hapon. Hindi
-  nito ginagamot o pinagagaling ang anumang kondisyon, at magandang resulta na ang
-  mahinto nang maaga.
+  Ito ay mga nakakarelaks na gawaing malikhain para sa mga adultong puwedeng subukan sa bahay, hindi therapy. Bawat isa ay gumagamit ng pang-araw-araw na materyales at hindi nangangailangan ng kasanayan sa pagguhit: watercolor wash, punit na papel, pinatuyong bulaklak, photo collage, at iba pa. Mabuti ang mga ito para sa oras na magkasama at sa isang hapon ng tahimik na paggawa. Hindi nila nilulunasan, pinagagaling, o pinipigilan ang anumang kondisyon, at maayos na resulta na ang maagang paghinto.
 keyPoints:
-  - "Ito ay mga nakakarelaks na gawaing malikhain para sa kasiyahan at oras na magkasama. Hindi ito art therapy at hindi nito ginagamot ang anumang kondisyon."
+  - "Ito ay mga nakakarelaks na gawaing malikhain para sa kasiyahan at oras na magkasama. Hindi ito art therapy at hindi nilulunasan ang anumang kondisyon."
   - "Pumili ng isang simpleng proyekto, ihanda muna ang lahat, at umupo nang magkatabi."
-  - "Pumili ng mga materyales at paksang angkop sa nasa hustong gulang, tulad ng papel para sa watercolor, tela, bulaklak at mga litrato."
-  - "Gawing mas madali ang bawat proyekto sa pamamagitan ng mas kaunting kulay, mga putol na piraso na handa na, o mas maikling sesyon."
-  - "Huminto kapag mukhang pagod, nababagot o nagdaramdam ang kasama. Ayos lang ang pagtigil nang maaga."
+  - "Pumili ng materyales at paksang angkop sa adulto, gaya ng watercolor paper, tela, bulaklak, at larawan."
+  - "Gawing mas madali ang bawat proyekto sa pamamagitan ng mas kaunting kulay, mga piraso nang hiwa na, o mas maikling sesyon."
+  - "Huminto kapag mukhang pagod, nababagot, o nabagabag ang tao. Ayos lang ang maagang pagtatapos."
 faq:
-  - q: "Ang mga gawaing sining ba na ito ay isang uri ng therapy?"
-    a: "Hindi. Ito ay karaniwang mga gawaing malikhain para sa kasiyahan at oras na magkasama. Kung naghahanap ka ng art therapy, ito ay propesyong pangkalusugan ng isip na isinasagawa ng mga sinanay at lisensyadong therapist. Hindi pumapalit ang isang gawaing malikhain sa ganoong pangangalaga."
-  - q: "Anong mga gawaing sining ang angkop para sa mga nasa hustong gulang na nagsasabing hindi sila marunong gumuhit?"
-    a: "Pumili ng mga proyektong walang tamang sagot, tulad ng mga lapad ng watercolor, mosaic mula sa pinunit na papel, o pag-aayos ng bulaklak. Ituon ang pansin sa mga kulay at tekstura, hindi sa magiging resulta."
+  - q: "Therapy ba ang mga gawaing sining na ito?"
+    a: "Hindi. Ordinaryong gawaing malikhain ang mga ito para sa kasiyahan at oras na magkasama. Kung naghahanap ka ng art therapy, ito ay propesyon sa kalusugan ng isip na isinasagawa ng mga sinanay at lisensyadong therapist. Hindi pumapalit sa ganoong pangangalaga ang isang gawaing malikhain."
+  - q: "Anong gawaing sining ang angkop sa mga adultong nagsasabing hindi sila marunong gumuhit?"
+    a: "Pumili ng mga proyektong walang tamang sagot, gaya ng watercolor wash, mosaic mula sa punit na papel, o pag-aayos ng bulaklak. Ituon ang pansin sa mga kulay at tekstura, hindi sa magiging resulta."
   - q: "Gaano dapat katagal ang isang sesyon ng sining?"
-    a: "Maraming tao ang nasisiyahan sa maikling sesyon, at ang tamang haba ay nakadepende sa proyekto at sa tao. Puwede kayong huminto anumang oras, at itabi ang proyekto para sa ibang araw kung gusto ninyo."
+    a: "Maraming tao ang nag-eenjoy sa maikling sesyon, at nakadepende ang tamang haba sa proyekto at sa tao. Huminto anumang oras, at ituloy ang proyekto sa ibang araw kung gusto mo."
 sources:
   - title: "Music / Art Therapy, Alzheimer's & Dementia"
     publisher: "Alzheimer's Association"
@@ -37,37 +31,37 @@ health: false
 crisisRoute: true
 ---
 
-Ito ang mga nakakarelaks na gawaing malikhain para sa mga nasa hustong gulang na puwedeng subukan sa bahay. Hindi ito art therapy, at hindi nito ginagamot, pinagagaling o pinipigilan ang anumang kondisyon. Ito ay mga masayang paraan lamang upang makagawa ng isang bagay gamit ang sariling mga kamay, mag-isa man o kasama ang taong inaalagaan ninyo. Kung nais ninyong malaman kung ano ang art therapy bilang propesyon, basahin muna ang [art therapy o isang gawaing malikhain](/activities/art-therapy-or-creative-activity/), pagkatapos ay bumalik dito para sa mga ideya.
+Ito ay mga nakakarelaks na gawaing malikhain para sa mga adultong puwedeng subukan sa bahay. Hindi ito art therapy, at hindi nila nilulunasan, pinagagaling, o pinipigilan ang anumang kondisyon. Mga masayang paraan lamang ito para gumawa ng isang bagay gamit ang iyong mga kamay, mag-isa man o kasama ang taong mahal mo. Kung gusto mong malaman kung ano ang art therapy bilang propesyon, basahin muna ang [art therapy o gawaing malikhain](/activities/art-therapy-or-creative-activity/), saka bumalik dito para sa mga ideya.
 
-## Ano ang mga magagandang nakakarelaks na gawaing sining para sa mga nasa hustong gulang?
+## Ano ang mga magagandang nakakarelaks na gawaing sining para sa mga adulto?
 
-Ang bawat ideya sa ibaba ay may paliwanag na isa o dalawang pangungusap. Karamihan ay may link patungo sa buong gabay ng gawain, kasama ang mga hakbang, materyales at mas madaling bersyon.
+Isa o dalawang pangungusap lang ang paliwanag sa bawat ideya sa ibaba. Karamihan ay nagli-link sa buong card ng gawain na may mga hakbang, materyales, at mas madaling bersyon.
 
-1. **Watercolor washes.** Patakan ng kulay ang basang papel at hayaang kumalat. Walang maling resulta. Tingnan ang [paint with watercolors](/activity/paint-with-watercolors/).
-2. **Mosaic mula sa pinunit na papel.** Punitin ang may kulay na papel sa maliliit na piraso at idikit ang mga ito para makabuo ng larawan. Hindi kailangan ng gunting. Tingnan ang [make a torn paper mosaic](/activity/tear-paper-mosaic/).
-3. **Pininturahang bato para sa hardin.** Pinturahan ang makinis na bato ng simpleng kulay o disenyo, at ilagay ito sa labas kung saan ninyo pareho ito makikita. Tingnan ang [paint a garden stone](/activity/paint-a-garden-stone/).
-4. **Pinatuyong dahon at bulaklak.** Ipitin ang patag na dahon sa pagitan ng papel sa loob ng makapal na libro nang isang linggo, at gamitin ito sa isang card. Tingnan ang [press leaves and flowers](/activity/press-leaves-and-flowers/).
-5. **Pag-aayos ng bulaklak.** Gupitin ang ilang tangkay at ilagay ang mga ito sa isang garapon, isa-isa. Tingnan ang [arrange flowers together](/activity/arrange-flowers-together/).
-6. **Collage ng alaala.** Idikit ang mga litrato at larawan mula sa magasin sa kartong papel, at pag-usapan ang bawat isa habang ginagawa. Tingnan ang [make a memory collage](/activity/make-a-memory-collage/).
-7. **Texture board.** Idikit ang mga tirang tela, laso at iba pang tekstura sa matibay na karton para makagawa ng bagay na mahahawakan at matitingnan. Tingnan ang [make a texture board](/activity/make-a-texture-board/).
-8. **Pagguhit habang nakikinig ng musika.** Patugtugin ang musikang gusto ninyong pareho at hayaang sumunod sa tunog ang mga linya at hugis. Tingnan ang [draw to music](/activity/draw-to-music/).
-9. **Mga kard ng pagbati.** Tupiin ang isang kard, lagyan ng larawan at maikling mensahe para sa taong kilala ninyong dalawa. Tingnan ang [make a greeting card](/activity/make-a-greeting-card/).
-10. **Larawan mula sa butones.** Ayusin ang mga butones ayon sa kulay at idikit ang mga ito sa kard. Ilayo ang mga butones sa sinumang maaaring lunukin ang mga ito. Tingnan ang [make a button picture](/activity/make-a-button-picture/).
+1. **Watercolor wash.** Magpatak ng kulay sa basang papel at hayaan itong kumalat. Walang maling resulta. Tingnan ang [magpinta gamit ang watercolor](/activity/paint-with-watercolors/).
+2. **Mosaic mula sa punit na papel.** Punitin ang kulay na papel sa maliliit na piraso at idikit ang mga ito para makabuo ng larawan. Hindi kailangan ng gunting. Tingnan ang [gumawa ng mosaic mula sa punit na papel](/activity/tear-paper-mosaic/).
+3. **Pininturahang bato sa hardin.** Pinturahan ang makinis na bato ng simpleng kulay o disenyo, saka ilagay sa labas kung saan ninyo pareho itong makikita. Tingnan ang [magpinta ng batong pang-hardin](/activity/paint-a-garden-stone/).
+4. **Pinatuyong dahon at bulaklak.** Ipitin ang mga patag na dahon sa pagitan ng papel sa mabigat na aklat sa loob ng isang linggo, saka gamitin sa kard. Tingnan ang [magpatuyo ng dahon at bulaklak](/activity/press-leaves-and-flowers/).
+5. **Pag-aayos ng bulaklak.** Putulin ang ilang tangkay at ilagay sa garapon, isa-isa. Tingnan ang [mag-ayos ng bulaklak nang magkasama](/activity/arrange-flowers-together/).
+6. **Collage ng alaala.** Idikit ang mga larawan at larawan mula sa magasin sa kard, at pag-usapan ang bawat isa habang ginagawa. Tingnan ang [gumawa ng collage ng alaala](/activity/make-a-memory-collage/).
+7. **Texture board.** Idikit ang mga tirang tela, ribbon, at iba pang tekstura sa matibay na kard para makagawa ng bagay na mahahawakan at matitingnan. Tingnan ang [gumawa ng texture board](/activity/make-a-texture-board/).
+8. **Pagguhit kasabay ng musika.** Patugtugin ang musikang gusto ninyong pareho, at hayaang sumunod ang mga linya at hugis sa tunog. Tingnan ang [gumuhit kasabay ng musika](/activity/draw-to-music/).
+9. **Kard ng pagbati.** Tupiin ang kard, maglagay ng larawan at maikling mensahe para sa taong kilala ninyong pareho. Tingnan ang [gumawa ng kard ng pagbati](/activity/make-a-greeting-card/).
+10. **Larawang gawa sa butones.** Ayusin ang mga butones ayon sa kulay at idikit sa kard. Ilayo ang mga butones sa sinumang maaaring lunukin ang mga ito. Tingnan ang [gumawa ng larawang butones](/activity/make-a-button-picture/).
 
 ## Paano ko ihahanda ang isang sesyon?
 
-Ihanda ang lahat bago umupo. Gupitin ang papel, ibuhos ang tubig, at ilatag ang mga brush para walang maghintay habang naghahanap ng mga kagamitan. Takpan ang mesa ng plastik na telang pantakip o lumang kumot.
+Ihanda ang lahat bago umupo. Gupitin ang papel, ibuhos ang tubig, at ilatag ang mga brush para walang maghihintay habang naghahanap ng gamit. Takpan ang mesa ng plastik na tela o lumang kumot.
 
-Umupo nang magkatabi at gawin ang sariling piyesa. Puwede ninyong simulan nang magkasama ang unang guhit kung makakatulong iyon. Pag-usapan ang mga kulay, tekstura at alaala habang gumagawa, at iwasan ang mga tanong na parang pagsusulit, tulad ng "Ano ito?" Para sa mas maraming ideya ayon sa yugto, tingnan ang aming [gabay sa sining at paggawa](/crafts/easy-crafts-for-adults/), at para sa mga paraan ng pagbabahagi ng mga gawain, tingnan ang [paano maglaro nang magkasama](/caregiving/how-to-play-together/).
+Umupo nang magkatabi at gawin ang sarili ninyong likha. Simulan ang unang guhit nang magkasama kung makakatulong. Pag-usapan ang mga kulay, tekstura, at alaala habang gumagawa, at iwasan ang mga tanong na pagsusulit tulad ng “Ano ito?” Para sa mas maraming ideya ayon sa yugto, tingnan ang [aming gabay sa sining at paggawa](/crafts/easy-crafts-for-adults/), at para sa mga paraan ng pagbabahagi ng mga gawain, tingnan ang [paano maglaro nang magkasama](/caregiving/how-to-play-together/).
 
 ## Paano ko gagawing mas madali ang isang gawain?
 
-Maaaring pasimplehin ang karamihan sa mga proyektong ito sa tatlong paraan. Mag-alok ng mas kaunting kulay o materyales. Ikaw na ang gumawa ng pagputol, pag-trim o pagdikit. Paikliin ang sesyon sa sampu o labinlimang minuto.
+Maaaring pasimplehin ang karamihan ng proyektong ito sa tatlong paraan. Mag-alok ng mas kaunting kulay o materyales. Ikaw na ang gumawa ng paggupit, pagputol, o pagdikit. Paikliin ang sesyon sa sampu o labinlimang minuto.
 
-Kung madaling mapagod ang mga kamay o mata, pumili ng proyektong nakaupo at malaki ang sukat, tulad ng lapad ng watercolor sa malaking papel. Panatilihing bukas ang pagpili: ang tao ang puwedeng pumili ng paksa, mga kulay, o kung magsisimula man.
+Kung madaling mapagod ang mga kamay o mata, pumili ng proyektong nakaupo at mas malaki ang sukat, gaya ng watercolor wash sa malaking papel. Panatilihing bukas ang pagpili: ang tao ang puwedeng pumili ng paksa, ng mga kulay, o kung magsisimula man o hindi.
 
 ## Kailan kami dapat huminto?
 
-Huminto kapag mukhang pagod, nababagot, naiinis o nagdaramdam ang tao. Ilagay ang proyekto sa ligtas na lugar, at mag-alok ng bagay na nakapagpapahinga, tulad ng isang tasa ng tsaa o tahimik na paglakad. Ayos lang ang gawaing hindi pa tapos, at puwede ninyo itong balikan sa ibang araw o hindi na.
+Huminto kapag mukhang pagod, nababagot, nadidismaya, o nabagabag ang tao. Ilagay ang proyekto sa ligtas na lugar, at mag-alok ng bagay na nakakapagpahinga, gaya ng isang tasa ng tsaa o tahimik na paglalakad. Ayos lang ang kalahating tapos na likha, at puwede mo itong balikan sa ibang araw o hindi na.
 
-Ang maagang pagtigil ay magandang resulta, hindi kabiguan. Ang layunin ay isang sama-sama at kasiya-siyang oras, at ilang minuto ng paggawa nang magkasama ay maaaring sapat na.
+Ang maagang paghinto ay maayos na resulta, hindi kabiguan. Ang layunin ay isang pinagsaluhang, kaaya-ayang oras, at sapat na ang ilang minutong pagbuo ng isang bagay nang magkasama.

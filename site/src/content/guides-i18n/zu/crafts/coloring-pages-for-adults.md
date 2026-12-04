@@ -1,32 +1,33 @@
 ---
-title: "Amakhasi Okudweba Abantu Abadala: Imiklamo Namathuluzi"
-seoTitle: "Amakhasi Okudweba Abantu Abadala: Imiklamo Nezithombe"
-description: "Ukudweba ngemibala kubantu abadala: ukukhetha imiklamo enemigqa emikhulu, amathuluzi asetshenziswayo, izithombe zamahhala zokuprinta nendlela yokudweba ndawonye."
+title: "Amaphepha Okugcwalisa Ngemibala Abantu Abadala: Ukukhetha"
+seoTitle: "Amaphepha Okugcwalisa Abantu Abadala: Imiklamo nezinsiza"
+description: "Ukugcwalisa ngemibala kubantu abadala: ukukhetha imiklamo enemigqa emikhulu, izinsiza, izithombe ezingaphrintwa mahhala, nendlela yokugcwalisa ndawonye."
 section: crafts
 order: 40
 published: 2026-11-15
 updated: 2026-11-15
 translatedFrom: 2026-11-15
 summary: >-
-  Ukudweba ngemibala yenye yezinto ezilula kakhulu zokudala kubantu abadala.
-  Akudingi ikhono lokudweba, ukufunda noma impendulo eyodwa elungile. Khetha
-  amakhasi anezindawo ezinkulu nezinto zangempela, njengengadi, indebe yetiye
-  noma isikebhe. Sebenzisa amathuluzi amakhulu, impaleti encane kanye nephepha
-  eliqinile. Ungaprinta amakhasi kule sayithi, noma udweble ethebhulethi ngokuthepha
-  umbala, bese uthepha ingxenye yesithombe. Yeka uma ukunaka kuhamba.
+  Ukugcwalisa ngemibala kungenye yezindlela ezilula zokudala kubantu abadala.
+  Akudingi ikhono lokudweba, ukufunda noma impendulo eyodwa efanele. Khetha
+  amaphepha anezindawo ezinkulu nezilula nezihloko zangempela, njengengadi,
+  ibhodwe letiye noma isikebhe. Sebenzisa izinsiza ezinkulu, ipaleti elincane
+  nephepha eliqinile. Ungaphrinta amaphepha kule sayithi noma ugcwalise ngemibala
+  ethebhulethi ngokuthepha umbala, bese uthepha ingxenye yesithombe. Yeka uma
+  ukunaka kuphambuka.
 keyPoints:
-  - "Khetha imiklamo enezindawo ezinkulu nezithombe zangempela. Gwema amaphethini amancane, agcwele kakhulu, anzima ukuwagcwalisa."
-  - "Sebenzisa ama-crayon amakhulu, ama-marker amakhulu noma opensela abanzi bemibala. Imibala emithathu noma emine iyanele."
-  - "Bopha iphepha ngethepu, noma sebenzisa ibhodi lokubamba, ukuze ikhasi lingasuki lapho umuntu esebenza."
-  - "Qala umugqa wokuqala ndawonye, bese uxoxa ngombala nendawo kunemigqa."
-  - "Ikhasi lokudweba ethebhulethi alidingi ukulawula okucophelelayo. Thepha umbala, bese uthepha ingxenye yesithombe."
+  - "Khethani imiklamo enezindawo ezinkulu nezicacile nezihloko zangempela. Gwemani amaphethini amancane, agcwele kakhulu, anzima ukuwagcwalisa."
+  - "Sebenzisani amakhilayoni amakhulu, amamakhala amajiyane noma amapensela emibala abanzi. Imibala emithathu noma emine iyanele."
+  - "Ncamathelisani iphepha, noma sebenzisani iklibhodi, ukuze ikhasi lingashelelei ngenkathi umuntu esebenza."
+  - "Gcwalisani ndawonye ngokuqala ukushaya kokuqala, bese nixoxa ngemibala nendawo, hhayi ngemigqa."
+  - "Ikhasi lokugcwalisa ngemibala ethebhulethi alidingi ukulawula okunembile. Thepha umbala, bese uthepha ingxenye yesithombe."
 faq:
-  - q: "Yimaphi amakhasi okudweba ngemibala afanele abantu abadala?"
-    a: "Funa amakhasi anezimo zemvelo, izinto ezijwayelekile, amaphethini amakhulu nezindawo ezilula. Gwema amakhasi esitayela sezingane uma umuntu angawathola ngokuthi awezingane. Isithombe sengadi, indebe yetiye, ibhayisikili noma isitsha sezithelo kuvame ukusebenza kahle."
-  - q: "Ngingawathola kuphi amakhasi okudweba angaprintwa?"
-    a: "Ikhasi lethu lezithombe ku /pictures/ linezithombe zezinto zansuku zonke, kufaka phakathi izithelo, izilwane, indebe yetiye nebhayisikili. Printa ezimbalwa ngesikhathi ephepheni eliqinile. Ungadweba nasesikrinini ngomdlalo wokudweba ku /games/coloring/."
-  - q: "Ingabe ukudweba kudinga ithebhulethi?"
-    a: "Cha. Iphepha namakhalametha kwanele. Ithebhulethi lingasiza uma izandla zikhathala msinya, noma uma umuntu efuna ukudweba ngaphandle kokungcola, ngoba umdlalo udinga ukuthepha kuphela."
+  - q: "Yiziphi izinhlobo zamaphepha okugcwalisa ngemibala ezifanele abantu abadala?"
+    a: "Funa amaphepha anezithombe zemvelo, izinto ezijwayelekile, amaphethini amakhulu nezindawo ezilula. Gwema amaphepha esitayela sekhathuni uma umuntu angase akuthole kunengane. Isithombe sengadi, ibhodwe letiye, ibhayisikili noma isitsha sezithelo sivame ukusebenza kahle."
+  - q: "Ngingazithola kuphi amaphepha okugcwalisa ngemibala angaphrintwa?"
+    a: "Ikhasi lethu lezithombe elithi /pictures/ linemidwebo elula yezinto zansuku zonke, kuhlanganise nezithelo, izilwane, ibhodwe letiye nebhayisikili. Phrinta ezimbalwa ngesikhathi kuphepha eliqinile. Ungagcwalisa ngemibala nasekhompyutheni ngomdlalo wokugcwalisa ngemibala ku-/games/coloring/."
+  - q: "Ukugcwalisa ngemibala kudinga ithebhulethi yini?"
+    a: "Cha. Iphepha namakhilayoni kwanele. Ithebhulethi ingasiza uma izandla zikhathala msinyane, noma uma umuntu efuna ukugcwalisa ngemibala ngaphandle kokuchitheka, ngoba umdlalo udinga ukuthepha kuphela."
 sources:
   - title: "Music / Art Therapy, Alzheimer's & Dementia"
     publisher: "Alzheimer's Association"
@@ -42,76 +43,76 @@ related: [activities/art-supplies-for-older-adults, activities/drawing-and-paint
 health: false
 ---
 
-Ukudweba ngemibala kuyisenzo esilula sokunikeza umuntu omdala. Asidingi ukufunda, inkumbulo noma impendulo eyodwa elungile. Izandla ziyanyakaza, imibala iyavela, futhi kukhona isithombe okungakhulunywa ngaso. Abantu abaningi abathi abakwazi ukudweba bayadweba ngemibala, ngoba imigqa seyikhona futhi izinqumo ngezabo. Leli khasi lichaza indlela yokukhetha izithombe, into okufanele uyilungiselele, indlela yokudweba ndawonye, nendlela yokusebenzisa umdlalo wokudweba ngemibala kule sayithi.
+Ukugcwalisa ngemibala yisenzo esilula sokudala okungatholakala kumuntu omdala. Akudingi ukufunda, inkumbulo noma impendulo eyodwa efanele. Izandla ziyanyakaza, imibala iyavela, kube khona isithombe okungakhulunywa ngaso. Abantu abaningi abathi abakwazi ukudweba bayagcwalisa ngemibala, ngoba imigqa seyivele ikhona, nokukhetha kungokwabo. Leli khasi libhekene nendlela yokukhetha imiklamo, ukuthi yini okufanele ilungiselelwe, ukugcwalisa ngemibala ndawonye, nokusebenzisa umdlalo wokugcwalisa ngemibala kule sayithi.
 
-Ukudweba ngemibala kusebenza kubantu abadala abathanda ukwenza izinto etafuleni, kubantu abasengathi amandla abo sekuncipha, nakumuntu ofuna umsebenzi omfushane nokuthula wokwabelana. Ungenziwa nawedwa, egumbini lokulinda noma embhedeni. Lezi yiziphakamiso ezisekelwe kulokho umsebenzi udinga. Azichazi ukuthi yimuphi umuntu angakwazi noma angeke akwazi.
+Ukugcwalisa ngemibala kufanele abantu abadala abathanda ukwenza izinto etafuleni, abantu abane amandla amancane kunangaphambili, nanoma ubani ofuna isenzo esifushane nesithulile sokwabelana. Kungenziwa nokwenziwa wedwa, egumbini lokulinda noma embhedeni. Lezi yizincomo ezisekelwe kokudingwa yisenzo. Azichazi ukuthi umuntu ngamunye angakwenza noma angakwenzi yini.
 
-## Udinga ini?
+## Yini oyidingayo?
 
-- **Amathuluzi amakhulu, alula ukubamba.** Ama-crayon amakhulu, ama-marker amakhulu nopensela bemibala abanzi alula kunamapeni amancanyana.
-- **Impaleti encane.** Imibala emithathu noma emine iyanele. Imibala eminingi ingenza ukukhetha kube nzima kunokuba kunjalo.
-- **Iphepha eliqinile noma ikhadibhodi.** Iphepha elincane liyadatsheka futhi liyashelela. Bopha amakona ngethepu, noma sebenzisa ibhodi elincane lokubamba iphepha.
-- **Itafula elicacile.** Setha ikhasi elilodwa ngesikhathi.
-- **Into yokuhlanganisa imibala.** Indwangu ethambile, i-cotton bud noma isipontshi zinika umphumela othambile.
+- **Izinsiza ezinkulu, ezilula ukuzibamba.** Amakhilayoni amakhulu, amamakhala amakhulu nopensela emibala onomzimba omkhulu kulula kunamapeni amancane.
+- **Ipaleti elincane.** Imibala emithathu noma emine iyanele. Imibala eminingi ingenza ukukhetha kubonakale kukhulu kunokuba kunjalo.
+- **Iphepha noma ikhadibhodi eliqinile.** Iphepha elincane liyadabuka futhi liyashelela. Ncamathelisa amakhona, noma sebenzisa iklibhodi.
+- **Itafula elicacile.** Beka ikhasi elilodwa ngesikhathi.
+- **Into yokuxuba ngayo.** Indwangu ethambile, i-cotton bud noma i-sponge inikeza umphumela othambile.
 
-## Ungakhetha kanjani isithombe?
+## Ungayikhetha kanjani imiklamo?
 
-Abantu abadala bavame ukungathandi amakhasi abonakala njengawezingane kakhulu. Khetha amakhasi anezinto zangempela nezindawo ezinkulu nezilula:
+Abantu abadala bavame ukungakuthandi amaphepha abonakala enganeni kakhulu. Funa amaphepha anezihloko zangempela nezindawo ezinkulu nezilula:
 
 - **Imvelo.** Ingadi enezimbali ezinkulu, ichibi nesikebhe, izinyoni esihlahleni.
-- **Izinto ezijwayelekile.** Indebe yetiye, ibhayisikili, isitsha sezithelo, isigqoko.
-- **Amaphethini amakhulu.** Imilo yejometri enkulu, noma i-mandala enezingxenye ezimbalwa ezinkulu.
-- **Izindawo ezilula.** Intaba encane, insimu noma ukubuka kwewindi.
+- **Izinto ezijwayelekile.** Ibhodwe letiye, ibhayisikili, isitsha sezithelo, igeja.
+- **Amaphethini amakhulu.** Izimo ezinkulu zejiyometri noma i-mandala enezingxenye ezimbalwa ezinkulu.
+- **Izindawo ezilula.** Intaba, insimu noma ukubuka ngefasitela.
 
-Gwema amakhasi anezindawo eziningi, ezincane, ezigcwele kakhulu. Zikhathaza ukuzigcwalisa, futhi umuntu angayeka ngaphambi kokuba ajabulele isithombe. Ikhasi elinezimo ezimbalwa ezinkulu livame ukuba ngcono kunelinemininingwane eminingi. Khetha umklamo osuka ekuthandeni komuntu. Umuntu owayethanda ukulima angathanda izimbali, nomuntu owayethanda imikhumbi angathanda isithombe sendawo yemikhumbi.
+Gwema amaphepha anezindawo eziningi ezincane nezigcwele. Zinzima ukuzigcwalisa, futhi umuntu angayeka phambi kokuthi ajabulele isithombe. Iphepha elinezimo ezimbalwa ezinkulu ngokuvamile lingcono kunelinemininingwane eminingi. Khetha umklamo ofanele ukuthanda komuntu. Umuntu othanda ukulima angathanda izimbali, nomuntu othanda izikebhe angathanda isithombe sesikebhe esisechwebeni.
 
-[Ikhasi lezithombe ezingaprintwa](/pictures/) linezithombe ezilula zezinto zansuku zonke, njengendebe yetiye, inja, irozi noma ibhasi elibomvu. Printa ezimbalwa ngesikhathi ephepheni eliqinile, ukuze kube nokukhetha kodwa kungabi nezithombe eziningi kakhulu ngasikhathi sinye.
+[Ikhasi lezithombe elingaphrintwa](/pictures/) linemidwebo emihle yezinto zansuku zonke, njengebhodwe letiye, inja, irozi noma ibhasi elibomvu. Phrinta ezimbalwa ngesikhathi kuphepha eliqinile, ukuze kube nokukhetha ngaphandle kwesitaki.
 
-## Ukudweba ethebhulethi
+## Ukugcwalisa ngemibala ethebhulethi
 
-[Umdlalo wokudweba ngemibala](/games/coloring/) kule sayithi usebenza ngokuthepha umbala, bese uthepha ingxenye yesithombe. Awudingi upensela futhi awudingi ukulawula izandla ngokucophelela, ngakho ungasiza umuntu onamandla asehliselekile esandleni. Hlala eduze komuntu ukuze nabelane ngesikrini. Vumela akhethe imibala, futhi athephe njengoba ethanda. Vala izaziso zedivayisi ukuze isithombe sihlale sisesikrinini.
+[Umdlalo wokugcwalisa ngemibala](/games/coloring/) kule sayithi usebenza ngokuthepha umbala, bese uthepha ingxenye yesithombe. Awudingi upensela noma ukulawula izandla okunembile, ngakho ungafanela umuntu ongasabambi kahle. Hlala eduze komuntu ukuze nabelane ngesikrini. Mvumele akhethe imibala, futhi athephe kangangoba efisa. Vala izaziso kudivayisi ukuze isithombe sihlale sisesikrinini.
 
-Ithebhulethi lilungele ntambama ethule, embhedeni noma esihlalweni eduze newindi. Futhi alinangcolisi. Abanye bakhetha iphepha, lokho kulungile. Sebenzisa noma yini umuntu ayijabulela.
+Ithebhulethi ifanele ntambama ekhuthele, embhedeni noma esihlalweni eduze newindi. Futhi ayikhiqizi ukungcola. Abanye abantu bakhetha iphepha, nokho lokho kuhle. Sebenzisa okuthandwa umuntu.
 
-## Ungadweba kanjani nomuntu ndawonye?
+## Ungagcwalisa kanjani ndawonye?
 
-1. **Qala umugqa wokuqala ndawonye.** Bamba i-crayon kanye nomuntu, noma faka isandla sakho phezu kwesakhe imigqa embalwa, bese uyasisusa.
-2. **Khuluma ngombala nendawo.** "Lowo mbala uhle kakhulu. Wawubona kuphi amanzi anombala onjalo?" Lokhu kuvula ingxoxo ngaphandle kohlolo.
-3. **Dumisa izinqumo, hhayi ukuhlala emgqeni.** "Ukhethe imibala efudumele kakhulu" kuzwakala kangcono kunokuthi "Uhlale ngaphakathi emigqeni."
-4. **Vumela bona bakhokhele.** Uma befuna ukugcwalisa ikhasi lonke ngomugqa, bavumele. Kusalokhu kudweba.
-5. **Yeka lapho beyeka.** Beka ama-crayon phansi, bese unikeza ikomityi letiye noma uhambe kancane.
+1. **Qala ukushaya kokuqala ndawonye.** Bambisa ikhilayoni nomuntu, noma beka isandla sakho phezu kwesakhe imigqa embalwa, bese uyasikhulula.
+2. **Xoxa ngemibala nangendawo.** "Lo mbala oluhlaza ulumekile. Wakhe wawubona kuphi amanzi anemibala enjalo?" Lokhu kukhuthaza ingxoxo ngaphandle kokuba yisivivinyo.
+3. **Dumisa izinqumo, hhayi ukucwebezela.** "Ukhethe imibala efudumele ngempela" izwakala ingcono kunokuthi "Uhlale emigqeni."
+4. **Mvumele bahole.** Uma befuna ukugcwalisa ikhasi lonke ngemigqa engahleliwe, vumela. Kusahlala kungukugcwalisa ngemibala.
+5. **Yeka lapho beyeka.** Beka amakhilayoni phansi, bese unikeza ukuphuza itiye noma uhambo olufushane.
 
-Ukudweba eduze komunye kungazizwa njengokwabelana kunokuqaphwa. Qhubeka nekhasi lakho eduze kwelakhe.
+Ukugcwalisa ngemibala eceleni komunye kungazwakala njengokwabelana, kunokuqapha. Sebenzisani ikhasi lenu ngokwehlukana, eceleni komunye.
 
-## Yiziphi izinguqulo ezilula ongazama?
+## Iziguquko ezilula ongazama?
 
-- **Ngokuhlala.** Ukudweba kuyisenzo sokuhlala, ngakho setha itafula ngokuphakama okufanele umuntu nesihlalo sakhe.
-- **Kulula ukubamba.** Sebenzisa ama-crayon noma ama-marker amakhulu, noma faka i-foam tape ezungeze upensela omncane ukuze ube mkhulu. Ibhodi elincane lingabanjwa emathangeni.
-- **Ukubona kancane.** Sebenzisa imigqa emikhulu, enombala omnyama, futhi umbala owodwa ngesikhathi. Ilambu elihle phezu kwetafula liyasiza.
-- **Izinketho ezimbalwa.** Nikeza imibala emibili, noma ikhasi elinemibala esele ikhethiwe. Vumela umuntu akhethe umbala owodwa wendawo enkulu.
-- **Ukufushane.** Ukuphela ngemizuzu emibili kuyisikhathi esihle.
-- **Ngaphandle kwamazwi.** Bonisa amakhasi amabili, noma imibala emibili, bese ubheka ukuthi ukhomba noma uyakhangela. Ukukhomba nokuvuma ngekhanda kuyizimpendulo.
+- **Uhlezi.** Ukugcwalisa ngemibala kwenziwa uhlezi, ngakho beka itafula ngokuphakama okufanele umuntu nesihlalo sakhe.
+- **Kulula ukubamba.** Sebenzisa amakhilayoni amakhulu noma amamakhala, noma faka ithephu yefoam ozungeza ngayo upensela omncane ukuze ube mkhulu. Iklibhodi ingabanjwa emaqanjeni.
+- **Ukubona kancane.** Khetha imigqa emikhulu enokuqhathanisa okuphezulu, futhi usebenzise umbala omkhulu owodwa ngesikhathi. Ilambu elihle phezu kwetafula liyasiza.
+- **Izinketho ezimbalwa.** Nikeza imibala emibili, noma ikhasi elilodwa imibala seyikhethiwe. Vumela umuntu akhethe umbala owodwa ensimini enkulu eyodwa.
+- **Isikhathi esifushane.** Cela umumo owodwa, noma ikhona elilodwa lekhasi. Ukuphetha ngemizuzu emibili kuyisikhathi esihle.
+- **Ngaphandle kwamazwi.** Phakamisa amakhasi amabili, noma imibala emibili, bese ulinda ukufinyelela noma ukubheka. Ukukhomba nokuqhuba ikhanda kuyizimpendulo.
 
 ## Izincomo zokuphepha
 
-- Sebenzisa ama-crayon, ama-marker nopensela bemibala abangenabuthi. Hlola ukuthi ilebula ithi akunabuthi. I-[Art & Creative Materials Institute](https://www.acmiart.org/classroom-art-materials-safety) ichaza ukuthi uphawu lwe-AP lusho ini ezintweni zobuciko.
-- Gcina ama-sharpener namakepisi amancane kude nomuntu ongafaka izinto emlonyeni.
-- Kumuntu ophuthumela izinto emlonyeni, sebenzisa izingcezu ezinkulu, ezingenabuthi, futhi uzihlole njalo.
-- Ithebhulethi kufanele libe kude namanzi, nokudla nezinto zokuphuza.
+- Sebenzisa amakhilayoni, amamakhala nopensela emibala abangenayo ubuthi. Hlola ukuthi ilebula ithi akunabuthi. [Art & Creative Materials Institute](https://www.acmiart.org/classroom-art-materials-safety)ichaza ukuthi uphawu lwe-AP lusho ukuthini ezinsizeni zobuciko.
+- Gcina izinsimbi zokubukisa nezimbobo ezincane kude nomuntu ongazifaka emlonyeni.
+- Kumuntu ofaka izinto emlonyeni, sebenzisa izingcezu ezinkulu ezingenabuthi, futhi uzihlole njalo.
+- Ithebhulethi kufanele igcinwe kude namanzi, nokudla nesiphuzo.
 
 ## Uma kungasebenzi
 
-- **Ikhasi linomsebenzi omningi kakhulu.** Lishintshe ngesithombe esilula esinezindawo ezinkulu.
-- **Ukukhathazeka kuyabonakala.** Beka upensela phansi, bese unikeza ukwenza indawo elandelayo ndawonye. Noma yeka, ubuyele ngolunye usuku.
-- **Umuntu ubeka ikhasi eceleni.** Lokho kuyimpendulo ecacile. Nikeza omunye umsebenzi, njengengxoxo noma ukuhamba.
-- **Bafuna ukudweba, kodwa hhayi ngalelo thuluzi.** Zama i-marker enkulu, i-crayon enkulu, noma umunwe owucwilise emanzini emibala.
+- **Ikhasi linabantu abaningi kakhulu.** Ligeleze ngomklamo olula onezindawo ezinkulu.
+- **Ukucindezeleka kuyabonakala.** Beka ikhilayoni phansi, bese unikeza ukugcwalisa indawo elandelayo ndawonye. Noma yeka, ubuyele ngolunye usuku.
+- **Umuntu usunquma ikhasi.** Lokho yimpendulo ecacile. Nikeza omunye umsebenzi, njengengxoxo noma uhambo.
+- **Ufuna ukugcwalisa ngemibala, kodwa hhayi ngalesi sisetshenziswa.** Zama ummaki omkhulu, ikhilayoni elinkulu noma umunwe ocwiliswe kupeyinti yamanzi.
 
-## Ukwenza nomuntu ophila nge-dementia
+## Ukukwenza nomuntu ophila ne-dementia
 
-Ukudweba ngemibala kuvame ukunikezwa abantu abadala, kufaka phakathi abantu abaphila nge-dementia, ngoba akudingi inkumbulo noma impendulo eyodwa elungile. Esigabeni sokuqala, abantu abaningi bayajabulela amakhasi ayinkimbinkimbi futhi bakhethe imibala yabo. Esigabeni esiphakathi, izithombe ezinkulu nokukhetha okumbalwa kuyasiza. Esigabeni sokugcina, umumo oyodwa omkhulu, iphepha elinombala othambile, noma ukubamba i-crayon uhlabelele iculo kungaba kwanele. Abanye abantu bajabula ngokubheka isithombe esiqediwe kunokusenza.
+Ukugcwalisa ngemibala kuvame ukunikezwa abantu abadala, kuhlanganise nabantu abaphila ne-dementia, ngoba akudingi inkumbulo noma impendulo eyodwa efanele. Ezigabeni zokuqala, abantu abaningi bayajabulela amaphepha ayinkimbinkimbi futhi bakhetha imibala yabo. Esigabeni esiphakathi, izithombe ezinkulu nokukhetha okumbalwa kuyasiza. Ezigabeni zokugcina, isimo esisodwa esikhulu, ishidi elinemibala ethambile, noma ukubamba nje ikhilayoni ngenkathi ucula kancane kungase kwanele. Abanye abantu bayajabulela ukubheka isithombe esiqediwe kunokusidala.
 
-Imisebenzi isebenza kangcono lapho ihambisana nokuthi umuntu usakwazi ukwenzani, futhi ilungiswa njengoba amakhono eshintsha. Ikhasi le-NHS [elimayelana nemisebenzi](https://www.nhs.uk/conditions/dementia/living-with-dementia/activities/) lithi imisebenzi yesigaba sokugcina ivame ukugxila ngezinzwa. Ukuthola imibono eminingi, bheka [umhlahlandlela wethu wemisebenzi yesigaba sokugcina](/activities/late-stage/).
+Imisebenzi isebenza kangcono lapho ihambisana nalokho umuntu asakwazi ukukwenza, futhi lapho ilungiswa njengoba amakhono eshintsha. Ikhasi le-NHS [elingemisebenzi](https://www.nhs.uk/conditions/dementia/living-with-dementia/activities/) liphawula ukuthi imisebenzi yesigaba sokugcina ivame ukugxila ezinzweni. Ukuze uthole ezinye izindlela, bheka [umhlahlandlela wemisebenzi yesigaba sokugcina](/activities/late-stage/).
 
-Uma ufuna umdlalo ophakathi ukulandela iseshini yokudweba, zama [i-picture bingo](/games/picture-bingo/), esebenzisa izithombe ezicacile kunezinombolo.
+Uma ufuna umdlalo ozolandela iseshini yokugcwalisa ngemibala, zama [ibingo yezithombe](/games/picture-bingo/), esebenzisa izithombe ezicacile esikhundleni sezinombolo.
 
-I-Creative Activities ayiyona ithherapi. Ukudweba kuyisenzo sokujabulela ndawonye, hhayi ukwelashwa.
+Creative Activities akuyona ukwelashwa. Ukugcwalisa ngemibala yisenzo sokujabulela ndawonye, hhayi ukwelapha.

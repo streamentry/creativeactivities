@@ -4,14 +4,12 @@
 
 Renamed from **Golden Moments** (2026-11-13). The app now ships as new store records, iOS `com.mindfulness.creativeactivities` and Android `com.mindfulness.creative_activities` ([1.10.0 record](docs/release/new-apps-1.10.0-build14.md)); the former Golden Moments listings stay unchanged. The Dart package name `golden_moments`, the signing keys and the stored-data formats are unchanged on purpose.
 
-**US App Store candidate:** `Creative Activities Together`  
+**US App Store name:** `Art Projects & Activities` (chosen 2026-12-04; was `Creative Activities Together`)  
 **Subtitle:** `Simple Crafts & Photo Games`  
 **On-device name:** `Creative Activities`  
 **Candidate version:** `1.4.1+8` (next candidate; 1.4.0 build 7 is on the App Store; public release remains manual).
 
-**Approved direction for the craft release:** **Art Projects & Activities**
-with the App Store subtitle **Easy Crafts for Seniors**. Build offline craft
-guides first. See the [naming decision](docs/strategy/us-aso.md#approved-name-and-product-direction-2026-12-04).
+**Subtitle change for the craft release:** **Easy Crafts for Seniors** replaces the subtitle above once the app ships offline craft guides. See the [naming decision](docs/strategy/us-aso.md#approved-name-and-product-direction-2026-12-04).
 
 ## Start here
 

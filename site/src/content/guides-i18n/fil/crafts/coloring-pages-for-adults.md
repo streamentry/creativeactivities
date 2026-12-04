@@ -1,33 +1,27 @@
 ---
-title: "Pagkukulay para sa Matatanda: Pagpili ng Disenyo at Gamit"
-seoTitle: "Pagkukulay para sa Matatanda: Disenyo at Mga Printable"
-description: "Pagkukulay para sa matatanda: piliin ang disenyong malinaw ang linya, ang tamang gamit, libreng printable, at paano magkulay nang magkasama sa papel o tablet."
+title: "Mga Pahinang Pangkulay para sa mga Adulto: Pagpili ng Disenyo at Kasangkapan"
+seoTitle: "Mga Pahinang Pangkulay para sa Adulto: Disenyo, Kasangkapan at Imprenta"
+description: "Pagkukulay para sa mga adulto: paano pumili ng disenyong may malalaki at matapang na linya, anong kasangkapan ang gagamitin, saan makakakuha ng libreng larawang maiimprenta, at paano magkulay nang magkasama sa papel o tablet."
 section: crafts
 order: 40
 published: 2026-11-15
 updated: 2026-11-15
 translatedFrom: 2026-11-15
 summary: >-
-  Ang pagkukulay ay isa sa pinakasimpleng malikhaing gawain para sa matatanda.
-  Hindi ito nangangailangan ng husay sa pagguhit, ng pagbabasa, o ng tamang
-  sagot. Pumili ng mga pahinang may malalaki at simpleng bahagi at totoong
-  paksa, gaya ng hardin, takure o bangka. Gumamit ng makapal na gamit, maliit
-  na hanay ng kulay, at matibay na papel. Maaari kang mag-print ng mga pahina
-  mula sa site na ito, o magkulay sa tablet sa pamamagitan ng pag-tap ng kulay
-  at saka ng bahagi ng larawan. Tumigil kapag nawawala na ang atensyon.
+  Ang pagkukulay ay isa sa pinakasimpleng gawaing malikhain para sa mga adulto. Hindi ito nangangailangan ng kasanayan sa pagguhit, pagbabasa, o tamang sagot. Pumili ng mga pahinang may malalaki at simpleng bahagi at tunay na paksa, gaya ng hardin, teapot, o bangka. Gumamit ng makapal na kasangkapan, maliit na palette, at matibay na papel. Puwede kang mag-imprenta ng mga pahina mula sa site na ito o magkulay sa tablet sa pamamagitan ng pagtapik ng kulay, saka ng bahagi ng larawan. Huminto kapag nawala na ang atensyon.
 keyPoints:
-  - "Pumili ng disenyong may malalaki at malinaw na bahagi at totoong paksa. Iwasan ang maliliit at siksik na disenyong mahirap kulayan."
-  - "Gumamit ng jumbo na krayola, makapal na marker o malapad na colored pencil. Sapat na ang tatlo o apat na kulay."
-  - "Idikit ang papel gamit ang tape, o gumamit ng clipboard, para hindi madulas ang pahina habang nagkukulay ang tao."
-  - "Magkulay nang magkasama sa pamamagitan ng pagsisimula ng unang guhit, at pag-usapan ang kulay at lugar sa halip na ang mga linya."
-  - "Hindi kailangan ng maselang kontrol ang pagkukulay sa tablet. I-tap ang kulay, saka i-tap ang bahagi ng larawan."
+  - "Pumili ng mga disenyong may malalaki at malinaw na bahagi at tunay na paksa. Iwasan ang maliliit at siksik na disenyo na mahirap kulayan."
+  - "Gumamit ng jumbo crayons, makapal na marker, o malalapad na colored pencil. Sapat na ang tatlo o apat na kulay."
+  - "Idikit ang papel gamit ang tape, o gumamit ng clipboard, para hindi dumulas ang pahina habang nagtatrabaho ang tao."
+  - "Magkulay nang magkasama sa pamamagitan ng pagsisimula ng unang guhit, saka pag-usapan ang kulay at lugar sa halip na ang mga linya."
+  - "Ang pahinang pangkulay sa tablet ay hindi nangangailangan ng pinong kontrol. Magtapik ng kulay, saka magtapik ng bahagi ng larawan."
 faq:
-  - q: "Anong mga pahinang kukulayan ang angkop sa matatanda?"
-    a: "Maghanap ng mga pahinang may tanawin sa kalikasan, pamilyar na bagay, malalaking disenyo at simpleng tanawin. Iwasan ang mga pahinang parang pambata kung maaaring makaramdam ng pagkabata ang tao. Madalas na angkop ang larawan ng hardin, takure, bisikleta o mangkok ng prutas."
-  - q: "Saan ako makakahanap ng mga pahinang maaaring i-print?"
-    a: "Ang pahina namin ng mga larawan sa /pictures/ ay may mga printable na guhit ng karaniwang bagay, kabilang ang prutas, hayop, takure at bisikleta. Mag-print ng ilan nang paisa-isa sa matibay na papel. Maaari ka ring magkulay sa screen gamit ang coloring game sa /games/coloring/."
-  - q: "Kailangan ba ng tablet para magkulay?"
-    a: "Hindi. Sapat na ang papel at krayola. Makakatulong ang tablet kapag mabilis mapagod ang mga kamay, o kapag gustong magkulay nang walang kalat, dahil pag-tap lang ang kailangan ng laro."
+  - q: "Anong mga pahinang pangkulay ang angkop sa mga adulto?"
+    a: "Hanapin ang mga pahinang may tanawin ng kalikasan, pamilyar na bagay, malalaking disenyo, at simpleng tanawin. Iwasan ang mga pahinang estilong cartoon kung maaaring maramdamang pambata ng tao. Madalas na mahusay ang larawan ng hardin, teapot, bisikleta, o mangkok ng prutas."
+  - q: "Saan ako makakahanap ng mga pahinang pangkulay na maiimprenta?"
+    a: "Ang aming pahina ng mga larawan na /pictures/ ay may mga guhit na maiimprenta ng mga pangkaraniwang bagay, kabilang ang prutas, hayop, teapot, at bisikleta. Mag-imprenta ng ilan sa isang pagkakataon sa matibay na papel. Puwede ka ring magkulay sa screen gamit ang laro ng pagkukulay sa /games/coloring/."
+  - q: "Kailangan ba ng tablet para sa pagkukulay?"
+    a: "Hindi. Sapat na ang papel at crayon. Makakatulong ang tablet kapag mabilis mapagod ang mga kamay, o kapag gusto ng isang tao na magkulay nang walang gulo, dahil pagtapik lang ang kailangan sa laro."
 sources:
   - title: "Music / Art Therapy, Alzheimer's & Dementia"
     publisher: "Alzheimer's Association"
@@ -43,76 +37,76 @@ related: [activities/art-supplies-for-older-adults, activities/drawing-and-paint
 health: false
 ---
 
-Ang pagkukulay ay madaling malikhaing gawain na maialok sa isang matanda. Hindi ito nangangailangan ng pagbabasa, ng alaala, o ng tamang sagot. Gumagalaw ang mga kamay, lumalabas ang mga kulay, at may larawang mapag-uusapan. Maraming matatandang nagsasabing hindi sila marunong gumuhit pero nagkukulay pa rin, dahil nakalatag na ang mga linya at sila ang pumipili ng kulay. Tinatalakay ng pahinang ito kung paano pumili ng disenyo, ano ang ihahanda, paano magkukulay nang magkasama, at paano gamitin ang coloring game sa site na ito.
+Madaling ialok sa isang adulto ang pagkukulay. Hindi ito nangangailangan ng pagbabasa, alaala, o tamang sagot. Gumagalaw ang mga kamay, lumalabas ang mga kulay, at may larawang mapag-uusapan. Maraming adultong nagsasabing hindi sila marunong gumuhit ang magkukulay pa rin, dahil nakalatag na ang mga linya at sila ang pumipili. Tinatalakay ng pahinang ito kung paano pumili ng disenyo, ano ang ihahanda, paano magkulay nang magkasama, at paano gamitin ang laro ng pagkukulay sa site na ito.
 
-Angkop ang pagkukulay sa mga matatandang mahilig gumawa ng bagay sa mesa, sa mga taong may mas kaunting lakas kaysa dati, at sa sinumang gustong magbahagi ng maikli at tahimik na gawain. Puwede rin itong gawin nang mag-isa, sa waiting room o sa kama. Mga mungkahi ang mga ito batay sa kailangan ng gawain. Hindi nito inilalarawan ang kayang gawin o hindi kayang gawin ng isang partikular na tao.
+Angkop ang pagkukulay sa mga adultong nag-eenjoy gumawa ng mga bagay sa mesa, sa mga taong mas kaunti na ang enerhiya kaysa dati, at sa sinumang gustong ibahagi ang isang maikli at kalmadong gawain. Puwede rin itong gawin mag-isa, sa waiting room, o sa kama. Ito ay mga mungkahi batay sa kailangan ng gawain. Hindi ito naglalarawan kung ano ang kaya o hindi kaya ng isang partikular na tao.
 
-## Ano ang kailangan mo?
+## Ano ang kailangan?
 
-- **Makapal at madaling hawakang gamit.** Mas madali ang jumbo na krayola, malalaking marker, at colored pencil na malapad ang katawan kaysa sa manipis na panulat.
-- **Maliit na hanay ng kulay.** Sapat na ang tatlo o apat na kulay. Kapag sobrang dami, nagiging mas malaki ang pagpili kaysa sa kailangan.
-- **Matibay na papel o karton.** Madaling mapunit at madulas ang manipis na papel. Idikit ang mga sulok gamit ang tape, o gumamit ng clipboard.
-- **Malinis na mesa.** Maglatag ng isang pahina sa isang pagkakataon.
-- **Panlambot ng kulay.** Malambot na tela, cotton bud o espongha para sa mas malambot na epekto.
+- **Makapal at madaling hawakan na kasangkapan.** Mas madali ang jumbo crayons, malalaking marker, at colored pencil na malapad ang katawan kaysa sa manipis na ballpen.
+- **Maliit na palette.** Sapat na ang tatlo o apat na kulay. Ang mas maraming kulay ay maaaring magmukhang mas malaki ang pagpili kaysa sa totoo.
+- **Matibay na papel o karton.** Madaling mapunit at dumulas ang manipis na papel. Idikit ang mga sulok gamit ang tape, o gumamit ng clipboard.
+- **Malinis na mesa.** Maglatag ng isang pahina sa bawat pagkakataon.
+- **Panghalo ng kulay.** Ang malambot na tela, cotton bud, o espongha ay nagbibigay ng mas malambot na epekto.
 
-## Paano pipiliin ang disenyo?
+## Paano pumili ng disenyo?
 
-Madalas ayaw ng mga matatanda sa pahinang mukhang masyadong pambata. Maghanap ng mga pahinang may totoong paksa at malalaki at simpleng bahagi:
+Madalas na ayaw ng mga adulto sa mga pahinang mukhang masyadong pambata. Maghanap ng mga pahinang may tunay na paksa at malalaki at simpleng bahagi:
 
-- **Kalikasan.** Hardin na may malalaking bulaklak, lawa na may bangka, ibong nasa sanga.
-- **Pamilyar na bagay.** Takure, bisikleta, mangkok ng prutas, sombrero.
+- **Kalikasan.** Hardin na may malalaking bulaklak, lawa na may bangka, mga ibon sa sanga.
+- **Pamilyar na bagay.** Teapot, bisikleta, mangkok ng prutas, sombrero.
 - **Malalaking disenyo.** Matapang na geometric na hugis o mandala na may ilang malalaking bahagi.
-- **Simpleng tanawin.** Burol, bukid, o tanawin mula sa bintana.
+- **Simpleng tanawin.** Burol, bukid, o tanaw mula sa bintana.
 
-Iwasan ang mga pahinang maraming maliit at siksik na bahagi. Nakakairita itong kulayan, at baka tumigil ang tao bago pa niya ma-enjoy ang larawan. Mas mainam kadalasan ang pahinang may ilang malalaking hugis kaysa sa sobrang detalyado. Pumili ng disenyong bagay sa sariling panlasa ng tao. Ang taong mahilig sa paghahardin ay maaaring magustuhan ang mga bulaklak, at ang mahilig sa bangka ay maaaring magustuhan ang eksena sa daungan.
+Iwasan ang mga pahinang maraming maliit at siksik na bahagi. Nakakainis ang mga ito kulayan, at maaaring tumigil ang tao bago pa niya ma-enjoy ang larawan. Kadalasan ay mas mabuti ang pahinang may ilang malalaking hugis kaysa sa masyadong detalyado. Pumili ng disenyong babagay sa sariling panlasa ng tao. Ang taong mahilig sa paghahardin ay maaaring mag-enjoy sa mga bulaklak, at ang taong mahilig sa bangka ay maaaring mag-enjoy sa tanawin ng daungan.
 
-Ang [pahina ng mga larawang maaaring i-print](/pictures/) ay may magiliw na guhit ng karaniwang bagay, gaya ng takure, aso, rosas, o pulang bus. Mag-print ng ilan nang paisa-isa sa matibay na papel, para may mapagpipilian nang hindi nakatambak.
+Ang [pahina ng mga larawang maiimprenta](/pictures/) ay may palakaibigang guhit ng pang-araw-araw na bagay, gaya ng teapot, aso, rosas, o pulang bus. Mag-imprenta ng ilan sa isang pagkakataon sa matibay na papel, para may pagpipilian nang hindi nagiging tambak.
 
 ## Pagkukulay sa tablet
 
-Gumagana ang [larong pagkukulay](/games/coloring/) sa site na ito sa pamamagitan ng pag-tap ng kulay, saka pag-tap ng bahagi ng larawan. Hindi ito nangangailangan ng lapis o maselang kontrol ng kamay, kaya bagay ito sa taong humina na ang hawak. Umupo sa tabi ng tao para sabay ninyong makita ang screen. Hayaan siyang pumili ng kulay, at pahintulutan siyang mag-tap nang kasing dalas ng gusto niya. I-off ang mga notification sa device para manatili ang larawan sa screen.
+Gumagana ang [laro ng pagkukulay](/games/coloring/) sa site na ito sa pamamagitan ng pagtapik ng kulay, saka pagtapik ng bahagi ng larawan. Hindi ito nangangailangan ng lapis o pinong kontrol ng kamay, kaya babagay ito sa taong humina na ang hawak. Umupo sa tabi ng tao para magkasama kayong makakita ng screen. Hayaan silang pumili ng mga kulay, at magtapik nang kasing dalas ng gusto nila. I-off ang mga notification sa device para manatili ang larawan sa screen.
 
-Bagay ang tablet sa tahimik na hapon, sa kama, o sa upuang malapit sa bintana. Wala rin itong kalat. May mas gusto ang papel, at ayos lang iyon. Gamitin ang alin man ang ikinasisiya ng tao.
+Angkop ang tablet sa tahimik na hapon, sa kama, o sa upuan malapit sa bintana. Wala rin itong gulo. May mga taong mas gusto ang papel, at ayos lang iyon. Gamitin ang alinmang nag-eenjoy ang tao.
 
-## Paano magkukulay nang magkasama?
+## Paano kami magkukulay nang magkasama?
 
-1. **Simulan ninyo nang magkasama ang unang guhit.** Hawakan ang krayola kasama ng tao, o ilagay ang kamay ninyo sa kamay niya sa ilang guhit, saka bitawan.
-2. **Pag-usapan ang kulay at lugar.** "Ang ganda ng asul na 'yan. Saan ka nakakita ng tubig na ganyan ang kulay?" Nag-aanyaya ito ng kuwentuhan nang hindi parang pagsusulit.
-3. **Purihin ang pinili, hindi ang kaayusan.** "Napakainit ng mga kulay na pinili mo" ay mas maganda pakinggan kaysa "Hindi ka lumampas sa linya."
-4. **Hayaang sila ang mamuno.** Kung gusto niyang kulayan nang paulit-ulit ang buong pahina, hayaan siya. Pagkukulay pa rin iyon.
-5. **Tumigil kapag tumigil na sila.** Ilapag ang mga krayola, at mag-alok ng tsaa o maikling lakad.
+1. **Simulan ang unang guhit nang magkasama.** Hawakan ang crayon kasama ang tao, o ilagay ang kamay mo sa kamay niya sa ilang guhit, saka bitawan.
+2. **Pag-usapan ang kulay at lugar.** Ang “Ang ganda ng asul na ‘yan. Saan ka nakakita ng tubig na ganyan ang kulay?” ay nag-iimbita ng usapan nang hindi nagiging pagsusulit.
+3. **Papurihan ang mga pinili, hindi ang kaayusan.** Mas maganda pakinggan ang “Ang init ng mga kulay na pinili ninyo” kaysa sa “Hindi lumampas sa linya.”
+4. **Hayaan silang manguna.** Kung gusto nilang kulayan ang buong pahina nang paulit-ulit, hayaan sila. Pagkukulay pa rin iyon.
+5. **Huminto kapag huminto na sila.** Ibaba ang crayon, at mag-alok ng tasa ng tsaa o maikling paglalakad.
 
-Ang pagkukulay nang magkatabi ay maaaring maramdamang pinagsasaluhan sa halip na binabantayan. Magtrabaho sa sarili ninyong pahina sa tabi ng kanila.
+Maaaring pakiramdam na pinagsasaluhan ang pagkukulay sa tabi ng isa't isa, hindi bantay. Gumawa ng sarili mong pahina sa tabi ng pahina nila.
 
-## Anong mas madaling bersyon ang puwede mong subukan?
+## Anong mas madaling bersyon ang puwede?
 
-- **Nakaupo.** Gawaing nakaupo ang pagkukulay, kaya itakda ang mesa sa taas na angkop sa tao at sa kaniyang upuan.
-- **Mas madaling hawakan.** Gumamit ng jumbo na krayola o marker, o balutan ng foam tape ang manipis na lapis para lumapad ito. Maaaring ipatong sa kandungan ang clipboard.
-- **Mahinang paningin.** Pumili ng makapal na balangkas na may mataas na contrast, at isang matapang na kulay sa isang pagkakataon. Nakakatulong ang magandang ilaw sa ibabaw ng mesa.
-- **Mas kaunting pagpipilian.** Mag-alok ng dalawang kulay, o isang pahinang may kulay na napili na. Hayaang pumili ang tao ng isang kulay para sa isang malaking bahagi.
-- **Mas maikli.** Humiling ng isang hugis, o isang sulok lang ng pahina. Mabuting tapusin pagkatapos ng dalawang minuto.
-- **Hindi gumagamit ng salita.** Magpakita ng dalawang pahina, o dalawang kulay, at bantayan ang pag-abot o pagtingin. Ang pagturo at pagtango ay mga sagot din.
+- **Nakaupo.** Gawain ang pagkukulay na nakaupo, kaya itakda ang mesa sa taas na babagay sa tao at sa kanyang upuan.
+- **Mas madaling hawakan.** Gumamit ng jumbo crayons o marker, o balutan ng foam tape ang manipis na lapis para lumapad ito. Maaaring ipatong sa kandungan ang clipboard.
+- **Mahina ang paningin.** Pumili ng makapal na balangkas na may mataas na kontrast, at isang matapang na kulay sa bawat pagkakataon. Nakakatulong ang magandang ilaw sa ibabaw ng mesa.
+- **Mas kaunting pagpipilian.** Mag-alok ng dalawang kulay, o isang pahinang may nakapiling na mga kulay. Hayaang pumili ng isang kulay para sa isang malaking bahagi.
+- **Mas maikli.** Humingi ng isang hugis, o isang sulok lang ng pahina. Sapat na ang sesyong natapos sa dalawang minuto.
+- **Walang salita.** Magpakita ng dalawang pahina, o dalawang kulay, at bantayan ang pag-abot o tingin. Ang pagturo at pagtango ay mga sagot.
 
 ## Mga paalala sa kaligtasan
 
-- Gumamit ng non-toxic na krayola, marker at colored pencil. Tiyaking nakasaad sa label na non-toxic. Ipinaliliwanag ng [Art & Creative Materials Institute](https://www.acmiart.org/classroom-art-materials-safety) ang ibig sabihin ng AP seal para sa mga materyales sa sining.
-- Ilayo ang mga pambalat (sharpener) at maliliit na takip sa sinumang maaaring isubo ang mga ito.
-- Para sa taong nagsusubo ng mga bagay, gumamit ng mas malalaki at non-toxic na piraso, at suriin ang mga ito nang madalas.
-- Dapat manatiling malayo sa tubig, pagkain at inumin ang tablet.
+- Gumamit ng non-toxic na crayon, marker, at colored pencil. Tiyaking nakasulat sa label na non-toxic. Ipinapaliwanag ng [Art & Creative Materials Institute](https://www.acmiart.org/classroom-art-materials-safety) kung ano ang ibig sabihin ng AP seal para sa mga materyales sa sining.
+- Ilayo ang mga pambalat at maliliit na takip sa sinumang maaaring ilagay ang mga ito sa bibig.
+- Para sa taong sumusubo ng mga bagay, gumamit ng mas malalaki at non-toxic na piraso, at suriin ang mga ito nang madalas.
+- Ilayo ang tablet sa tubig, at sa pagkain at inumin.
 
-## Kung hindi ito gumagana
+## Kung hindi gumagana
 
-- **Masyadong magulo ang pahina.** Palitan ito ng mas simpleng disenyong may mas malalaking bahagi.
-- **Nakikita ang pagkadismaya.** Ilapag ang krayola, at mag-alok na kayo na lang ang kumulay sa susunod na bahagi. O huminto muna, at bumalik sa ibang araw.
-- **Itinutulak ng tao ang pahina.** Malinaw na sagot na iyon. Mag-alok ng ibang gawain, gaya ng usapan o lakad.
-- **Gusto niyang magkulay pero ayaw sa gamit.** Subukan ang makapal na marker, malaking krayola, o daliring isinawsaw sa watercolor.
+- **Masyadong siksik ang pahina.** Palitan ito ng mas simpleng disenyo na may mas malalaking bahagi.
+- **Lumalabas ang pagkadismaya.** Ibaba ang crayon, at mag-alok na kulayan nang magkasama ang susunod na bahagi. O huminto, at bumalik sa ibang araw.
+- **Itinutulak ng tao ang pahina palayo.** Malinaw na sagot na iyon. Mag-alok ng ibang gawain, gaya ng usapan o paglalakad.
+- **Gusto nilang magkulay, pero hindi sa kasangkapang ibinigay.** Subukan ang makapal na marker, malaking crayon, o daliring isinawsaw sa watercolor.
 
 ## Paggawa nito kasama ang taong may dementia
 
-Madalas inaalok ang pagkukulay sa mga matatanda, kabilang ang mga taong may dementia, dahil hindi ito nangangailangan ng alaala o tamang sagot. Sa maagang yugto, maraming taong nag-eenjoy sa detalyadong pahina at sila mismo ang pumipili ng kulay. Sa gitnang yugto, nakakatulong ang mas malalaking larawan at mas kaunting pagpipilian. Sa huling yugto, maaaring sapat na ang isang malaking hugis, isang papel na may malambot na kulay, o simpleng paghawak ng krayola habang humuhuni kayo ng kanta. May ilang taong mas nasisiyahan sa pagtingin sa tapos nang larawan kaysa sa paggawa nito.
+Madalas ialok ang pagkukulay sa mga nakatatandang adulto, kabilang ang mga taong may dementia, dahil hindi ito nangangailangan ng alaala at ng tamang sagot. Sa mga unang yugto, maraming tao ang nag-eenjoy sa detalyadong pahina at pumipili ng sariling kulay. Sa gitnang yugto, nakakatulong ang mas malalaking larawan at mas kaunting pagpipilian. Sa mga huling yugto, maaaring sapat na ang isang malaking hugis, isang malambot na kulay na papel, o simpleng paghawak ng crayon habang humuhuni ka ng kanta. May mga taong mas nag-eenjoy tingnan ang tapos nang larawan kaysa gumawa nito.
 
-Mas mabuti ang mga gawain kapag tugma sa kayang gawin pa ng tao, at kapag binabago habang nagbabago ang kakayahan. Sinasabi ng [pahina ng mga gawain](https://www.nhs.uk/conditions/dementia/living-with-dementia/activities/) ng NHS na kadalasang nakatuon sa pandama ang mga gawain sa huling yugto. Para sa mas maraming ideya, tingnan ang aming [gabay sa mga gawain sa huling yugto](/activities/late-stage/).
+Pinakamahusay ang mga gawain kapag tugma sa kaya pa ng tao, at kapag inaayos habang nagbabago ang kakayahan. Sinasabi ng NHS [pahina ng mga aktibidad](https://www.nhs.uk/conditions/dementia/living-with-dementia/activities/) na madalas nakatuon sa mga pandama ang mga gawain sa huling yugto. Para sa mas marami pang ideya, tingnan ang aming [gabay sa mga aktibidad sa huling yugto](/activities/late-stage/).
 
-Kung naghahanap kayo ng tahimik na laro pagkatapos ng pagkukulay, subukan ang [picture bingo](/games/picture-bingo/), na gumagamit ng malinaw na larawan sa halip na numero.
+Kung naghahanap ka ng kalmadong laro na susundan ng sesyon ng pagkukulay, subukan ang [bingo ng larawan](/games/picture-bingo/), na gumagamit ng malilinaw na larawan sa halip na numero.
 
-Ang Creative Activities ay hindi therapy. Ang pagkukulay ay gawaing dapat ikasiya nang magkasama, hindi isang lunas.
+Hindi therapy ang Creative Activities. Ang pagkukulay ay gawaing kasiya-siyang pagsaluhan, hindi paggamot.

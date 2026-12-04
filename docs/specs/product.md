@@ -31,8 +31,8 @@ A story appearing here is not proof of full device verification. Import errors r
 
 ## Boundaries and expansion
 
-The approved direction for the craft release (2026-12-04) is **Art Projects &
-Activities**, with **Easy Crafts for Seniors** as the App Store subtitle. Adapt
+The store name is **Art Projects & Activities** (maintainer decision 2026-12-04).
+The subtitle becomes **Easy Crafts for Seniors** for the craft release. Adapt
 six existing website craft cards for offline use as the first slice. Each card
 should have a short materials list, three to five steps, and an easier version.
 Offer photo matching and viewing alongside the projects. See the

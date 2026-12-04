@@ -1,32 +1,31 @@
 ---
-title: "Izinto Ezisetshenziswa Kabusha: Amapakethe, Izimbiza Nezingcezu"
-seoTitle: "Imisebenzi Ngezimbiza, Amabhokisi Nezingcezu Zendwangu"
-description: "Imisebenzi ngamapakethe, izimbiza, amathini nezingcezu zendwangu, nendlela yokuzilungiselela ngokuphepha."
+title: "Ubuciko Obusetshenziswa Kabusha: Izikhwama Nezimbiza"
+seoTitle: "Ubuciko Ezimbizeni, Emabhokisini Nezinsalela Zendwangu"
+description: "Ubuciko obusuka ezinto zokupakisha, ezimbizeni, emathinini nasezinsalelweni zendwangu. Indlela yokuhlanza nokusika ngokuphepha."
 section: crafts
 order: 30
 published: 2026-11-15
 updated: 2026-11-15
 translatedFrom: 2026-11-15
 summary: >-
-  Amapakethe, izimbiza, amatshubhu ekhadibhodi, amabhokisi amaqanda nezingcezu
-  zendwangu kwenza izinto ezinhle zokudala, futhi azibizi lutho. Geza futhi womise
-  yonke into, hlola amathini nezivalo ukuze uthole imiphetho ebukhali, bese ususa
-  noma yini ebibambe amakhemikhali noma imithi. Abantu abadala kuphela okufanele
-  basike. Vala noma yini ebamba izinto ezincane, bese ugcina izinkinobho nezivalo
-  zamabhodlela kude nezingane ezingaphansi kweminyaka emithathu.
+  Izinto zokupakisha, izimbiza, imibhobho yekhadibhodi, amabhokisi amaqanda nezinsalela zendwangu
+  kungaba izinto ezinhle zobuciko, futhi azibizi lutho. Hlanza futhi womise yonke into, hlola amathini
+  nezivalo ukuze uqinisekise ukuthi awanamiphetho abukhali, bese ususa noma yini eyake yagcina
+  amakhemikhali noma imithi. Abantu abadala kufanele bese benza ukusika. Vala noma yini engagcina
+  izinto ezincane, futhi gcina izinkinobho nezivalo zamabhodlela kude nabaneminyaka engaphansi kwemithathu.
 keyPoints:
-  - "Hlanza futhi womise zonke izitsha kuqala. Ungasebenzisi lutho okubephe ngamakhemikhali, imithi noma imikhiqizo yezilwane."
-  - "Hlola amathini nezivalo ukuze uthole imiphetho ebukhali. Yenza ibe bushelelezi noma yimboze ngethepi, noma ungawasebenzisi."
-  - "Izimese zokusika zabantu abadala kuphela. Sebenzisa izingcezu ezisikwe kusengaphambili, ukuze umuntu ahlanganise ngaphandle kokusika."
-  - "Vala noma yiphi into ebamba ubhontshisi, irayisi noma izingcezu ezincane, bese ugcina izinkinobho, izivalo zamabhodlela nezinto ezincane kude nezingane ezingaphansi kweminyaka emithathu."
-  - "Khetha amaprojekthi anezingxenye ezimbalwa nesisekelo esibanzi nesiqinile, ukuze abambeke kalula futhi aqedwe."
+  - "Hlanza futhi womise zonke izitsha kuqala. Ungasebenzisi lutho olwake lwagcina amakhemikhali, imithi noma imikhiqizo yezilwane."
+  - "Hlola amathini nezivalo ngezinsonga ezibukhali. Zigudluze noma uzimboze, noma uzishiye."
+  - "Imimese yobuciko yabantu abadala kuphela. Sebenzisa isikhombisi esisikiwe ngaphambili ukuze umuntu akwazi ukuhlanganisa ngaphandle kokusika."
+  - "Vala noma yisiphi isitsha esigcina amabhontshisi, irayisi, amalentili noma izingcezu ezincane, futhi gcina izinkinobho, izivalo zamabhodlela namapheyili kude nabaneminyaka engaphansi kwemithathu."
+  - "Khetha amaphrojekthi anezingxenye ezimbalwa nesisekelo esibanzi nesizinzile, ukuze kube lula ukuwabamba nokuwaqeda."
 faq:
-  - q: "Yiziphi izinto ongazenza ngezinto ebezizolahlwa?"
-    a: "Izimbali zebhokisi lamaqanda, uhlaka lwesithombe lwebhokisi lokusanhlamvu, isitsha seyogethi njengesitsha sezitshalo, inyoni yetshubhu lekhadibhodi, isishukumisi esivaliwe nebhodi lokuthinta lezindwangu zonke zisebenzisa amapakethe avamile. Ngayinye idinga igilu, upende noma ithepu, nesikhathi esincane."
-  - q: "Ngenzani ukuze izitsha zisetshenziseke ngokuphepha?"
-    a: "Zigeze ngamanzi ashisayo anesepha, uzihlanze kahle bese uzivumela zome ngokuphelele ngaphambi kokusetshenziswa. Susa amalebula anzima ukuwahlanza, bese uhlola imiphetho ebukhali. Ungasebenzisi izitsha ebezibambe imikhiqizo yokuhlanza, amakhemikhali, imithi noma ukudla kwezilwane."
-  - q: "Iyiphi imisebenzi yezinto ezisetshenziswa kabusha ephephile ezinganeni?"
-    a: "Iprojekthi yamaqanda nethubhu lekhadibhodi ngokuvamile ilula. Gcina izinkinobho, izivalo zamabhodlela nezinto ezincane kude nezingane ezingaphansi kweminyaka emithathu, futhi sebenzisa izikelo ezingabukhali noma izingcezu ezisikwe kusengaphambili. Njalo gcina umuntu omdala eduze, futhi uhlole ukuthi into eqedwe ayinazo izingxenye ezincane ezingaphuma kalula."
+  - q: "Ngingenzani ngezinto ebezingilahlela?"
+    a: "Izimbali zamaqanda, uhlaka lwesithombe ngebhokisi lokudla kwasekuseni, isitsha sokutshala esenziwe ngesitsha se-yogathi, inyoni eyenziwe ngombhobho wekhadibhodi, isishaka esivaliwe nebhodi lokuthinta elenziwe ngezinsalela zendwangu zisebenzisa izinto zansuku zonke zokupakisha. Ngasinye sidinga kuphela ugovo, upende noma ithephu, nesikhathi esincane."
+  - q: "Ngiyenza kanjani izitsha zibe ephephile ukusetshenziswa?"
+    a: "Zihlanze ngamanzi ashisayo anesepha, zihlanze kahle, bese uvumela ukuthi zomise ngokuphelele ngaphambi kokusetshenziswa. Susa amalebula anzima ukuwahlanza, futhi hlola imiphetho ebukhali. Ungasebenzisi izitsha ebezigcine imikhiqizo yokuhlanza, amakhemikhali, imithi noma ukudla kwezilwane."
+  - q: "Yiliphi ubuciko obusetshenziswa kabusha obuphephile ezinganeni?"
+    a: "Amaphrojekthi amabhokisi amaqanda nombhobho wekhadibhodi ngokuvamile alula. Gcina izinkinobho, izivalo zamabhodlela nezinhlamvu kude nezingane ezineminyaka engaphansi kwemithathu, usebenzise izikelo ezingabukhali noma izingcezu ezisikiwe ngaphambili. Gcina umuntu omdala eseduze njalo, futhi hlola ukuthi into eqediwe ayinazo izingxenye ezincane ezikhululekile."
 sources:
   - title: "Choking Prevention"
     publisher: "HealthyChildren.org (American Academy of Pediatrics)"
@@ -42,75 +41,75 @@ related: [activities/art-supplies-for-older-adults, activities/late-stage, activ
 health: false
 ---
 
-Izinto ezisetshenziswa kabusha ziqala ngezinto ezitholakala ezindlini eziningi: amabhokisi okusanhlamvu, amabhokisi amaqanda, amatshubhu ekhadibhodi, izitsha zeyogethi, izimbiza, amathini nezingcezu zendwangu. Azibizi lutho, zitholakala kalula, futhi ukwenza into ewusizo kuzo kungaba nelisekayo kunokuthenga ikhithi elungiselelwe. Leli khasi lichaza ukuthi yiziphi iprojekthi ezisebenza kahle, indlela yokulungiselela izinto ngokuphepha, nendlela yokulungisa ngayinye.
+Ubuciko obusetshenziswa kabusha buqala ngezinto ezisendlini eziningi: amabhokisi okudla kwasekuseni, amabhokisi amaqanda, imibhobho yekhadibhodi, izitsha ze-yogathi, izimbiza, amathini nezinsalela zendwangu. Azibizi lutho, zilula ukuzithola, futhi ukwenza into ewusizo ngazo kungaba nenjabulo ngendlela okungenzeki ngayo ngokuthenga isethi. Leli khasi lichaza ukuthi yiziphi iphrojekthi ezisebenza kahle, indlela yokulungisa izinto ngokuphepha, nokuguqula ngayinye.
 
-Lezi zimisebenzi zifanele umndeni onamabhokisi ambalwa asondelene, isikolo, umndeni onezingane ezikhulile, noma indawo yokunakekela lapho izinto ezifanayo zifika njalo ngeviki. Zifanele futhi umuntu othanda ukuhlanganisa izinto, noma othanda ukusebenza ngezinto ezinendaba yazo. Lezi ziphakamiso zichaza ukuthi yini okudingeka ukuze kwenziwe ngayinye. Azisho ukwahlulela noma ubani.
+Lezi phrojekthi zifanele umndeni onamabhokisi ambalwa atholakalayo, ikilasi, umndeni onezingane ezikhulile, noma indawo yokunakekela lapho izinto ezifanayo zifika njalo ngesonto. Zifanele futhi umuntu othanda ukuhlanganisa izinto, noma othanda ukusebenza ngezinto ezinendaba yazo ngaphambili. Izincomo lapha zichaza ukuthi yini into ngayinye edinga. Akuwona ukwahlulela muntu.
 
-## Lungiselela izinto kuqala
+## Lungiselela izinto zakho kuqala
 
-Ukulungiselela yingxenye enkulu yomsebenzi wokuphepha, futhi kuhle ukukwenza ngaphambi kokuthi umuntu ahlale phansi.
+Ukulungiselela kuyingxenye enkulu yokuphepha, futhi kuhle ukukwenza ngaphambi kokuthi umuntu ahlale phansi.
 
-1. **Geza futhi womise zonke izitsha.** Sebenzisa amanzi ashisayo anesepha, uhlanze kahle bese uvumela kome ngokuphelele. Isitsha esimanzi singakha isikhunta ngaphakathi kweprojekthi evaliwe.
-2. **Hlola ukuthi kwake kwabanjwa yini.** Ungasebenzisi izitsha ebezibambe izinto zokuhlanza, amakhemikhali, imithi, ukudla kwezilwane noma noma yini ongeke uyihlanze ngokuphelele.
-3. **Susa imiphetho ebukhali.** Hlola amathini nezivalo. Yenza umphetho ube bushelelezi, uwuboze ngethepi, noma ushiye leyo ngxenye.
-4. **Sika ngaphambili.** Sika ikhadibhodi, sika amafasitela nezikhala ezincane ngommese wokusika wena ngokwakho. Gcina lowo mese nawe, ukude nezandla zomuntu, bese uwufaka endaweni yawo emva kokuwusebenzisa.
-5. **Hlela izinto ezincane ethreyini.** Izinkinobho, izivalo zamabhodlela nezinto ezincane zokuhlobisa kufanele zibe ethreyini enemiphetho ephakanyisiwe. Azikufanele zibe etafuleni ngokukhululekile.
+1. **Hlanza futhi womise isitsha ngasinye.** Sebenzisa amanzi ashisayo anesepha, hlanza kahle, bese uvumela ukuthi somise ngokuphelele. Isitsha esimanzi singakhulisa isikhunta ngaphakathi kwephrojekthi evaliwe.
+2. **Hlola ukuthi yini ebisigcine.** Ungasebenzisi izitsha ebezigcine imikhiqizo yokuhlanza, amakhemikhali, imithi, ukudla kwezilwane noma nanoma yini ongeke uyihlanze ngokuphelele.
+3. **Susa imiphetho ebukhali.** Hlola amathini nezivalo. Yigudluze ngefayili, uyembeze ngethephu, noma ushiye leyo ngxenye.
+4. **Sika ngaphambili.** Sika ikhadibhodi, usike amawindi nezikhala ezincane ngokwakho ngemese yobuciko. Gcina lo mese nawe, ungafinyeleleki, futhi uwubeke ngaphansi ngemva kokusebenzisa.
+5. **Hlela izingxenye ezincane esitsheni.** Izinkinobho, izivalo zamabhodlela namapheyili kufanele kugcinwe esitsheni esinemiphetho ephakanyisiwe. Akufanele zibe etafuleni ngokukhululekile.
 
-## Yiziphi izinto zokudala ezisetshenziswa kabusha ezilula ukuqala ngazo?
+## Yiziphi izinto zobuciko ezilula ukuqala ngazo?
 
-### Izimbali zebhokisi lamaqanda
+### Izimbali zamaqanda
 
-Sika izindebe zebhokisi lamaqanda, ushiye umphetho omncane. Zipende, uzivumele zome, bese usika amaphethelo ambalwa bese uwanamathisela kucingo oluthambile noma enduku. Izimbali ezimbalwa embizeni zenza ukuhlobisa okukhanyayo etafuleni. Izindebe ezisikwe kusengaphambili zilula ukuzibamba kunebhokisi eliphelele.
+Sika izindebe ebhokisini lamaqanda, ushiye umphetho omncane. Zipende, uvumele zome, bese usika amacembe ambalwa uwagcobe ekhebulini elicwebezelayo noma enduku. Izimbali ezimbalwa embizeni zenza ukuhlobisa kwetafula okukhanyayo. Izindebe ezisikiwe ngaphambili zilula ukubamba kunamabhokisi aphelele.
 
-### Uhlaka lwesithombe lwebhokisi lokusanhlamvu
+### Uhlaka lwesithombe ngebhokisi lokudla kwasekuseni
 
-Sika isikhala esinezinhlangothi ezine emaphakathi ebhokisi lokusanhlamvu, unamathisele isithombe noma ikhadi ngemuva kwalo, bese ugoba isiqephu sekhadi ukwenza isisekelo sokumi. [Ikhadi lokuhlobisa ibhokisi lesikhumbuzo](/activity/decorate-a-keepsake-box/) lisebenzisa indlela efanayo yokumboza ibhokisi ngephepha noma ngendwangu.
+Sika unxande ohlakeni olusemaphakathi lwebhokisi lokudla kwasekuseni, unamathisele isithombe noma ikhadi ngemuva kwalo, bese uphinda ucezu lwekhadi ukwenza isisekelo. [Ikhadi lokuhlobisa ibhokisi lesikhumbuzo](/activity/decorate-a-keepsake-box/) lisebenzisa indlela efanayo yokumboza ibhokisi ngephepha noma ngendwangu.
 
-### Isitsha seyogethi njengesitsha sezitshalo
+### Isitsha sokutshala se-yogathi
 
-Geza isitsha, yenza izimbobo zokukhipha amanzi ngentonga noma ngesipikili (kuphela abantu abadala), uhlobise ngaphandle ngopende noma ngephepha, bese wengeza umquba nesitshalo. [Ikhadi lesitsha sezitshalo](/activity/decorate-a-plant-pot/) libonisa izinyathelo nenguqulo elula ukuyibamba.
+Hlanza isitsha, wenze izimbobo zokukhipha amanzi ngesikhewu noma ngesipikili (kubantu abadala kuphela), bese uhlobisa ngaphandle ngopende noma ngephepha, bese wengeza umquba nesitshalo. [Ikhadi lesitsha sokutshala](/activity/decorate-a-plant-pot/) licacisa izinyathelo nenguqulo elula ukuyibamba.
 
-### Ishukumisi elivaliwe
+### Isishaka esivaliwe
 
-Gcwalisa ibhodlela lepulasitiki elincane nelihlanzekile ngerayisi elomile noma ubhontshisi, uvale isivalo ngethepi eqinile noma igilu, bese uyihlobisa. Umsizi kufanele avale isivalo. [Ikhadi leshukumisi elivaliwe](/activity/make-a-sealed-shaker/) linezinyathelo nenguqulo yezikhathi ezithulile.
+Gcwalisa ibhodlela lepulasitiki elincane nelihlanzekile ngerayisi elomile noma ngamalentili, vala isivalo ngethephu eqinile noma ngogovo, bese uyahlobisa. Umsizi kufanele avale isivalo. [Ikhadi lesishaka esivaliwe](/activity/make-a-sealed-shaker/) linezinyathelo nenguqulo yezikhathi ezithulile.
 
-### Isithombe ngezinkinobho
+### Umfanekiso wamanikinobho
 
-Hlukanisa izinkinobho ngombala noma ngosayizi, bese uzinamathisela ekhadini ukwenza isithombe esilula. Izinkinobho zingaba yingozi yokubhoboza ezinganeni ezingaphansi kweminyaka emithathu, ngakho le projekthi ifanele abantu abadala nezingane ezikhulile kuphela. [Ikhadi lesithombe ngezinkinobho](/activity/make-a-button-picture/) linezinyathelo ezigcwele.
+Hlukanisa izinkinobho ngombala noma ngosayizi, bese uzinamathisela ekhadini ukwenza isithombe esilula. Izinkinobho ziyingozi yokubhoxa kwezingane ezineminyaka engaphansi kwemithathu, ngakho le phrojekthi ifanele abantu abadala nezingane ezikhulile kuphela. [Ikhadi lomfanekiso wamanikinobho](/activity/make-a-button-picture/) linezinyathelo ezigcwele.
 
-### Ibhodi lokuthinta lezindwangu
+### Ibhodi lokuthinta lendwangu
 
-Namathisela izingcezu zendwangu, neribhoni nephepha ekhadini elijiyile. Akudingi ukusika, futhi lisebenzisa kahle izingcezu ezisele. Bheka [ikhadi lebhodi lokuthinta](/activity/make-a-texture-board/).
+Namathisela izingcezu zendwangu, ibhande nephepha ekhadini eliqinile. Alidingi ukusikwa futhi lisebenzisa kahle izinsalela. Bheka [ikhadi lebhodi lokuthinta](/activity/make-a-texture-board/).
 
 ## Yiziphi izinguqulo ezilula ongazama?
 
-- **Ehlezi phansi.** Zonke lezi zisebenza etafuleni. Beka izinto eduze, ukuze umuntu angadingi ukuma.
-- **Kulula ukubamba.** Sebenzisa izitsha ezibanzi nezilula. Bopha izibambo ezincane noma izivalo ngethepi ukuze zibe zijiyile. Khetha isivalo esijikeleza kalula.
-- **Ngesandla esisodwa.** Namathisela isitsha etafuleni ngethepi, noma sibeke ethreyini enemiphetho ephakanyisiwe ukuze singanyakazi.
-- **Ukubona kancane.** Khetha izitsha ezinombala ocacile wokuqhathanisa, bese upenda ngaphandle ngombala oqinile. Gcina umsebenzi etafuleni elikhanyayo elingenazithombe.
-- **Izingxenye ezimbalwa.** Khetha amaprojekthi anezingxenye ezimbalwa noma ezimbili. Isitsha esisodwa esihlobisiwe noma uhlaka olulodwa lwesithombe kuyinto yezandla ephelele.
-- **Okufushane.** Penda izingxenye kusengaphambili bese uvumela zome, ukuze umuntu anamathisele noma ahlobise kuphela.
+- **Ehleli.** Konke lokhu kusebenza etafuleni. Beka izinto eduze, ukuze umuntu angadingi ukuma.
+- **Kulula ukubamba.** Sebenzisa izitsha ezibanzi nezilula, futhi gcoba izinti ezincane noma izivalo ngethephu ukuze zibe zinkulu. Khetha isivalo esilula ukusijikela.
+- **Isandla esisodwa.** Namathisela isitsha etafuleni, noma usibeke esitsheni esinemiphetho ephakanyisiwe ukuze singanyakazi.
+- **Ukubona kancane.** Khetha izitsha ezinombala ocacile wokuqhathanisa, futhi upende ngaphandle ngombala oqinile. Gcina umsebenzi endaweni ecacile, ekhanyayo.
+- **Izingxenye ezimbalwa.** Khetha amaphrojekthi anengxenye eyodwa noma ezimbili. Isitsha esisodwa esihlotshisiwe noma uhlaka lwesithombe esisodwa kuyubuciko obuphelele.
+- **Kufushane.** Pendela izingcezu kusengaphambili, uvumele zome, ukuze umuntu agcobe noma ahlobise kuphela.
 
-## Izincomo zokuphepha
+## Amanothi wokuphepha
 
-- Ungasebenzisi ingilazi nhlobo, futhi gwema amathini anemiphetho engashelelezi noma ebukhali.
-- Gcina izimese zokusika kubantu abadala kuphela, bese uzisebenzisa phezu kwebhodi elizinzile lokusika, kude nezandla zomuntu.
-- Vala noma yini ebamba izinto ezincane. Sebenzisa ithepu eqinile noma igilu esivalweni, futhi uhlole ukuthi asikwazi ukuvuleka.
-- Gcina izinkinobho, izivalo zamabhodlela, izinto ezincane zokuhlobisa nobhontshisi owomile kude nezingane ezingaphansi kweminyaka emithathu. [Ikhasi lokuvimbela ukubhoboza le-HealthyChildren.org](https://www.healthychildren.org/English/health-issues/injuries-emergencies/pages/choking-prevention.aspx) lichaza amabhola amancane, izivalo zamapeni namabhetri ezinkinobho njengezinto ezibangela ukubhoboza.
-- Sebenzisa izinto zokupenda nezigilu ezibhalwe ukuthi zingenabuthi. [I-Art & Creative Materials Institute](https://www.acmiart.org/classroom-art-materials-safety) ichaza ukuthi i-AP seal iwukuqinisekiswa kwezinto zobuciko, nokuthi abantu abadala abangase bangafundi amalebula kahle kufanele basebenzise izinto ezingenabuthi.
-- Qaphela ukungezwani ezigilwini, ezidayini nasezintweni ezivela ezitshalweni.
+- Ungasebenzisi ingilazi nhlobo, futhi gwema amathini anemiphetho eqinile noma esikiwe.
+- Gcina imimese yobuciko kubantu abadala kuphela, futhi uyisebenzise endaweni ezinzile yokusika kude nezandla zomuntu.
+- Vala noma yini eyogcina izinto ezincane. Sebenzisa ithephu noma ugovo oqinile esivalweni, futhi hlola ukuthi asingavuleki.
+- Gcina izinkinobho, izivalo zamabhodlela, amapheyili nezinhlamvu zamabhontshisi ezomile kude nabaneminyaka engaphansi kwemithathu. Ikhasi le-[HealthyChildren.org choking prevention page](https://www.healthychildren.org/English/health-issues/injuries-emergencies/pages/choking-prevention.aspx) libala izinto ezifana namabhola amancane, izivalo zamapeni namabhethri anjengezinkinobho phakathi kwezinto ezibangela ukubhoxa.
+- Sebenzisa upende nogovo okubhalwe ukuthi awunamakhemikhali anobuthi. [Art & Creative Materials Institute](https://www.acmiart.org/classroom-art-materials-safety) icacisa ukuthi i-AP seal iyisitifiketi sezinto zobuciko, nokuthi abantu abadala abangase bangafundi amalebula kufanele basebenzise izinto ezingenabuthi.
+- Qaphela ukungezwa kugovo, kumadayi nakuzinto zezitshalo.
 
 ## Uma kungasebenzi
 
-- **Isitsha siyagingqika noma siyashelela.** Sibeke ethreyini, noma unamathisele isisekelo esibanzi ngaphansi kwaso.
-- **Isivalo asijiki.** Vala isivalo ngethepi noma ngebhande lerabha ukuze kube nokubamba, noma khetha esinye isitsha.
-- **Iprojekthi ibonakala inkulu kakhulu.** Khetha isitsha esincane, noma yenza ingxenye eyodwa bese uyeka.
-- **Kunuka noma kumanzi.** Geza futhi womise isitsha futhi ngaphambi kokuqhubeka. Ungasebenzisi isitsha esinuka njengento ebesibambe.
+- **Isitsha siqhubeka sigingqika noma sishelela.** Sibeke esitsheni esinemiphetho ephakanyisiwe, noma unamathisele isisekelo esibanzi phansi.
+- **Isivalo asiphenduki.** Gcoba isivalo ngethephu noma ngebhande lerabha ukuze sibambeke, noma khetha esinye isitsha.
+- **Iphrojekthi ibonakala inkulu kakhulu.** Khetha isitsha esincane, noma yenza ingxenye eyodwa bese uyeka.
+- **Kukhona iphunga noma umswakama.** Hlanza futhi womise isitsha futhi ngaphambi kokuqhubeka. Ungasebenzisi isitsha esinephunga lalokho ebesigcine.
 
-## Ukwenza nomuntu omdala noma nengane
+## Ukwenza kanye nomuntu omdala noma ingane
 
-Lezi zimisebenzi zingabelwana phakathi kwezizukulwane. Umuntu omdala, kubandakanya nomuntu ophila nesifo sokukhohlwa, angathokozela ukuhlela izinkinobho, ukukhetha imibala yopende noma ukusonga isitsha ngentambo. Mvumele enze ingxenye asakujabulela, bese wenza ukusika wena ngokwakho. Kwengane, gcina umuntu omdala eduze, sebenzisa kuphela izingxenye ezephephile ngobudala bayo, bese ugcina izingcezu ezincane kude nezingane ezincane kakhulu.
+Ubuciko obusetshenziswa kabusha bungabiyelwa phakathi kwezizukulwane. Umuntu omdala, kubandakanya nomuntu ophila nesifo sokulahlekelwa yinkumbulo, angajabula ngokuhlukanisa izinkinobho, ukukhetha imibala yopende noma ukugoqa isitsha ngentambo. Mvumele enze ingxenye asayijabulela, futhi wena wenze ukusika. Ngengane, gcina umuntu omdala eseduze, sebenzisa kuphela izingxenye ezephephile ngeminyaka yayo, futhi gcina izingcezu ezincane kude nezingane ezincane.
 
-Abanye abantu bathola ukuthi isitsha esijwayelekile, njengombiza esikhitshini, yisinto ejabulisa kakhulu kunazo zonke. Buza kuqala, bese ugcina sieduze.
+Abanye abantu bathola ukuthi isitsha esijwayelekile, njengembiza esuka ekhishini, yisona sinto evamise ukwamukelwa kakhulu. Cela imvume kuqala, bese uyigcina iseduze.
 
-I-Creative Activities ayiyona ithherapi. Lezi zimisebenzi yindlela yokwenza into ewusizo nokujabulela inqubo ndawonye.
+Creative Activities akuyona ukwelashwa. Lobu buciko kuyindlela yokwenza into ewusizo nokujabulela inqubo ndawonye.

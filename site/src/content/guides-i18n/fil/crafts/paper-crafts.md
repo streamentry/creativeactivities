@@ -1,33 +1,27 @@
 ---
-title: "Mga Paper Craft na Sabay Gawin: Pagtiklop, Pagpunit at Collage"
-seoTitle: "Mga Paper Craft na Sabay Gawin, Walang Matalas na Gamit"
-description: "Paper craft na sabay gawin nang walang matalas na gamit: pagtiklop, pagpunit, collage at kard. May mas madaling bersyon at paalala sa kaligtasan."
+title: "Mga Gawaing Papel na Magkasamang Gagawin: Pagtupi, Pagpunit at Collage"
+seoTitle: "Mga Gawaing Papel na Magkasama, Walang Matutulis na Kasangkapan"
+description: "Mga gawaing papel na magkasamang gagawin nang walang matutulis na kasangkapan: pagtupi, pagpunit, collage, at kard. May mas madaling bersyon, paalala sa kaligtasan ng bata, at kung ano ang gagawin kapag natigil."
 section: crafts
 order: 20
 published: 2026-11-15
 updated: 2026-11-15
 translatedFrom: 2026-11-15
 summary: >-
-  Isa ang papel sa pinakamapagpatawad na materyales sa craft. Puwede itong
-  tiklupin, punitin, idikit sa collage at gawing kard, nang walang kutsilyo o
-  lagari. Pumili ng makapal na karton para may kapit, gumawa ng marka sa unang
-  tupi, at i-tape ang papel para hindi gumalaw. Angkop ang mga proyektong ito sa
-  mga adulto, sa pamilyang may mas malalaking bata, at sa mga grupo. Itago ang
-  maliliit na piraso sa tray, at gumamit lamang ng mapurol na gunting kapag may
-  adultong malapit.
+  Isa ang papel sa pinakamapagpatawad na materyales sa paggawa. Puwede itong tupiin, punitin, idikit sa collage, at gawing kard, nang walang kutsilyo o lagari. Pumili ng makapal na karton para sa mas mahigpit na hawak, lagyan muna ng guhit ang unang tupi, at idikit ang papel gamit ang tape para hindi gumalaw. Angkop ang mga proyektong nasa ibaba para sa mga adulto, sa mga pamilyang may mas malalaking anak, at sa mga grupo. Itago ang maliliit na piraso sa tray, at gumamit lamang ng mapurol na gunting kapag may adultong malapit.
 keyPoints:
-  - "Hindi kailangan ng matalas na gamit sa pagtiklop, pagpunit at collage. Punitin ang papel gamit ang kamay, o gumamit ng mapurol na gunting pangkaligtasan."
-  - "Gumamit ng makapal na karton para may kapit at tibay. Madaling dumulas at mapunit sa tupi ang manipis na papel."
-  - "Gumawa ng marka o unang tupi nang maaga para makapagsimula ang tao sa isang malinaw na hakbang."
-  - "Itago ang maliliit na piraso ng papel sa tray. Maaaring mabulunan ang mga batang wala pang tatlong taong gulang, kaya huwag itong iwanang nakakalat."
-  - "Gumamit ng tape o clip para manatiling nakapirmi ang papel kapag isang kamay lang ang gamit."
+  - "Hindi kailangan ng matutulis na kasangkapan sa pagtupi, pagpunit, at collage. Punitin ang papel gamit ang kamay, o gumamit ng mapurol na safety scissors."
+  - "Gumamit ng makapal na karton para sa mahigpit na hawak at katatagan. Madaling dumulas at mapunit sa tupi ang manipis na papel."
+  - "Lagyan ng guhit o tupiin muna ang unang tupi para may isang malinaw na kilos na masisimulan ng tao."
+  - "Itago ang maliliit na piraso ng papel sa tray. Maaaring mabulunan ang mga batang wala pang tatlong taong gulang, kaya huwag iwanang nakakalat."
+  - "Ang tape o clamp ay nagpapanatiling nakapirmi ang papel para sa gawaing gamit ang isang kamay."
 faq:
-  - q: "Anong paper craft ang hindi nangangailangan ng gunting?"
-    a: "Ang pagpunit at pagtiklop. Ang bangkang papel, pamaypay na papel, mosaic na gawa sa punit na papel at tiklop na kard ay kailangan lang ang iyong mga kamay at patag na mesa. Mas madaling gamitin ang glue stick kaysa likidong pandikit, at hindi ito nangangailangan ng gamit."
+  - q: "Anong gawaing papel ang hindi nangangailangan ng gunting?"
+    a: "Pagpunit at pagtupi. Ang bangkang papel, pamaypay na papel, mosaic mula sa punit na papel, at tupi-tupi na kard ay kailangan lang ng kamay at patag na ibabaw. Mas madaling gamitin ang glue stick kaysa likidong pandikit, at hindi ito nangangailangan ng kasangkapan."
   - q: "Ligtas ba ang papel para sa maliliit na bata?"
-    a: "Malawakang ginagamit ang papel kasama ng mga bata, pero ang maliliit na piraso at kumpeti na nakakalat ay maaaring maging panganib na mabulunan para sa mga batang wala pang tatlong taong gulang. Gumamit ng mas malalaking piraso, panatilihin ang gawain sa mesa, at laging may adultong malapit. Gumamit ng gunting pangkaligtasan para sa mas malalaking bata."
-  - q: "Paano kung mapagod ang kamay ng tao sa pagtitiklop?"
-    a: "Tiklupin nang maaga ang papel o gumawa ng marka sa unang tupi, para na lang ang huling tupi ang gagawin. Gumamit ng tape o clip sa halip na pagtitiklop para patag ang resulta. Huminto para magpahinga at bumalik sa gawain mamaya."
+    a: "Malawak na ginagamit ang papel kasama ng mga bata, pero maaaring maging panganib sa pagkabulol ang maliliit na piraso at kumalat na confetti para sa mga batang wala pang tatlong taong gulang. Gumamit ng mas malalaking piraso, panatilihin ang gawain sa mesa, at laging may adultong malapit. Gumamit ng safety scissors para sa mas malalaking bata."
+  - q: "Paano kung mapagod ang mga kamay ng tao sa pagtutupi?"
+    a: "Tupiin muna ang papel o lagyan ng guhit ang unang tupi, para ang huling tupi na lang ang natitira. Gumamit ng tape o clip sa halip na pagtutupi para sa patag na resulta. Huminto para magpahinga at balikan ito pagkatapos."
 sources:
   - title: "Choking Prevention"
     publisher: "HealthyChildren.org (American Academy of Pediatrics)"
@@ -43,81 +37,81 @@ related: [activities/drawing-and-painting-to-relax, activities/art-supplies-for-
 health: false
 ---
 
-Isa ang papel sa pinakamadaling materyales na gamitin sa paggawa. Natitiklop ito, napupunit, nadidikit at naipapatong. Mura rin ito. Wala rin itong kailangang matalas na gamit, kaya magandang pagpipilian ito kapag gusto ninyo ng craft na ligtas para sa halo-halong grupo at madaling linisin pagkatapos. Tinatalakay ng pahinang ito ang mga paper craft na mayroon kami sa site, kung paano ihahanda ang mga ito, at kung paano iaangkop.
+Isa ang papel sa pinakamadaling materyales na gawan. Natutupi ito, napupunit, nadidikit, at napapatong, at napakamura nito. Wala rin itong kailangang matutulis na kasangkapan, kaya magandang pagpipilian ito kapag gusto mo ng gawaing ligtas para sa halong grupo at madaling linisin pagkatapos. Tinatalakay ng pahinang ito ang mga gawaing papel na mayroon sa site, kung paano ihahanda ang mga ito, at kung paano ito iaangkop.
 
-Angkop ang mga proyektong narito sa mga adultong gustong gumawa ng simpleng bagay, sa mga pamilyang may mas malalaking bata, at sa mga grupo sa aklatan o club. Angkop din ang mga ito sa taong mas gustong umupo at gumamit ng kamay, o mas gustong hindi gumamit ng gunting. Mga mungkahi ito para sa aktibidad, hindi paghusga sa sinuman.
+Angkop ang mga proyektong ito sa mga adultong gustong gumawa ng simpleng bagay, sa mga pamilyang may mas malalaking anak, at sa mga grupo sa aklatan o club. Angkop din ang mga ito sa taong mas gusto ang maupo at gumamit ng kamay, o sa taong ayaw gumamit ng gunting. Ito ay mga mungkahi para sa gawain, hindi paghuhusga sa sinuman.
 
-## Ano ang kailangan mo?
+## Ano ang kailangan?
 
-- Makapal na papel o karton. Gumagana ang kahon ng cereal, kard ng pagbati at papel na plato. Ayos ang manipis na papel na pang-printer para sa pagtitiklop, pero mas madali itong mapunit.
-- Glue stick, o double-sided tape, para sa gawaing kailangang kumapit agad nang walang hintayan sa pagkatuyo.
+- Makapal na papel o karton. Puwede ang kahon ng cereal, kard ng pagbati, at papel na plato. Ayos ang manipis na papel ng printer para sa pagtutupi, pero mas madali itong mapunit.
+- Glue stick, o double-sided tape, para sa gawaing kailangang kumapit agad nang walang paghihintay na matuyo.
 - Tissue paper o lumang pahina ng magasin para sa pagpunit.
 - Tray na may nakataas na gilid, para manatili sa iisang lugar ang maliliit na piraso.
-- Masking tape para mapigilang gumalaw ang papel sa mesa.
-- Mapurol na gunting pangkaligtasan, kung gagamit man ng gunting. Para sa adulto lamang ang craft knife, at hindi ito kailangan sa alinmang proyekto dito.
+- Masking tape para idikit ang papel sa mesa.
+- Mapurol na safety scissors, kung gagamit man ng gunting. Para lang sa adulto ang craft knife, at hindi ito kailangan sa alinmang proyekto dito.
 
-## Alin sa mga paper craft ang madaling simulan?
+## Aling mga gawaing papel ang madaling simulan?
 
-### Magtiklop ng bangkang papel
+### Gumawa ng bangkang papel
 
-Tiklupin ang isang papel na bangka, saka ito ilutang sa palanggana ng tubig. Mga kamay lang ang gamit sa pagtitiklop, at lumulutang ang resulta, na maraming tao ang nakikitang nakasisiya. Ibinibigay ng [paper boat card](/activity/fold-a-paper-boat/) ang mga hakbang, kasama ang mas madaling bersyon at bersyon para sa grupo.
+Tupiin ang isang papel sa simpleng bangka, saka ilutang sa palanggana ng tubig. Kamay lang ang gamit sa pagtutupi, at lumulutang ang resulta, na maraming tao ang nasisiyahan. Nasa [card ng bangkang papel](/activity/fold-a-paper-boat/) ang mga hakbang, kasama ang mas madaling bersyon at bersyon para sa grupo.
 
-### Gumawa ng paper chain
+### Gumawa ng kadena ng papel
 
-Gupitin o punitin ang mga guhit ng may kulay na papel, ikabit ang bawat isa sa huli, at idikit o i-tape ang mga dulo. Lumalaki ang paper chain isang kawing sa bawat pagkakataon, at maaari itong isabit sa kuwarto, para sa party o para sa isang panahon. Ipinaliliwanag ng [paper chain garland card](/activity/make-a-paper-chain-garland/) kung paano ito ihahanda para sa grupo.
+Gupitin o punitin ang mga laso ng kulay na papel, ipasok ang bawat isa sa nauna, at idikit o i-tape ang mga dulo. Lumalaki ang kadena ng papel nang isang kawing sa bawat pagkakataon, at maaaring isabit sa kuwarto, para sa handaan o sa isang panahon. Ipinapaliwanag ng [card ng kadena ng papel](/activity/make-a-paper-chain-garland/) kung paano ito ihahanda para sa grupo.
 
-### Habiin ang mga guhit ng papel
+### Maghabi ng laso ng papel
 
-Habiin ang mga kulay na guhit sa ibabaw at ilalim ng base na kard na naunang hiniwaan. Kalmado at paulit-ulit ang ritmo ng paghabi, at maliwanag ang natapos na gawa. Sakop ng [weaving card](/activity/weave-paper-strips/) ang base at ang mga guhit.
+Habiin ang mga kulay na laso sa ibabaw at ilalim ng base na kard na naunang hiniwaan. Kalmado at paulit-ulit ang ritmo ng paghahabi, at maliwanag ang tapos na likha. Sakop ng [card ng paghahabi](/activity/weave-paper-strips/) ang base at ang mga laso.
 
-### Tear-paper mosaic
+### Mosaic mula sa punit na papel
 
-Punitin ang may kulay na papel sa mga piraso, saka idikit ang mga ito sa karton para makabuo ng simpleng larawan. Walang kailangang iguhit at walang gunting. Ibinibigay ng [tear-paper mosaic card](/activity/tear-paper-mosaic/) ang mga hakbang para sa isang tao o maliit na grupo.
+Punitin ang kulay na papel sa mga piraso, saka idikit sa kard para makabuo ng simpleng larawan. Walang pagguhit at walang gunting. Nagbibigay ang [card ng mosaic mula sa punit na papel](/activity/tear-paper-mosaic/) ng mga hakbang para sa isang tao o maliit na grupo.
 
 ### Gumawa ng kard ng pagbati
 
-Tiklupin sa gitna ang karton, idikit ang isang larawan sa harap, at sumulat ng maikling mensahe sa loob. Isa ito sa pinakamapapakinabangang paper craft, dahil may tunay na padadalhan ang kard. Tingnan ang [greeting card card](/activity/make-a-greeting-card/).
+Tupiin sa gitna ang kard, idikit ang isang larawan sa harap, at magsulat ng maikling mensahe sa loob. Isa ito sa pinakakapaki-pakinabang na gawaing papel, dahil may tunay na pupuntahan ang kard. Tingnan ang [card ng kard ng pagbati](/activity/make-a-greeting-card/).
 
-### Color collage
+### Collage ng kulay
 
-Pumili ng isang kulay at punitin ang mga larawang may kulay na iyon mula sa magasin. Idikit ang mga ito sa karton sa anumang ayos. Ang [color collage card](/activity/make-a-color-collage/) ay may mga hakbang sa paghahanda at bersyon para sa mahinang paningin.
+Pumili ng isang kulay at punitin ang mga larawan ng kulay na iyon mula sa magasin. Idikit ang mga ito sa kard sa anumang ayos. Nasa [card ng collage ng kulay](/activity/make-a-color-collage/) ang mga hakbang sa paghahanda, at ang bersyon para sa mahina ang paningin.
 
-## Paano ihahanda ang isang sesyon ng paper craft?
+## Paano ihahanda ang isang sesyon ng papel?
 
-1. **Gumawa ng marka sa unang tupi nang maaga.** Dampian ng lapis na hindi na matalas o ng likod ng kutsara ang linya, para madaling tupiin ang una.
-2. **I-tape ang papel sa mesa.** Isang guhit ng masking tape sa magkabilang itaas na sulok ang magpapanatiling nakapirmi ng papel para sa gawaing isang kamay.
-3. **Ayusin ang mga piraso bago magsimula.** Ilagay ang napunit o nagupit na piraso sa tray, pinagpapangkat ayon sa kulay. Malinaw na pagpipilian ito para sa tao nang walang gulo.
-4. **Ipakita ang isang hakbang.** Tiklupin ang unang sulok, o punitin ang unang piraso, at hayaang gayahin ito ng tao.
-5. **Huminto sa maayos na punto.** Tapusin ang isang kawing, isang tupi, o isang kard, at pagkatapos ay magpahinga.
+1. **Lagyan ng guhit ang unang tupi.** Dumaan ng walang-tulis na ballpen o likod ng kutsara sa linya, para madaling tupiin ang unang tupi.
+2. **Idikit ang papel gamit ang tape.** Isang guhit ng masking tape sa itaas na mga sulok ang magpapanatiling nakapirmi ng papel para sa gawaing gamit ang isang kamay.
+3. **Ayusin ang mga piraso bago magsimula.** Ilagay ang mga napunit o nagupit na piraso sa tray, pinagsama-sama ayon sa kulay. Nagbibigay ito ng malinaw na pagpipilian sa tao nang walang gulo.
+4. **Ipakita ang isang hakbang.** Tupiin ang unang sulok, o punitin ang unang piraso, at hayaang gayahin ito ng tao.
+5. **Huminto sa magandang punto.** Tapusin ang isang kawing, isang tupi, o isang kard, saka huminto.
 
-## Anong mas madaling bersyon ang maaari ninyong subukan?
+## Anong mas madaling bersyon ang puwede?
 
-- **Nakaupo.** Gumagana ang lahat ng ito sa mesa. Umupo sa tabi ng tao sa halip na nakaharap.
-- **Mas madaling hawakan.** Gumamit ng mas makapal na karton, na mas nananatili ang hugis at mas madaling kunin. Gumamit ng tape sa halip na pagtitiklop para manatiling patag ang papel.
-- **Isang kamay.** I-tape ang papel sa mesa at gumamit ng hiwalay na tray. Magagamit ang glue stick gamit ang isang kamay kapag natanggal na ang takip.
-- **Mahinang paningin.** Gumamit ng matingkad na kontrast, gaya ng madilim na karton sa ilalim ng puting papel, at isang malaking larawan sa bawat kard.
-- **Mas kaunting pagpipilian.** Mag-alok ng dalawang kulay o tatlong nakagupit na hugis. Ang handang halimbawang gagayahin ay nagpapadali sa susunod na hakbang.
-- **Mas maikli.** Tiklupin nang maaga ang bangka, o idikit ang unang dalawang kawing ng chain, para kaunti na lang ang idadagdag ng tao.
+- **Nakaupo.** Lahat ng ito ay gumagana sa mesa. Umupo sa tabi, hindi sa tapat.
+- **Mas madaling hawakan.** Gumamit ng mas makapal na karton, na nagpapanatili ng hugis at mas madaling kunin. Gumamit ng tape sa halip na tupi, para patag ang papel.
+- **Isang kamay lang.** Idikit ang papel sa mesa at gumamit ng hiwalay na tray. Maaaring gamitin ang glue stick gamit ang isang kamay kapag nabuksan na ang takip.
+- **Mahina ang paningin.** Gumamit ng matibay na kontrast, gaya ng madilim na karton sa ilalim ng puting papel, at isang malaking larawan sa bawat kard.
+- **Mas kaunting pagpipilian.** Mag-alok ng dalawang kulay o tatlong nakagupit nang hugis. Ang nakahandang halimbawa na gagayahin ay nagpapadali sa susunod na hakbang.
+- **Mas maikli.** Tupiin nang maaga ang bangka, o idikit ang unang dalawang kawing ng kadena, para kaunti na lang ang idadagdag ng tao.
 
 ## Mga paalala sa kaligtasan
 
-- Itago ang maliliit na piraso ng papel, kumpeti at tirang tissue sa tray o bin na may takip. Maaaring maging panganib na mabulunan ang mga batang wala pang tatlong taong gulang ang ganitong laki. Nakalista ng [pahina ng HealthyChildren.org tungkol sa choking prevention](https://www.healthychildren.org/English/health-issues/injuries-emergencies/pages/choking-prevention.aspx) ang maliliit na bahagi sa mga karaniwang sanhi ng pagkabulol sa maliliit na bata.
-- Gumamit ng mapurol na gunting pangkaligtasan para sa mga bata, at ilagay lamang sa kamay ng adulto ang craft knife.
-- Maaaring masugatan ang daliri sa gilid ng papel, lalo na kapag tuyo ang kamay. Mas gusto ng ilang tao ang pagpunit kaysa pagputol.
-- Tingnan ang label ng pandikit kung may sensitibidad sa balat. Gumamit ng glue stick o pandikit para sa craft na hindi nakalalason.
+- Ilagay ang maliliit na piraso ng papel, confetti, at tirang tissue sa tray o basurahang may takip. Maaaring maging panganib sa pagkabulol para sa mga batang wala pang tatlong taong gulang ang ganitong laki. Ayon sa [pahina ng HealthyChildren.org tungkol sa pag-iwas sa pagkabulol](https://www.healthychildren.org/English/health-issues/injuries-emergencies/pages/choking-prevention.aspx), kabilang ang maliliit na bahagi sa mga karaniwang sanhi ng pagkabulol sa mga batang musmos.
+- Gumamit ng mapurol na safety scissors para sa mga bata, at itago ang craft knife para lang sa adulto.
+- Maaaring makahiwa ng daliri ang gilid ng papel, lalo na sa tuyong kamay. May mga taong mas gusto ang pumunit kaysa maggupit.
+- Tingnan ang label ng pandikit kung may sensitibong balat. Gumamit ng glue stick o non-toxic na craft glue.
 - Huwag hayaang ilagay ng sinuman ang papel o pandikit sa bibig.
 
-## Kung hindi ito gumagana
+## Kung hindi gumagana
 
-- **Palaging dumudulas ang tupi.** Gumamit ng mas makapal na papel, o i-tape ang tupi. Malaking tulong ang markang naunang ginawa.
-- **Masyadong manipis ang mga guhit.** Gupitin ang mas malalapad na guhit, o gumamit ng mas makapal na papel. Mahirap hawakan ang manipis na guhit.
-- **Napapagod o nababagot ang tao.** Huminto pagkatapos ng isang piraso. Maaari ninyong balikan ang proyekto sa ibang araw.
-- **Patuloy na nahuhulog sa sahig ang mga piraso.** Gumawa sa tray, at ilagay ang tray sa matatag na mesa.
+- **Madulas ang mga tupi.** Gumamit ng mas makapal na papel, o idikit ng tape ang tupi. Malaki ang tulong ng naunang guhit sa tupi.
+- **Masyadong manipis ang mga laso.** Gupitin ang mas malalapad na laso, o gumamit ng mas makapal na papel. Mahirap hawakan ang manipis na laso.
+- **Napapagod o nababagot ang tao.** Huminto pagkatapos ng isang piraso. Puwede mo namang balikan ang proyekto sa ibang araw.
+- **Laging nalalaglag sa sahig ang mga piraso.** Magtrabaho sa tray, at ilagay ang tray sa matatag na mesa.
 
 ## Paggawa kasama ang nakatatandang adulto o bata
 
-Marami sa mga craft na ito ay angkop para sa mga nakatatandang adulto at bata na magkasamang gumagawa. Para sa nakatatandang adulto, kasama ang taong may dementia, panatilihing maikli ang mga hakbang at hayaan silang gawin ang bahaging kinagigiliwan pa rin nila, gaya ng pagpili ng kulay o pagpindot ng tupi para maging patag. Para sa bata, laging may adultong malapit, gumamit ng mas malalaking piraso, at ilayo ang maliliit na bagay sa abot ng mga batang paslit. Ang paper craft ay tungkol sa pag-enjoy sa paggawa. Maaaring masiyahan ang mga bata sa aktibidad, at ang resulta ay maaaring kard o bangka na itatago nila.
+Marami sa mga gawaing ito ay angkop sa mga nakatatandang adulto at mga batang magkasamang gumagawa. Para sa nakatatandang adulto, kabilang ang taong may dementia, panatilihing maikli ang mga hakbang, at hayaan silang gawin ang bahaging nag-eenjoy pa rin sila, gaya ng pagpili ng kulay o pagpapatag ng tupi. Para sa bata, laging panatilihing malapit ang isang adulto, gumamit ng mas malalaking piraso, at ilayo sa mga batang musmos ang maliliit na bagay. Ang gawaing papel ay tungkol sa pag-enjoy sa paggawa. Maaaring mag-enjoy ang mga bata sa gawain, at ang resulta ay maaaring kard o bangka na itatago nila.
 
-Kung namumuno kayo sa isang grupo, may higit pang impormasyon ang [gabay sa group art activities](/activities/group-art-activities/) tungkol sa paghahanda ng pinagsasaluhang mesa.
+Kung namumuno ka ng grupo, may higit pang impormasyon tungkol sa pag-aayos ng pinagsasaluhang mesa ang [gabay sa mga gawaing sining ng grupo](/activities/group-art-activities/).
 
-Hindi therapy ang Creative Activities, at hindi lunas ang mga craft na ito. Paraan ito ng sama-samang paggawa ng isang bagay.
+Hindi therapy ang Creative Activities, at hindi paggamot ang mga gawaing ito. Paraan ito para gumawa ng isang bagay nang magkasama.

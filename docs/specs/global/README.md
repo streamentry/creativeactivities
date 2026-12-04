@@ -70,7 +70,7 @@ Writers follow [_WRITER_BRIEF.md](_WRITER_BRIEF.md): ID scheme, priorities (`P0`
 - **Tools**: Today ("What is hardest today?" quick answers with local notes), handout, pictures to print, for-organizations page, FAQ, editorial policy, safety and medical disclaimer.
 - **Discovery**: sitemaps, llms.txt, schema.org (HowTo, FAQPage, ItemList, BreadcrumbList), IndexNow.
 
-**App** (Flutter, `lib/`; "Creative Activities Together" on Android in review, iOS not submitted)
+**App** (Flutter, `lib/`; store name **Art Projects & Activities** in canonical metadata from 2026-12-04; Android 1.10.0 went to review as "Creative Activities Together", iOS not submitted)
 
 - Offline, no account: gentle picture matching (visible pictures, 4–12 tiles, no timer or score), picture puzzle, eight bundled picture packs (121 images), family photos kept on device (up to 24), shared viewing with optional prompts, Today, habits and gentle reminders, wellbeing content, comfort settings. Feature IDs `GM-001`… in [senior-first](../senior-first/feature-catalog.json).
 
@@ -86,6 +86,6 @@ Writers follow [_WRITER_BRIEF.md](_WRITER_BRIEF.md): ID scheme, priorities (`P0`
 
 ## Open questions
 
-- Brand architecture: does the app keep "Creative Activities Together" as its store name while the site covers all pillars?
+- Brand architecture: does the app keep "Art Projects & Activities" as its store name while the site covers all pillars?
 - Which second language launches first in S3 (evidence in [localization](13-localization.md))?
 - Who are the first named credentialed reviewers (art therapist, occupational therapist, early-years educator, dementia specialist)?

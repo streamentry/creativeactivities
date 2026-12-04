@@ -15,13 +15,8 @@ or family member; the participant's comfort, choice, and dignity matter more
 than completion, engagement, or a score. The first wedge is family-led creative
 activities with older adults, including dementia; other audiences need evidence.
 
-- Approved direction (2026-12-04): **Art Projects & Activities**, with
-  **Easy Crafts for Seniors** as the App Store subtitle once offline craft
-  guides ship. Website tagline: **Make something together**. The current
-  listing draft and device label are documented in [US ASO](docs/strategy/us-aso.md).
-- Use the [v2 keyword export](docs/strategy/art-therapy-keywords-v2.csv) as the
-  primary SEO naming evidence. Measure App Store demand separately. Give the
-  name substance with practical art projects and keep shared photo play.
+- Store name (maintainer decision 2026-12-04): **Art Projects & Activities**, subtitle **Simple Crafts & Photo Games**, device label **Creative Activities** (was **Creative Activities Together**). Subtitle becomes **Easy Crafts for Seniors** once offline craft guides ship; website tagline **Make something together** ([US ASO](docs/strategy/us-aso.md)).
+- Use the [v2 keyword export](docs/strategy/art-therapy-keywords-v2.csv) as the primary SEO naming evidence; measure App Store demand separately; keep shared photo play.
 - First screenshot: **Simple Dementia Activities** (kept until tested).
 - Target: 10,000 cumulative first-time installs worldwide in 12 months (was
   US only; maintainer decision 2026-11-08), not MAU or payers. This is a goal, not a forecast. Google volume is not App Store demand.
@@ -107,8 +102,8 @@ implements them through `gm…` constants and `gmBuildTheme`.
 CI is slow: do not poll, sleep or wait. After pushing, record PR/head and continue the goal; check later and fix failures. Merge only on green checks or an explicit maintainer “as is.”
 
 For multi-session work, leave a compact handoff in the existing workboard or PR:
-completed change, evidence, unresolved risk, and next executable action. Do not
-create parallel task ledgers or claim an unperformed independent review.
+completed change, evidence, unresolved risk, and next executable action. Do not create parallel task ledgers or claim an unperformed independent review.
+To save cost, run worker subagents (search, bulk edits, translation passes, check runs) on the `haiku` model; keep planning, review and judgment on the main model and verify worker output.
 
 ## Validation contract
 

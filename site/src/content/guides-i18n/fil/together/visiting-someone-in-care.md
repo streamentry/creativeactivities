@@ -1,27 +1,32 @@
 ---
-title: "Pagbisita sa Mahal sa Buhay sa Care Home, Ospital o Hospice"
-seoTitle: "Pagbisita sa Mahal sa Buhay: Ano ang Dadalhin at Gagawin"
-description: "Ano ang dadalhin at gagawin kapag bumibisita sa mahal sa buhay sa care home, ospital o hospice: tamang oras, simpleng gawaing magkasama, paghaplos ng kamay kung pumayag, at maayos na pag-alis."
+title: "Pagdalaw sa Taong nasa Care Home, Ospital o Hospice"
+seoTitle: "Pagdalaw sa Taong Nasa Pangangalaga: Ano ang Dadalhin at Gagawin"
+description: "Ano ang dadalhin at gagawin kapag dinadalaw ang taong nasa care home, ospital o hospice: oras, payak na aktibidad na magkasama, masahe ng kamay na may pahintulot, at maayos na pag-alis."
 section: together
 order: 60
 published: 2026-11-15
 updated: 2026-11-15
 translatedFrom: 2026-11-15
 summary: >-
-  Maaaring mahirap malaman kung paano punan ang oras ng pagbisita sa mahal sa buhay na nasa care home, ospital o hospice. Hindi kailangang may plano para sa bawat minuto. Magplano ng ilang paksa, magdala ng isa o dalawang bagay na maibabahagi, at pumili ng gawaing hindi nangangailangan ng maraming usapan, gaya ng pagtingin sa mga larawan o pakikinig ng musika. Tinatalakay ng pahinang ito ang tamang oras, ang mga dadalhin, ang mga gawaing magkasama, ang mga dapat ibahagi sa staff, at kung paano maayos na umalis.
+  Ang pagdalaw sa taong nasa care home, ospital o hospice ay maaaring maging
+  mahirap punan. Hindi mo kailangan ng plano para sa bawat minuto. Magplano ng
+  ilang paksa, magdala ng isa o dalawang bagay na pagsasaluhan, at pumili ng
+  aktibidad na kaunti ang kailangang usapan, gaya ng pagtingin sa litrato o
+  pakikinig ng musika. Tinatalakay ng pahinang ito ang oras, ang mga dadalhin, ang
+  gagawin nang magkasama, ang ibabahagi sa kawani, at kung paano maayos na aalis.
 keyPoints:
-  - "Bumisita kapag karaniwang pinakamahimbing at pinakamaalerto ang tao, at magtanong sa staff kung kailan ang libreng oras, hindi ang oras ng aktibidad."
-  - "Magdala ng isa o dalawang bagay na maibabahagi, gaya ng album ng larawang malalaki ang print, playlist o malambot na kumot. Magtanong muna bago humawak."
-  - "Maayos ang maikling pagbisita. Tapusin ito sa magandang sandali, habang nakikilahok pa ang tao."
-  - "Sa ospital, sundin ang mga tagubilin ng clinical team, at magbahagi ng maikli at napagkasunduang tala tungkol sa paraan ng pakikipag-usap ng tao at kung ano ang nakakatulong sa kanya."
-  - "Sa hospice o sa huling yugto ng buhay, maaaring mas tahimik ang mga pagbisita, at maaaring lumitaw ang kalungkutan. May suporta para sa inyo."
+  - "Dumalaw kapag karaniwang pinakamahinahon at pinakagising ang tao, at itanong sa kawani kung kailan ang libreng oras, sa halip na oras ng aktibidad."
+  - "Magdala ng isa o dalawang bagay na pagsasaluhan, gaya ng album ng litratong malalaki ang print, playlist o malambot na kumot. Magtanong bago humawak."
+  - "Ayos lang ang maiikling pagdalaw. Tapusin nang maganda habang abala pa ang tao."
+  - "Sa ospital, sundin ang tagubilin ng clinical team, at magbahagi ng maikli at napagkasunduang tala tungkol sa paraan ng pakikipag-usap ng tao at kung ano ang nakakatulong sa kanya."
+  - "Sa hospice o sa huling yugto ng buhay, maaaring mas tahimik ang mga pagdalaw, at maaaring lumitaw ang dalamhati. May suportang available para sa iyo."
 faq:
-  - q: "Mahalaga pa ba ang pagbisita kung hindi naman ito maaalala ng tao?"
-    a: "Mahalaga ang pagbisita sa mismong sandaling iyon. Maraming tao ang nasisiyahan sa kasama at sa pamilyar na boses, kahit hindi nila matukoy kung sino ang bisita. Hindi kailangang maalala ang pagbisita para maging mahalaga ito."
-  - q: "Paano kung ayaw niyang makipag-usap?"
-    a: "Samahan siya. Magbukas ng album ng larawan, magpatugtog ng kanta, o umupo lang nang magkasama. Ang tahimik na oras na magkasama ay buo nang pagbisita."
-  - q: "Ano ang dapat kong dalhin sa kuwarto sa ospital?"
-    a: "Magtanong muna sa staff. Karaniwang tinatanggap ang ilang pamilyar na gamit, gaya ng salamin, lalagyan ng hearing aid o malambot na kumot, kung sasabihin ng staff na ligtas ang mga ito. Huwag magdala ng pagkain o inumin maliban kung sinabi ng nurse na pinapayagan ito."
+  - q: "Mahalaga ba ang pagdalaw kung hindi na ito maaalala ng tao?"
+    a: "Mahalaga ang pagdalaw sa sandaling iyon. Maraming tao ang nag-eenjoy sa kasama at sa pamilyar na boses, kahit hindi nila matukoy ang bisita. Hindi kailangang maalala ang pagdalaw para maging mahalaga ito."
+  - q: "Paano kung ayaw nilang makipag-usap?"
+    a: "Umupo sa tabi nila. Ibukas ang album ng litrato, magpatugtog ng kanta, o umupo lang nang magkasama. Ang tahimik na oras na magkasama ay kumpletong pagdalaw."
+  - q: "Ano ang dadalhin ko sa kuwarto sa ospital?"
+    a: "Magtanong muna sa kawani. Karaniwang tinatanggap ang ilang pamilyar na gamit, gaya ng salamin, kaha ng hearing aid o malambot na kumot, kung sasabihin ng kawani na ligtas ang mga ito. Huwag magdala ng pagkain o inumin maliban kung pinayagan ito ng nars."
 sources:
   - title: "Residential Care Options: Visiting Someone in Dementia Care"
     publisher: "Family Caregiver Alliance"
@@ -38,80 +43,80 @@ health: true
 crisisRoute: true
 ---
 
-Maaaring maramdaman ang maraming damdamin kapag bumibisita ka sa mahal sa buhay na nasa care home, ospital o hospice. Maaaring nagtataka ka kung ano ang sasabihin, ano ang dadalhin, at kung mahalaga pa ba ang pagbisita kung hindi na nakakapagbahagi ng marami ang tao. Mahalaga pa rin ito. Praktikal ang pahinang ito. Tinatalakay nito ang pagpaplano ng pagbisita, ang mga dadalhin, ang mga gawaing magkasama, ang mga dapat ibahagi sa staff, at kung paano aalis. Ipinapaliwanag din nito ang dagdag na pag-iingat na kailangan sa ospital at malapit sa katapusan ng buhay.
+Ang pagdalaw sa mahal mo sa buhay na nasa care home, ospital o hospice ay maaaring magpukaw ng maraming damdamin. Maaaring iniisip mo kung ano ang sasabihin, ano ang dadalhin, at kung mahalaga pa ba ang pagdalaw kung kaunti lang ang maibabahagi ng tao. Mahalaga pa rin ito. Praktikal ang pahinang ito. Tinatalakay nito ang pagpaplano ng pagdalaw, ang mga dadalhin, ang gagawin nang magkasama, ang ibabahagi sa kawani, at kung paano aalis. Ipinapaliwanag din nito ang dagdag na pag-iingat na kailangan sa ospital at malapit sa katapusan ng buhay.
 
-## Bago ang pagbisita
+## Bago ang pagdalaw
 
-Malaking tulong ang kaunting pagpaplano para mas maging madali ang pagbisita para sa inyong dalawa.
+Malaking tulong ang kaunting pagpaplano para sa inyong dalawa.
 
-- **Pumili ng magandang oras.** Ang ilang tao ay mas maalerto sa umaga o malapit sa tanghali. Magplano para sa oras na karaniwang pinakamahimbing at pinakakomportable ang tao.
-- **Alamin ang iskedyul.** Iminumungkahi ng Family Caregiver Alliance na bumisita sa libreng oras sa halip na sa oras ng aktibidad, para hindi nasa gitna ng group session o pagkain ang tao.
-- **Magtanong sa staff.** Itanong kung kumusta ang tao ngayong araw, at tingnan ang anumang patakaran tungkol sa pagkain, alagang hayop, paglabas at haba ng pagbisita.
-- **Magplano ng ilang paksa.** Maaaring walang maibahaging balita ang tao, kaya magdala ka ng sarili mong paksa: mga update tungkol sa pamilya, lagay ng panahon, larong bola o nakakatawang kuwento.
-- **Itakda ang inaasahan.** May mga pagbisitang masaya at maraming kuwentuhan. May mga tahimik o mabigat. Parehong normal.
+- **Pumili ng magandang oras.** May ilang taong mas gising sa umaga o bandang tanghali. Magplano para sa oras na karaniwang pinakamahinahon at pinakakomportable ang tao.
+- **Alamin ang iskedyul.** Iminumungkahi ng Family Caregiver Alliance na dumalaw tuwing libreng oras sa halip na oras ng aktibidad, para hindi nasa gitna ng sesyon ng grupo o pagkain ang tao.
+- **Magtanong sa kawani.** Itanong kung kumusta ang tao ngayon, at tingnan ang mga patakaran tungkol sa pagkain, alagang hayop, lakad sa labas at haba ng pagdalaw.
+- **Magplano ng ilang paksa.** Maaaring wala silang balitang maibabahagi, kaya magdala ka ng sa iyo: mga balita ng pamilya, panahon, laro ng basketball o nakakatawang kuwento.
+- **Itakda ang iyong inaasahan.** May mga pagdalaw na masigla at maraming kuwento. May iba namang tahimik o mahirap. Parehong normal.
 
-## Ano ang dapat dalhin?
+## Ano ang dadalhin?
 
-Magdala ng mga bagay na maibabahagi, hindi mga bagay na magpapahirap.
+Magdala ng mga bagay na pagsasaluhan, hindi mga bagay na susubok sa kanila.
 
-- **Album ng larawan** na malalaki at malilinaw ang print. Lagyan ng label ang likod ng mga larawan para sa staff.
-- **Playlist** ng paboritong kanta sa telepono, kasama ang simpleng headphones o maliit na speaker.
-- **Isang malambot na bagay na mahahawakan,** gaya ng pamilyar na kumot, bandana o sweater, kung pinapayagan ito ng lugar.
-- **Lotion para sa kamay** para sa banayad na paghaplos ng kamay, kung gusto ng tao ang paghawak.
-- **Magasin o picture book** tungkol sa dati niyang interes, gaya ng paghahalaman, sasakyan, ibon o pagluluto.
-- **Meryenda o bungkos ng bulaklak,** pero pagkatapos lang makipag-ugnayan sa staff.
-- **Tablet** para sa pagtingin sa mga larawan ng pamilya o paglalaro ng banayad na laro. Puwedeng laruin ang [Picture pairs](/games/picture-pairs/) habang nakikita pa ang mga larawan at walang timer, at ginagawang larong pagtutugma ng magkakapareho ang mga larawang pipiliin mo sa [photo pairs](/games/photo-pairs/).
+- **Album ng litrato** na malalaki at malinaw ang print. Lagyan ng label ang likod ng mga litrato para sa kawani.
+- **Playlist** ng paboritong kanta sa telepono, kasama ang simpleng headphone o maliit na speaker.
+- **Malambot na bagay na mahahawakan,** gaya ng pamilyar na kumot, bandana o sweater, kung papayagan ng lugar.
+- **Hand lotion** para sa banayad na masahe ng kamay, kung nag-eenjoy ang tao sa paghawak.
+- **Magasin o picture book** tungkol sa dati nilang interes, gaya ng paghahalaman, sasakyan, ibon o pagluluto.
+- **Meryenda o bulaklak,** pero pagkatapos lang magtanong sa kawani.
+- **Tablet** para sa mga litrato ng pamilya o simpleng laro. Puwedeng laruin ang [magkapares na larawan](/games/picture-pairs/) habang nakikita ang mga larawan at walang timer, at ginagawang larong pagtutugma ang [magkapares na litrato](/games/photo-pairs/) ang mga litratong pipiliin mo.
 
 ## Ano ang maaari ninyong gawin nang magkasama?
 
-Ang paggawa ng bagay nang magkasama ay nakagagaan sa usapan.
+Ang paggawa ng bagay nang magkasama ay nag-aalis ng bigat sa usapan.
 
-1. **Tingnan ang mga larawan.** Ituro ang nakikita mo: "Ang ganda ng sumbrerong iyan." Hayaang siya ang mangunguna. Iwasan ang "Sino ito?"
-2. **Makinig ng musika at kumanta.** Ang pamilyar na kanta ay maaaring maging espesyal na sandali, kahit mahirap ang pag-uusap.
-3. **Maglakad nang maikli.** Maglibot sa gusali o sa hardin kung mayroon. Kasama na ang paglibot gamit ang wheelchair.
-4. **Haplusin ang kamay,** kung pumayag ang tao. Gumamit ng kaunting lotion at mabagal na haplos, at huminto kung hinila niya ang kamay.
-5. **Tumulong sa pag-aayos ng sarili** kung gusto niya, gaya ng pagsusuklay ng buhok o pagpipintura ng kuko. Magtanong muna.
-6. **Maglaro ng simpleng laro,** gaya ng baraha, dominoes o larong larawan sa tablet.
+1. **Tumingin ng litrato.** Ituro ang nakikita mo: "Ang ganda ng sumbrerong iyan." Hayaang ang tao ang mamuno. Iwasan ang "Sino ito?"
+2. **Magpatugtog ng musika at kumanta.** Ang pamilyar na kanta ay makakabuo ng pinagsasaluhang sandali, kahit mahirap ang usapan.
+3. **Maglakad nang maikli.** Maglakad sa paligid ng gusali o sa hardin kung mayroon. Binibilang ang paglalakad gamit ang wheelchair.
+4. **Magbigay ng masahe ng kamay,** kung pumayag ang tao. Gumamit ng kaunting lotion at mabagal na haplos, at tumigil kung humihila sila palayo.
+5. **Tumulong sa pag-aayos,** kung nag-eenjoy sila, gaya ng pagsusuklay ng buhok o pagpipintura ng kuko. Magtanong muna.
+6. **Maglaro ng payak na laro,** gaya ng baraha, domino o larong larawan sa tablet.
 7. **Manood nang magkasama,** gaya ng komedya o lumang pelikula, at umupo nang malapit.
-8. **Magbasa nang malakas,** maikling tula, paboritong talata o sulat mula sa ibang miyembro ng pamilya.
-9. **Umupong tahimik.** Ang paghawak ng kamay o magkatabing pag-upo ay pagbisita na rin.
+8. **Magbasa nang malakas,** maikling tula, paboritong talata o liham mula sa ibang kapamilya.
+9. **Umupo nang tahimik.** Ang paghawak ng kamay o pag-upo nang magkatabi ay pagdalaw na rin.
 
-Para sa iba pang ideyang angkop sa tabi ng kama o sa upuan, tingnan ang [reminiscence](/activities/reminiscence/) at [activity ideas](/activities/ideas/).
+Para sa mas maraming ideyang angkop sa tabi ng kama o sa upuan, tingnan ang [reminiscence](/activities/reminiscence/) at [mga ideya sa aktibidad](/activities/ideas/).
 
 ## Sa ospital
 
-Maaaring makagambala sa nakagawiang iskedyul ng tao ang pagbisita sa ospital, at mahirap itong sundan. Nauuna ang mga tagubilin ng staff ng ospital.
+Maaaring makagambala sa nakagawiang iskedyul ang pagdalaw sa ospital at mahirap sundin. Ang tagubilin ng kawani sa ospital ang una.
 
-- **Magtanong kung ano ang dadalhin.** Madalas tinatanggap ang salamin, hearing aid at pamilyar na damit. Magtanong muna bago magdala ng pagkain, inumin o gamot, at huwag ibigay ang alinman sa mga ito maliban kung sinabi ng staff na ligtas ito.
-- **Magbahagi ng maikling tala sa staff.** Kung papayag ang tao, sumulat ng maikling tala na naglalaman ng gusto niyang itawag sa kanya, paraan ng pakikipag-usap niya, mga bagay na nakatutulong sa kanyang maintindihan ang sinasabi, at mga gamit na nakapagpapaginhawa sa kanya. Panatilihing maikli at pribado ang tala, at ibahagi lang ito sa staff na kailangan itong makita.
-- **Hayaang siya mismo ang magsalita.** Hilingin sa staff na kausapin siya nang direkta, gumamit ng simpleng salita, at bigyan siya ng oras para sumagot.
-- **Sabihin sa staff ang mga pagbabago.** Kung biglang tila mas nalilito ang tao, o iba sa karaniwan niyang sarili, sabihan agad ang nurse o doktor. Huwag ipagpalagay na dementia lang ito.
-- **Planuhin ang susunod na pagbisita kasama ang team.** Itanong kung sino ang magiging pangunahing kontak ninyo para sa mga update, at kung kailan ang pinakamabuting oras para pumunta.
+- **Magtanong kung ano ang dadalhin.** Karaniwang tinatanggap ang salamin, hearing aid at pamilyar na damit. Magtanong bago magdala ng pagkain, inumin o gamot, at huwag ibigay ang alinman sa mga ito maliban kung sinabi ng kawani na ligtas ito.
+- **Magbahagi ng maikling tala sa kawani.** Kung pumayag ang tao, sumulat ng maikling tala na naglalaman ng ginustong pangalan, paraan ng pakikipag-usap, kung ano ang nakakatulong sa kanila na maintindihan, at mga gamit na nakakapagpaginhawa. Panatilihing maikli at pribado, at ibahagi lang sa kawaning nangangailangan nito.
+- **Hayaang magsalita ang tao para sa sarili niya.** Hilingin sa kawani na kausapin sila nang direkta, gumamit ng payak na salita at bigyan ng oras ang pagsagot.
+- **Sabihin sa kawani ang mga pagbabago.** Kung biglang tila mas nalilito ang tao, o iba sa karaniwan nilang sarili, sabihin agad sa nars o doktor. Huwag ipalagay na dementia lang iyon.
+- **Magplano ng susunod na pagdalaw kasama ang team.** Itanong kung sino ang magiging pangunahing kontak ninyo para sa mga update, at kailan ang pinakamainam na oras para pumunta.
 
 ## Malapit sa katapusan ng buhay
 
-Maaaring mas tahimik ang mga pagbisita sa hospice, o sa huling mga araw ng buhay sa anumang lugar. Ipinapaliwanag ng impormasyon ng NHS tungkol sa [end of life care](https://www.nhs.uk/conditions/end-of-life-care/) na maaaring ibigay ang ganitong pangangalaga sa bahay, sa ospital, sa care home o sa hospice, at may suporta rin para sa mga taong malapit sa tao.
+Maaaring mas tahimik ang mga pagdalaw sa hospice, o sa huling mga araw ng buhay sa anumang lugar. Ipinapaliwanag ng impormasyon ng NHS tungkol sa [end of life care](https://www.nhs.uk/conditions/end-of-life-care/) na maaaring mangyari ang pangangalagang ito sa bahay, sa ospital, sa care home o sa hospice, at may suportang available din para sa mga taong malapit sa tao.
 
-- Magtanong sa staff kung ano ang gusto ng tao, at kung nakaka-enjoy pa siya ng musika, haplos, larawan o pamilyar na boses.
-- Magsalita nang mahina at sabihin kung sino ka, kahit sa tingin mo ay kilala ka na niya.
-- Panatilihing maikli ang pagbisita kung pagod ang tao. Sapat na ang magkasamang nakaupo sa kuwarto.
-- Maaaring lumitaw ang kalungkutan habang o pagkatapos ng pagbisita. Hindi mo kailangang dalhin ito nang mag-isa. Magtanong sa staff tungkol sa suporta para sa pamilya, o sa serbisyo para sa nagdadalamhati.
+- Itanong sa kawani kung ano ang gusto ng tao, at kung maaari pa nilang ma-enjoy ang musika, haplos, litrato o pamilyar na boses.
+- Magsalita nang mahina at sabihin kung sino ka, kahit sa tingin mo ay kilala ka na nila.
+- Panatilihing maikli ang pagdalaw kung pagod ang tao. Sapat na ang magkasamang nakaupo sa kuwarto.
+- Maaaring lumitaw ang dalamhati habang o pagkatapos ng pagdalaw. Hindi mo kailangang pasanin ito nang mag-isa. Itanong sa kawani ang tungkol sa suporta sa pamilya, o serbisyo para sa nagdadalamhati.
 
 ## Kaligtasan at ginhawa
 
-- Maghugas ng kamay bago at pagkatapos ng pagbisita, at sundin ang mga karatula sa ward.
-- Magtanong muna bago humawak, at huminto kung hinila ng tao ang kamay o tila hindi siya komportable.
-- Ilayo ang matatalas na kagamitan at tubig sa mga makina, at huwag magbigay ng pagkain maliban kung pinapayagan ito ng staff.
-- Huwag maglagay ng detalye tungkol sa kalusugan ng tao sa social media post o sa shared board.
+- Maghugas ng kamay bago at pagkatapos ng pagdalaw, at sundin ang mga palatandaan sa ward.
+- Magtanong bago humawak, at tumigil kung humihila palayo ang tao o mukhang hindi komportable.
+- Ilayo ang matutulis na gamit at tubig sa mga kagamitan, at huwag magbahagi ng pagkain maliban kung pinayagan ng kawani.
+- Huwag maglagay ng impormasyon sa kalusugan ng tao sa social media post o sa pinagsasaluhang board.
 
 ## Maayos na pag-alis
 
-Kung maaari, tapusin ang pagbisita habang nakikilahok pa ang tao. Sabihin kung ano ang susunod: "Makikita kita sa Huwebes." Magpasalamat sa staff, at huminga nang ilang beses bago magmaneho o umuwi. Minsan napupuno ang pakiramdam pagkatapos ng pagbisita, at minsan parang walang laman. Parehong normal.
+Tapusin habang abala pa ang tao, kung kaya. Sabihin kung ano ang susunod: "Makikita kita sa Huwebes." Pasalamatan ang kawani, at huminga nang ilang beses bago magmaneho o umuwi. Minsan puno ang pakiramdam ng pagdalaw, at minsan walang laman. Parehong normal.
 
 ## Kung hindi gumagana
 
-Paikliin ang pagbisita, palitan ang aktibidad, o umupong tahimik. Kung hindi mapakali ang tao, hinaan ang tunog at lumipat sa mas tahimik na lugar. Kung mabalisa siya, huminto at magsabi ng mahinahong salita, gaya ng "Umupo muna tayo sandali." Makakatulong ang staff kung hindi ka sigurado.
+Paikliin ang pagdalaw, palitan ang aktibidad o umupo lang nang tahimik. Kung hindi mapakali ang tao, babaan ang tunog at lumipat sa mas tahimik na lugar. Kung nabagabag sila, tumigil at magsabi ng banayad, gaya ng "Umupo na lang muna tayo sandali." Makakatulong ang kawani kung hindi ka sigurado.
 
 ## Para sa iyo rin
 
-Mabigat na gawain ang pagbisita. Pinapayagan kang umalis nang maaga, bumalik sa ibang araw, at humingi ng suporta. Kung nararamdaman mong sobra ka nang nabibigatan, nandiyan para sa iyo ang crisis support na nasa pahinang ito.
+Mahirap na gawain ang pagdalaw. Puwede kang umalis nang maaga, bumalik sa ibang araw, at humingi ng suporta. Kung nakakaramdam ka ng sobrang bigat, naroon para sa iyo ang suportang pang-krisis na binabanggit sa pahinang ito.

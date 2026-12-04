@@ -1,33 +1,32 @@
 ---
-title: "Artesanato sazonal para todas as épocas e tradições"
-seoTitle: "Artesanato sazonal o ano todo, qualquer tradição"
-description: "Artesanato sazonal para primavera, verão, outono e inverno, e festas de muitas tradições. Versões calmas e sentadas, decorações seguras e sem presumir celebrações."
+title: "Trabalhos manuais sazonais para cada época do ano e cada tradição"
+seoTitle: "Trabalhos manuais sazonais para o ano, qualquer tradição"
+description: "Trabalhos manuais para primavera, verão, outono e inverno, e festas de muitas tradições. Versões calmas e sentadas, decorações seguras e nenhuma celebração assumida."
 section: crafts
 order: 50
 published: 2026-11-15
 updated: 2026-11-15
 translatedFrom: 2026-11-15
 summary: >-
-  As estações dão um motivo natural para criar algo: uma estampa de folhas no
-  outono, uma guirlanda de papel para uma sala no inverno, um vaso de sementes na
-  primavera. As festas trazem os seus próprios artesanatos, mas nem toda a gente
-  celebra os mesmos dias, por isso estas ideias não estão ligadas a uma única
-  tradição. Planeie o dia de acordo com a rotina da pessoa, escolha decorações
-  seguras e calmas, e mantenha a atividade curta. Use luzes LED e nunca deixe
-  velas perto de papel.
+  As estações dão um motivo natural para fazer algo: uma impressão de folhas no outono,
+  uma grinalda de papel para uma sala de inverno, um vaso de sementes na primavera. As
+  festas trazem os seus próprios trabalhos, mas nem todos celebram os mesmos dias, por
+  isso estas ideias não estão ligadas a uma só tradição. Planeie o dia em torno da
+  rotina da pessoa, escolha decorações seguras e calmas e mantenha a execução curta.
+  Use luzes LED e nunca velas perto de papel.
 keyPoints:
-  - "Escolha o artesanato de acordo com a estação: folhas e sementes na primavera e no outono, guirlandas de papel e comedouros para pássaros no inverno."
-  - "Não presuma que alguém celebra uma festa específica. Pergunte o que a pessoa gosta e deixe-a escolher a ocasião."
-  - "Mantenha as decorações calmas e seguras: só luzes LED, nenhuma vela perto de papel e nada que pareça comida."
-  - "Planeie uma sessão sazonal curta e tranquila, com um lugar para descansar caso o dia fique agitado."
-  - "Use um exemplo pronto e deixe a pessoa decidir quanto do artesanato quer fazer."
+  - "Escolha o trabalho de acordo com a época em que está: folhas e sementes na primavera e no outono, grinaldas de papel e comedouros para aves no inverno."
+  - "Não presuma que alguém celebra uma festa em particular. Pergunte o que gosta e deixe a pessoa escolher a ocasião."
+  - "Mantenha as decorações calmas e seguras: apenas luzes LED, nenhuma vela perto de papel e nada que pareça comida."
+  - "Planeie uma sessão sazonal curta e tranquila, com um lugar para descansar se o dia ficar agitado."
+  - "Use um exemplar acabado como modelo, e deixe a pessoa decidir quanto do trabalho quer fazer."
 faq:
-  - q: "Que artesanatos sazonais posso fazer com uma pessoa idosa?"
-    a: "No outono, experimente folhas prensadas ou uma estampa de folhas no papel. No inverno, faça uma corrente de papel para guirlanda ou um comedouro de pássaros com uma pinha. Na primavera, plante sementes num vaso e, no verão, faça um saquinho perfumado de alfazema. Cada um é curto e pode ser feito sentado."
-  - q: "Como faço um artesanato de festa sem presumir uma tradição?"
-    a: "Pergunte à pessoa o que gosta e o que gostaria de assinalar. Escolha materiais de que ela goste, como papel, folhas ou tecido, em vez de símbolos que pertencem a uma religião ou cultura específica. Se tiver dúvidas, fale com alguém dessa tradição antes de usar os símbolos dela."
-  - q: "As velas são seguras para artesanatos de festa?"
-    a: "Não. Mantenha as velas e as chamas abertas longe de papel, tecido e material vegetal seco. Use luzes a pilhas ou LED em lanternas de papel e verifique-as com regularidade."
+  - q: "Que trabalhos sazonais posso fazer com uma pessoa mais velha?"
+    a: "No outono, experimente folhas prensadas ou uma impressão de folhas em papel. No inverno, faça uma grinalda de corrente de papel ou um comedouro para aves com uma pinha. Na primavera, plante sementes num vaso, e no verão faça um saquinho de alfazema. Cada um é curto e pode ser feito sentado."
+  - q: "Como faço um trabalho para uma festa sem assumir uma tradição?"
+    a: "Pergunte à pessoa o que gosta e o que gostaria de assinalar. Escolha materiais de que goste, como papel, folhas ou tecido, em vez de símbolos que pertençam a uma só fé ou cultura. Se tiver dúvidas, pergunte a alguém dessa tradição antes de usar os seus símbolos."
+  - q: "As velas são seguras em trabalhos de festa?"
+    a: "Não. Mantenha velas e chamas abertas longe de papel, tecido e material vegetal seco. Use luzes a pilhas ou LED em lanternas de papel, e verifique-as regularmente."
 sources:
   - title: "Holidays"
     publisher: "Alzheimer's Association"
@@ -43,84 +42,84 @@ related: [activities/reminiscence, activities/group-art-activities, activities/i
 health: false
 ---
 
-Uma estação do ano dá um motivo para criar algo. As folhas mudam de cor e há uma estampa para fazer. Os dias ficam mais curtos e uma guirlanda deixa a sala mais alegre. As primeiras semanas mais quentes são ideais para um vaso de sementes no parapeito da janela. Os artesanatos sazonais são simples de planear, e os materiais costumam ser gratuitos. Esta página reúne ideias para cada época do ano e para celebrações de muitas tradições, além de orientações para manter a atividade calma e segura.
+Uma estação dá-lhe um motivo para fazer algo. As folhas mudam de cor e há uma impressão para fazer. Os dias encurtam e uma grinalda alegra a sala. As primeiras semanas quentes são boas para um vaso de sementes no parapeito da janela. Os trabalhos sazonais são simples de planear, e os materiais costumam ser gratuitos. Esta página reúne ideias para cada época do ano e para celebrações de muitas tradições, bem como a forma de manter a atividade calma e segura.
 
-Estas ideias servem para famílias, amigos, instituições de apoio e grupos comunitários. Servem para quem gosta das estações, para quem tem uma festa que quer assinalar e para quem simplesmente gostaria de um motivo para se sentar junto e criar algo. Escolher um artesanato tem a ver com o que a pessoa gosta, e não com um juízo sobre o que ela consegue fazer.
+Estas ideias servem famílias, amigos, contextos de cuidados e grupos comunitários. Servem quem gosta das estações, quem tem uma festa que quer assinalar e quem simplesmente gostaria de um motivo para se sentar junto e fazer algo. Escolher um trabalho tem a ver com o que a pessoa gosta, e não com um juízo sobre o que consegue fazer.
 
-## Como escolher um artesanato sazonal?
+## Como escolher um trabalho sazonal?
 
-Comece pelo que está à sua volta. Uma caminhada para apanhar folhas, ou um olhar sobre o que está a florir, muitas vezes dá o melhor projeto. Depois, pense na pessoa:
+Comece pelo que está à sua volta. Uma caminhada para apanhar folhas, ou uma olhadela ao que está a florir, dá muitas vezes o melhor projeto. Depois pense na pessoa:
 
-- **Gosta de estar ao ar livre?** Escolha algo que use elementos da natureza, como uma estampa de folhas ou um vaso de sementes.
-- **Gosta de papel e cartões?** Um cartão dobrado para alguém querido, ou uma guirlanda de papel, pode servir bem.
-- **Gosta de pássaros ou animais?** Um comedouro para pássaros feito com uma pinha pode ser pendurado à vista de uma janela.
-- **Prefere algo tranquilo?** Um painel de texturas ou um chocalho fechado dão um resultado calmo e para fazer com as mãos.
+- **Gosta de estar ao ar livre?** Escolha algo que use a natureza, como uma impressão de folhas ou um vaso de sementes.
+- **Gosta de papel e cartões?** Um cartão dobrado para alguém de quem goste, ou uma grinalda de papel, podem servir.
+- **Gosta de aves ou animais?** Um comedouro feito com uma pinha pode ser feito e pendurado à vista de uma janela.
+- **Prefere algo tranquilo?** Um painel de texturas ou um chocalho selado dão um resultado calmo e feito com as mãos.
 
-## Artesanatos sazonais ao longo do ano
+## Trabalhos sazonais ao longo do ano
 
 ### Primavera
 
-- **Plante sementes num vaso.** Sementes grandes e fáceis, num vaso com substrato, regadas com cuidado. A [ficha do vaso de sementes](/activity/plant-seeds-in-a-pot/) tem versões sentadas e mais fáceis.
-- **Pinte uma pedra de jardim.** Uma pedra lisa pintada com um pontinho ou uma onda simples repetida, para um caminho ou uma floreira. Veja a [ficha da pedra de jardim](/activity/paint-a-garden-stone/).
+- **Plantar sementes num vaso.** Sementes grandes e fáceis num vaso com composto, regadas com cuidado. A [carta sobre o vaso de sementes](/activity/plant-seeds-in-a-pot/) tem versões sentadas e mais fáceis.
+- **Pintar uma pedra de jardim.** Uma pedra lisa pintada com um pontilhado ou uma onda simples repetidos, para um caminho ou uma jardineira. Veja a [carta sobre a pedra de jardim](/activity/paint-a-garden-stone/).
 
 ### Verão
 
-- **Faça um saquinho perfumado de alfazema.** Encha e aperte com um laço uma pequena bolsa de tecido com alfazema seca. Não precisa de costura, e há versões para a mesa de cabeceira e versões sem perfume. Veja a [ficha do saquinho de alfazema](/activity/make-a-lavender-sachet/).
-- **Faça estampas com folhas.** Pinte o verso de uma folha e pressione-a sobre o papel para mostrar as nervuras. Pode ser feito ao ar livre ou numa mesa. Veja a [ficha da estampa de folhas](/activity/print-with-leaves/).
+- **Fazer um saquinho de alfazema.** Encha e feche com um laço um pequeno saco de tecido com alfazema seca. Não precisa de costura, e há versões para a cama e sem perfume. Veja a [carta sobre o saquinho de alfazema](/activity/make-a-lavender-sachet/).
+- **Imprimir com folhas.** Pinte o verso de uma folha e pressione-a sobre o papel para mostrar as nervuras. Pode ser feito ao ar livre ou numa mesa. Veja a [carta sobre impressões de folhas](/activity/print-with-leaves/).
 
 ### Outono
 
-- **Prense folhas e flores.** Deixe-as num livro pesado durante uma semana e depois cole-as num cartão. Veja a [ficha de prensagem](/activity/press-leaves-and-flowers/).
-- **Faça uma colagem de recordações.** Uma colagem sazonal com recortes de revistas e fotografias, para uma mesa partilhada. Veja a [ficha da colagem de recordações](/activity/make-a-memory-collage/).
+- **Prensar folhas e flores.** Prense-as num livro pesado durante uma semana e depois cole-as num cartão. Veja a [carta sobre prensagem](/activity/press-leaves-and-flowers/).
+- **Fazer uma colagem de memórias.** Uma colagem sazonal com imagens de revistas e fotografias, para uma mesa partilhada. Veja a [carta sobre a colagem de memórias](/activity/make-a-memory-collage/).
 
 ### Inverno
 
-- **Faça uma guirlanda de corrente de papel.** Una tiras de papel colorido, uma de cada vez. Pode ser pendurada numa sala e é fácil de partilhar. Veja a [ficha da corrente de papel](/activity/make-a-paper-chain-garland/).
-- **Faça um comedouro para pássaros com uma pinha.** Passe gordura e sementes para aves na pinha e pendure-a onde seja possível observar os pássaros. A [ficha do comedouro de pinha](/activity/make-a-pine-cone-bird-feeder/) inclui uma opção sem frutos secos.
-- **Faça um cartão de felicitações.** Um cartão dobrado para uma ocasião de inverno, enviado a alguém de quem a pessoa gosta. Veja a [ficha do cartão de felicitações](/activity/make-a-greeting-card/).
+- **Fazer uma grinalda de corrente de papel.** Una as tiras de papel colorido, uma de cada vez. Pode ser pendurada numa sala e é fácil de partilhar. Veja a [carta sobre a corrente de papel](/activity/make-a-paper-chain-garland/).
+- **Fazer um comedouro para aves com uma pinha.** Pressione gordura e sementes para aves numa pinha e pendure-a onde possa ver as aves. A [carta sobre o comedouro](/activity/make-a-pine-cone-bird-feeder/) inclui uma opção sem frutos secos.
+- **Fazer um cartão de felicitações.** Um cartão dobrado para uma ocasião de inverno, enviado a alguém de quem a pessoa goste. Veja a [carta sobre o cartão de felicitações](/activity/make-a-greeting-card/).
 
-## Festas em muitas tradições
+## Festas de muitas tradições
 
-Muitas pessoas assinalam celebrações nesta época do ano, e muitas não o fazem. Algumas festas usam lanternas de papel, bandeirolas recortadas, envelopes vermelhos ou padrões pintados. Outras não usam nada disso. Este site não presume uma única festa, uma única fé ou um único modelo de família.
+Muitas pessoas assinalam celebrações nesta altura do ano, e muitas não o fazem. Algumas festas usam lanternas de papel, bandeirolas de papel recortado, envelopes vermelhos ou padrões pintados. Outras não usam nenhum destes. Este site não assume uma só festa, uma só fé ou uma só forma de família.
 
-Ao planear um artesanato de festa:
+Ao planear um trabalho para uma festa:
 
-1. **Pergunte primeiro.** Pergunte o que a pessoa gostaria de assinalar e que datas são importantes para ela. Deixe-a escolher a ocasião, ou não escolher nenhuma.
-2. **Use materiais, não símbolos.** Papel, folhas, tecido e sementes servem para quase qualquer estação. Evite símbolos religiosos ou culturais, a menos que conheça o significado e a pessoa os receba com agrado.
-3. **Fale com alguém dessa tradição.** Se quiser fazer um artesanato ligado a uma festa específica, fale com alguém que a conheça bem sobre como é celebrada e o que é adequado. Uma tradução sozinha não basta.
+1. **Pergunte primeiro.** Pergunte o que a pessoa gostaria de assinalar e que dias são importantes para ela. Deixe-a escolher a ocasião, ou nenhuma.
+2. **Use materiais, não símbolos.** Papel, folhas, tecido e sementes servem para quase qualquer estação. Evite símbolos religiosos ou culturais, a não ser que conheça o seu significado e a pessoa os acolha com gosto.
+3. **Pergunte a alguém dessa tradição.** Se quiser mesmo fazer um trabalho ligado a uma festa em particular, pergunte a quem a conhece bem como é assinalada e o que é apropriado. Uma tradução por si só não basta.
 4. **Deixe a escolha em aberto.** Ofereça duas ou três opções e aceite um não.
 
 ## Que versões mais fáceis pode experimentar?
 
-- **Sentado.** A maioria dos artesanatos sazonais funciona numa mesa. Deixe os materiais ao alcance.
-- **Mais fácil de agarrar.** Use papel mais grosso e ferramentas com cabo mais largo. Dobre o cartão antecipadamente, ou corte as tiras da corrente previamente.
-- **Visão reduzida.** Escolha papel colorido com bom contraste e uma imagem grande em cada cartão.
-- **Menos escolhas.** Ofereça duas cores, ou uma folha e um vaso. Use um exemplo pronto para copiar.
-- **Mais curto.** Cole previamente o primeiro elo ou a primeira folha, para que a pessoa só acrescente a última peça.
-- **Sem palavras.** Mostre dois exemplos prontos e observe um gesto de alcançar ou um olhar.
+- **Sentado.** A maioria dos trabalhos sazonais funciona numa mesa. Coloque os materiais ao alcance.
+- **Mais fácil de pegar.** Use papel mais grosso e ferramentas mais largas. Dobre o cartão antecipadamente, ou corte já as tiras da corrente.
+- **Visão reduzida.** Escolha papel vivo com forte contraste, e uma imagem grande em cada cartão.
+- **Menos escolhas.** Ofereça duas cores, ou uma folha e um vaso. Use um exemplar acabado como modelo.
+- **Mais curto.** Cole de antemão o primeiro elo ou a primeira folha, para que a pessoa acrescente apenas a última peça.
+- **Sem falar.** Mostre dois exemplos acabados e observe se a pessoa estende a mão ou olha para algo.
 
-## Notas de segurança para artesanatos sazonais
+## Notas de segurança para trabalhos sazonais
 
-- **Luzes.** Use luzes LED ou a pilhas em lanternas e guirlandas de papel. Não use velas perto de papel, tecido ou plantas secas.
-- **Decorações.** Não use rebuçados, nem frutos ou comidas artificiais, como decoração. Algumas pessoas que vivem com demência podem confundi-los com comida verdadeira. A [orientação sobre festas](https://www.alz.org/help-support/caregiving/holidays) da Alzheimer's Association também refere que as luzes intermitentes podem ser confusas.
-- **Peças pequenas.** Mantenha botões, contas, pequenos enfeites e sementes soltas fora do alcance de crianças com menos de três anos. A [página sobre prevenção de engasgamento do HealthyChildren.org](https://www.healthychildren.org/English/health-issues/injuries-emergencies/pages/choking-prevention.aspx) indica as peças pequenas entre as causas comuns de engasgamento.
+- **Luzes.** Use luzes LED ou a pilhas em lanternas e grinaldas de papel. Não use velas perto de papel, tecido ou plantas secas.
+- **Decorações.** Não use rebuçados, nem fruta ou comida artificiais, como decoração. Algumas pessoas que vivem com demência podem tomá-los por comida real. As [orientações sobre festas](https://www.alz.org/help-support/caregiving/holidays) da Alzheimer's Association também notam que as luzes intermitentes podem ser confusas.
+- **Peças pequenas.** Mantenha botões, contas, pequenos enfeites e sementes soltas fora do alcance de crianças com menos de três anos. A [página sobre prevenção de asfixia da HealthyChildren.org](https://www.healthychildren.org/English/health-issues/injuries-emergencies/pages/choking-prevention.aspx) indica as peças pequenas entre as causas comuns de engasgamento.
 - **Plantas.** Não prove nem toque em plantas ou bagas que não consiga identificar. Lave as mãos depois de mexer em terra ou seiva.
-- **Ao ar livre.** Verifique a existência de carraças, o sol e picadas de insetos depois de passar algum tempo lá fora.
+- **Ao ar livre.** Verifique a presença de carraças, o sol e picadas de insetos depois de estar no exterior.
 
-## Se não estiver a resultar
+## Se não estiver a funcionar
 
-- **O dia está corrido.** Leve o artesanato para uma divisão tranquila e mantenha-o curto. Uma única folha ou um cartão já são uma sessão completa.
-- **Nota-se frustração.** Pare e ofereça um descanso ou um passeio. Um artesanato sazonal pode ser acabado noutro dia.
-- **A pessoa não quer fazer nada.** Sentem-se juntos e observem a estação. Falem sobre o que vêem lá fora. Isso também conta.
+- **O dia está agitado.** Mude o trabalho para uma sala sossegada e mantenha-o curto. Uma única folha ou um cartão são uma sessão completa.
+- **A frustração nota-se.** Pare e ofereça um descanso ou uma caminhada. Um trabalho sazonal pode ser terminado noutro dia.
+- **A pessoa não quer fazer nada.** Sente-se com a pessoa e olhe para a estação. Fale sobre o que se vê lá fora. Isso conta.
 
-## Tornar o dia mais calmo
+## Tornar o dia calmo
 
-As festas podem trazer barulho, multidões e alterações à rotina. Planeie o dia em torno da rotina habitual da pessoa e, se puder, faça-o mais pequeno. Distribua tarefas simples, como dobrar guardanapos ou lavar legumes, e deixe uma divisão tranquila preparada caso o dia se torne demasiado. As chamadas de vídeo podem permitir que familiares distantes participem sem se juntar a uma multidão.
+As festas podem trazer barulho, multidões e uma mudança na rotina habitual. Planeie em torno da rotina habitual da pessoa e, se puder, faça o dia mais pequeno. Distribua tarefas simples, como dobrar guardanapos ou lavar legumes, e tenha uma sala sossegada pronta se o dia ficar demasiado. As videochamadas podem permitir que a família distante participe sem se juntar a uma multidão.
 
-## Fazer com uma pessoa idosa ou com alguém que vive com demência
+## Fazer com um adulto mais velho ou com alguém que vive com demência
 
-Os artesanatos sazonais podem ser uma forma suave de assinalar uma época do ano com uma pessoa idosa, incluindo alguém que vive com demência. Escolha um artesanato familiar, como um cartão ou uma estampa de folhas, e mantenha-o num único passo. Deixe a pessoa escolher as cores ou pressionar a folha. Fotografias antigas de estações passadas podem iniciar uma conversa, e o [guia sobre reminiscência](/activities/reminiscence/) explica como falar do passado sem fazer perguntas como num teste. Cantar uma canção da época, o que a Alzheimer's Association [sugere](https://www.alz.org/help-support/caregiving/holidays), é outra forma de participar.
+Os trabalhos sazonais podem ser uma forma suave de assinalar uma época do ano com um adulto mais velho, incluindo alguém que vive com demência. Escolha um trabalho familiar, como um cartão ou uma impressão de folhas, e mantenha-o num só passo. Deixe a pessoa escolher as cores ou pressionar a folha. Fotografias antigas de estações passadas podem começar uma conversa, e o [guia de reminiscência](/activities/reminiscence/) explica como falar do passado sem transformar a conversa num teste. Cantar uma canção da estação, o que a Alzheimer's Association [sugere](https://www.alz.org/help-support/caregiving/holidays), é outra forma de participar.
 
-Se a pessoa recebeu um diagnóstico recentemente, ou ainda se está a habituar a um novo lugar de cuidados, o nosso guia sobre [o período após o diagnóstico de demência](/caregiving/after-dementia-diagnosis/) pode ajudar.
+Se a pessoa tiver recebido um diagnóstico recentemente, ou ainda estiver a habituar-se a um novo contexto de cuidados, o nosso guia sobre [depois de um diagnóstico de demência](/caregiving/after-dementia-diagnosis/) pode ajudar.
 
-O Creative Activities não é terapia. Os artesanatos sazonais são uma forma de reparar na época do ano e criar algo juntos.
+Creative Activities não é terapia. Os trabalhos sazonais são uma forma de dar conta da época do ano e fazer algo em conjunto.

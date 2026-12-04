@@ -1,27 +1,32 @@
 ---
-title: "Mga Pampakalmang Gawain para sa Bata: Tahimik na Malikhaing Ideya"
-seoTitle: "Tahimik na Pampakalmang Gawain para sa Bata"
-description: "Tahimik na malikhaing gawain para sa bata: pagkukulay, dahan-dahang pagpunit ng papel, pagguhit sa saliw ng musika, play dough at banayad na paghinga, bilang pagpipilian."
+title: "Mga Aktibidad para Kumalma ang mga Bata: Tahimik na Malikhaing Ideya para Magpahinga"
+seoTitle: "Tahimik na Aktibidad para Kumalma ang mga Bata"
+description: "Tahimik na malikhaing aktibidad para sa mga batang magpapahinga: pangkulay, mabagal na pagpunit ng papel, pagguhit habang may musika, play dough at mahinahong paghinga, na iniaalok bilang pagpipilian."
 section: kids
 order: 60
 updated: 2026-11-15
-translatedFrom: 2026-11-15
 published: 2026-11-15
+translatedFrom: 2026-11-15
 summary: >-
-  May mga batang mas gustong gumawa ng tahimik at mabagal na aktibidad sa dulo ng abalang araw. Nag-aalok ang gabay na ito ng lima: pagkukulay habang tumutugtog ang tahimik na musika, dahan-dahang pagpunit ng papel, pagguhit sa saliw ng musika, play dough, at banayad na paghinga gamit ang straw sa isang baso ng tubig. Bawat isa ay pagpipilian na maaaring tanggapin o tanggihan ng bata. Angkop ang mga ito para sa mga batang mula mga 3 taong gulang pataas, kasama ang isang nasa hustong gulang, at hindi ito panggamot.
+  May mga batang nag-eenjoy sa tahimik at mabagal na gawain sa dulo ng abalang
+  araw. Nag-aalok ang gabay na ito ng lima: pangkulay habang may tahimik na
+  musika, mabagal na pagpunit ng papel, pagguhit habang may musika, play dough at
+  mahinahong paghinga gamit ang straw at mga bula. Bawat isa ay pagpipiliang
+  maaaring tanggapin o tanggihan ng bata. Angkop ang mga ito sa mga batang mula
+  mga 3 pataas, may adultong nasa malapit, at hindi ito mga paggamot.
 keyPoints:
-  - "Mag-alok ng tahimik na aktibidad bilang pagpipilian. Maaaring tumanggi ang bata, at tumigil kayo kapag tumigil na ang bata."
-  - "Ang pagkukulay, pagpunit ng papel at pagguhit sa saliw ng musika ay kailangan lang ng papel, krayola at tahimik na silid."
+  - "Mag-alok ng tahimik na aktibidad bilang pagpipilian. Maaaring tumanggi ang bata, at titigil ka kapag tumigil sila."
+  - "Ang pangkulay, pagpunit ng papel at pagguhit habang may musika ay kailangan lang ng papel, krayola at tahimik na silid."
   - "Hindi dapat isubo ang play dough. Ang gawang-bahay na dough ay may trigo at asin, kaya tingnan muna kung may allergy."
-  - "Ang paghinga gamit ang bula ay nangangailangan ng straw sa baso ng tubig, at dapat laging may nasa hustong gulang na nagbabantay."
-  - "Ito ay karaniwang paraan ng pagsasama-sama sa tahimik na oras. Hindi ito panggamot sa anumang kondisyon."
+  - "Kailangan ng straw sa tasang may tubig ang paghinga sa mga bula, at dapat may adultong nagbabantay sa lahat ng oras."
+  - "Ito ay karaniwang paraan ng pagpapalipas ng tahimik na oras nang magkasama. Hindi ito mga paggamot sa anumang kondisyon."
 faq:
-  - q: "Mapipigilan ba ng mga aktibidad na ito ang bata sa pagkabagabag?"
-    a: "Walang aktibidad ang maipapangako na gagawa niyan. Ito ay mga tahimik na gawaing maaaring ikasiya. May mga batang pumipili ng mga ito kapag gusto nila ng banayad na gagawin, at may mga ayaw. Mag-alok ng mga ito bilang pagpipilian, at tanggapin ang anumang pasya ng bata."
-  - q: "Puwede bang gamitin ang mga pampakalmang aktibidad bilang parusa?"
-    a: "Hindi. Kapag ginawang parusa ang tahimik na aktibidad, nagiging bagay ito na gustong iwasan ng bata. Mag-alok ito bilang bagay na kaaya-aya, sa panahong handa ang bata, at huwag kailanman bilang paraan para pigilan ang bata sa ibang ginagawa."
-  - q: "Paano kung madalas mabagabag ang anak ko? Kanino ako dapat kumonsulta?"
-    a: "Kausapin ang sarili ninyong clinician ng bata, tulad ng family doctor, pediatrician o health team ng paaralan. Hindi kapalit ng usapang iyon ang tahimik na aktibidad."
+  - q: "Mapipigilan ba ng mga aktibidad na ito ang pagkabagabag ng bata?"
+    a: "Walang aktibidad ang maipapangako na gagawa niyan. Mga tahimik na bagay ang mga ito na maaaring pagsaluhan. May ilang batang pumipili ng mga ito kapag gusto nila ng banayad na gagawin, at may ilang hindi. Mag-alok ng mga ito bilang pagpipilian, at tanggapin ang anumang pasya ng bata."
+  - q: "Ayos lang bang gamitin ang mga aktibidad na pampakalma bilang parusa?"
+    a: "Hindi. Kapag ginawang kapalit na parusa ang tahimik na aktibidad, nagiging bagay na iiwasan ito. Mag-alok ito bilang bagay na kaaya-aya, sa oras na handa ang bata, at hindi kailanman bilang paraan para pigilan silang gumawa ng ibang bagay."
+  - q: "Paano kung madalas mabagabag ang anak ko? Kanino ako dapat magtanong?"
+    a: "Kausapin ang sariling clinician ng iyong anak, gaya ng family doctor, pediatrician o health team ng paaralan. Hindi kapalit ng usapang iyon ang tahimik na aktibidad."
 sources:
   - title: "Choking"
     publisher: "Nemours KidsHealth"
@@ -38,120 +43,120 @@ health: false
 crisisRoute: false
 ---
 
-Gusto ng ilang bata ang tahimik at mabagal na gawain sa dulo ng abalang araw, o kapag gusto lang nila ng banayad na libangan. Limang ideya ang iniaalok ng gabay na ito, at halos papel, krayola, kaunting play dough at tahimik na silid lang ang kailangan. Bawat isa ay pagpipilian. Puwedeng tanggapin ng bata, baguhin o tanggihan, at tumigil kayo kapag tumigil na ang bata.
+May mga batang gustong tahimik at mabagal na gawain sa dulo ng abalang araw, o kapag gusto lang nila ng banayad na pagkakaabalahan. Ang gabay na ito ay nag-aalok ng limang ideya na halos papel, krayola, kaunting play dough at tahimik na silid lang ang kailangan. Bawat isa ay isang pagpipilian. Maaaring tanggapin ito ng bata, baguhin o tanggihan, at titigil ka kapag tumigil sila.
 
-Ang gabay na ito ay para sa mga magulang, lolo at lola, at tagapag-alaga ng batang mula mga 3 taong gulang pataas. Puwedeng sumali ang mas batang bata sa tulong ng nasa hustong gulang, pero panatilihing maikli at malapit ang mga aktibidad.
+Para ang gabay na ito sa mga magulang, lolo at lola, at tagapag-alaga ng mga batang mula mga 3 pataas. Maaaring sumali ang mas batang bata sa tulong ng adulto, ngunit panatilihing maikli ang aktibidad at nasa malapit.
 
-## Para kanino ang mga ito
+## Para kanino ito angkop?
 
-Angkop ang mga ideyang ito sa batang mahilig magkulay, gumuhit, magpunit ng papel o pumisil ng dough, at sa batang gusto ng tahimik at inaasahang gawain. Maaari ring angkop ito sa batang pagod, sa batang kakalaro lang nang maingay, o sa batang gustong nasa tabi ninyo nang walang maraming usapan. Kayo ang nakakakilala sa inyong anak. Mag-alok ng isang ideya sa bawat pagkakataon, at pansinin kung ano ang pinipili niya.
+Angkop ang mga ideyang ito sa mga batang nag-eenjoy magkulay, gumuhit, magpunit ng papel o pisil-pisilin ang dough, at sa mga batang mahilig sa tahimik at inaasahang gawain. Maaaring angkop ang mga ito sa batang pagod, sa batang kaka-laro lang nang maingay, o sa batang gustong nasa tabi mo nang walang masyadong usapan. Ikaw ang nakakakilala sa anak mo nang pinakamabuti. Mag-alok ng isang ideya sa isang pagkakataon, at pansinin kung ano ang pinipili nila.
 
-Hindi ito mga panggamot, at wala silang ipinapangakong tiyak na resulta. Ordinaryong paraan lang ang mga ito ng paggugol ng tahimik na oras nang magkasama.
+Hindi mga paggamot ang mga ideyang ito, at wala silang ipinapangakong partikular na resulta. Karaniwang paraan ang mga ito ng pagpapalipas ng tahimik na oras nang magkasama.
 
-## Mga batayang tuntunin
+## Mga pangunahing tuntunin
 
-- **Mag-alok, huwag magutos.** Sabihin ang, "Gusto mo bang magkulay nang kaunti?" sa halip na "Kailangan mong kumalma."
-- **Puwedeng tumanggi ang bata.** Kung tumanggi siya, mag-alok ng iba o iwan muna para sa ibang pagkakataon.
-- **Tumigil kapag tumigil ang bata.** Huwag ituloy dahil may plano kayong mas mahabang sesyon.
-- **Huwag kailanman gawing parusa.** Dapat maging bagay na maaaring ikasiya ng bata ang tahimik na aktibidad, hindi bagay na mawawala sa kanya.
-- **May nasa hustong gulang sa malapit.** Manatiling abot-kamay sa anumang aktibidad na may tubig, play dough, straw o maliliit na piraso.
-- **Hindi nakalalason at madaling hugasan.** Maghanap ng malinaw na label na hindi nakalalason sa krayola, pintura at dough. Gumagamit ang Art and Creative Materials Institute ng selyong Approved Product sa mga nasuring materyales sa sining.
+- **Mag-alok, huwag mag-utos.** Sabihing, "Gusto mo bang magkulay nang kaunti?" sa halip na "Kailangan mong kumalma."
+- **Puwedeng tumanggi ang bata.** Kung tumanggi sila, mag-alok ng iba o iwan muna para sa ibang panahon.
+- **Tumigil kapag tumigil ang bata.** Huwag ituloy dahil may plano kang mas mahabang sesyon.
+- **Huwag kailanman gawing parusa.** Dapat maging bagay na puwedeng i-enjoy ng bata ang tahimik na aktibidad, hindi bagay na mawawala sa kanila.
+- **May adultong nasa malapit.** Manatili sa abot para sa anumang aktibidad na may tubig, play dough, straw o maliliit na piraso.
+- **Non-toxic at madaling hugasan.** Maghanap ng malinaw na label na non-toxic sa krayola, pintura at dough. Gumagamit ang Art and Creative Materials Institute ng selyong Approved Product sa mga nasuring materyales sa sining.
 
-## Pagkukulay habang tumutugtog ang tahimik na musika
+## Pangkulay habang may tahimik na musika
 
-**Ang kailangan:** ilang malalaking papel, o pahinang pangkulay; krayola o colored pencil; isang tahimik na kanta o malambot na instrumental na musika na pinatutugtog nang mahina.
-
-**Mga hakbang:**
-
-1. Pumili ng larawan o blangkong papel. Hayaang pumili ang bata ng mga kulay.
-2. Patugtugin nang mahina ang tahimik na musika, o umupo nang walang musika.
-3. Magkulay sa tabi ng bata, at gumuhit din ng sarili ninyo kung gusto ninyo.
-4. Magtanong ng isang bukas na tanong, tulad ng, "Anong kulay ang musika?" at maghintay.
-5. Tumigil kapag tumigil ang bata, at ibalik nang magkasama ang krayola sa kahon.
-
-**Mas madaling bersyon:** Gumamit ng malaki at simpleng balangkas na may makapal na linya. Mag-alok ng tatlong krayola sa halip na buong kahon.
-
-**Mas payapang bersyon:** Gumamit ng isang kulay at blangkong papel. Hayaang iguhit ng bata ang anumang gusto niya, o punuin nang dahan-dahan ang pahina ng isang hugis.
-
-## Dahan-dahang pagpunit ng papel
-
-**Ang kailangan:** papel na may kulay na tissue o manipis na craft paper; mangkok o tray para sa mga piraso; karton at glue stick, kung gusto ng bata na gumawa ng larawan.
+**Kailangan:** ilang malalaking papel, o pahinang pangkulay; krayola o colored pencil; isang tahimik na kanta o malambot na instrumental na musika na pinatutugtog nang mahina.
 
 **Mga hakbang:**
 
-1. Punitin ang papel sa mahaba at mabagal na piraso, isa-isa. Hayaang ang bata ang magtakda ng bilis.
-2. Ayusin ang mga piraso sa mangkok ayon sa kulay, o hayaang magkahalo.
-3. Kung gusto ng bata na gumawa ng larawan, idikit ang mga piraso sa karton sa anumang disenyo.
-4. Tumigil kapag tumigil ang bata. Puwedeng itabi ang mga piraso para sa ibang araw.
+1. Pumili ng larawan o blangkong papel. Hayaang ang bata ang pumili ng mga kulay.
+2. Magpatugtog ng tahimik na musika sa mahinang volume, o umupo nang walang musika.
+3. Magkulay sa tabi ng bata, at gumawa ng sarili mong larawan kung gusto mo.
+4. Magtanong ng isang bukas na tanong, gaya ng "Anong kulay ang musika?" at maghintay.
+5. Tumigil kapag tumigil ang bata, at ibalik nang magkasama ang mga krayola sa kahon.
 
-**Mas madaling bersyon:** Punitin nang maaga ang papel sa mga piraso, at hayaang ang bata ang magdikit.
+**Mas madaling bersyon:** Gumamit ng malaki at payak na balangkas na may makapal na linya. Mag-alok ng tatlong krayola sa halip na buong kahon.
 
-**Mas payapang bersyon:** Punitin ang isang kulay lang, at dahan-dahan, gamit ang dalawang kamay.
+**Mas kalmadong bersyon:** Gumamit ng isang kulay at blangkong papel. Hayaang iguhit ng bata ang anumang gusto nila, o punan nang dahan-dahan ang pahina ng iisang hugis.
 
-## Pagguhit sa saliw ng musika
+## Mabagal na pagpunit ng papel
 
-**Ang kailangan:** papel; krayola o marker; isang piraso ng musikang may malinaw na indayog o mabagal at malambing na himig.
+**Kailangan:** isang papel na may kulay na tissue o manipis na craft paper; mangkok o tray para sa mga piraso; karton at glue stick, kung gusto ng bata gumawa ng larawan.
 
 **Mga hakbang:**
 
-1. Patugtugin nang mahina ang musika.
-2. Hilingin sa bata na gumuhit habang nakikinig. Gumuhit din kayo, o umupo lang nang tahimik.
-3. Magtanong, "Tumataas ba o bumababa ang musika?" at hayaang sumagot ang bata sa pamamagitan ng isang linya.
+1. Punitin ang papel sa mahahaba at mabagal na guhit, isa-isa. Hayaang ang bata ang magtakda ng bilis.
+2. Ayusin ang mga guhit sa mangkok ayon sa kulay, o hayaang magkahalo.
+3. Kung gusto ng bata gumawa ng larawan, idikit ang mga guhit sa karton sa anumang disenyo.
+4. Tumigil kapag tumigil ang bata. Maaaring itabi ang mga guhit para sa ibang araw.
+
+**Mas madaling bersyon:** Punitin nang maaga ang papel sa mga guhit, at hayaang idikit ng bata.
+
+**Mas kalmadong bersyon:** Isang kulay lang ang punitin, at dahan-dahang punitin gamit ang dalawang kamay.
+
+## Pagguhit habang may musika
+
+**Kailangan:** papel; krayola o marker; isang piraso ng musikang may malinaw na tibok o mabagal at malambot na himig.
+
+**Mga hakbang:**
+
+1. Patugtugin ang musika sa mahinang volume.
+2. Sabihin sa bata na gumuhit habang nakikinig. Gumuhit ka rin, o umupo nang tahimik.
+3. Itanong, "Pataas ba o pababa ang musika?" Hayaang sumagot ang bata gamit ang linya.
 4. Tumigil pagkatapos ng isa o dalawang piyesa ng musika, o kapag handa na ang bata.
 
-Para sa buong hakbang, tingnan ang [Pagguhit sa saliw ng musika](/activity/draw-to-music/).
+Para sa buong hakbang, tingnan ang [gumuhit habang may musika](/activity/draw-to-music/).
 
-**Mas madaling bersyon:** Gumuhit ng isang linya sa bawat ilang segundo ng musika, at hayaang punuin ng bata ang mga puwang.
+**Mas madaling bersyon:** Gumuhit ng isang linya sa bawat ilang segundo ng musika, at hayaang punuan ng bata ang mga puwang.
 
-**Mas payapang bersyon:** Patugtugin ang mas mahinang musika, o walang musika, at gumuhit habang tumitingin sa papel.
+**Mas kalmadong bersyon:** Patugtugin ang mas tahimik na musika, o wala, at gumuhit habang tinitingnan ang papel.
 
 ## Play dough
 
-Mabuting tahimik na aktibidad ang play dough para sa maraming bata, pero kailangan itong ingatan. Karaniwang gawa sa harina, asin at tubig ang gawang-bahay na dough, at may trigo ang harina. Kabilang ang trigo sa mga karaniwang allergen sa pagkain na nakalista ng Food Allergy Research and Education. Magtanong muna sa pamilya bago gumawa o gumamit ng anumang dough, at bumili ng komersyal na dough na may label na hindi nakalalason kung mas gusto ninyo.
+Mabuting tahimik na aktibidad ang play dough para sa maraming bata, pero kailangan ng pag-iingat. Karaniwang gawa sa harina, asin at tubig ang dough na gawang-bahay, at may trigo ang harina. Kabilang ang trigo sa mga karaniwang food allergen na nakalista ng Food Allergy Research and Education. Magtanong muna sa pamilya bago gumawa o gumamit ng anumang dough, at bumili ng komersyal na dough na may label na non-toxic kung mas gusto mo.
 
-**Ang kailangan:** kaunting play dough, sa tray o banig; rolling pin o mapurol na kasangkapan; ilang ligtas na hugis, tulad ng plastik na cookie cutter.
+**Kailangan:** kaunting play dough, sa tray o banig; rolling pin o mapurol na kagamitan; ilang ligtas na hugis, gaya ng plastik na cookie cutter.
 
 **Mga hakbang:**
 
 1. Ilagay ang dough sa tray. Ipakita sa bata kung paano pisilin, igulong at patagin ito.
-2. Hayaang pindutin ng bata ang hugis sa dough, o gumawa ng bola.
-3. Magtanong kung anong hugis ang gusto niyang gawin, at hayaang siya ang pumili.
-4. Ilagay ang dough sa lalagyang hindi nakapapasok ang hangin kapag tapos na ang bata.
+2. Hayaan silang magdiin ng hugis sa dough, o gumawa ng bilog.
+3. Itanong kung anong hugis ang gusto nilang gawin, at hayaang sila ang pumili.
+4. Ilagay ang dough sa lalagyang may takip na hindi nakakalusot ng hangin kapag tapos na ang bata.
 
-**Mga paalala sa kaligtasan:** Hindi ito dapat kainin o isubo. Huwag ibigay sa batang wala pang 3 taong gulang, na maaaring isubo ito. Ilayo sa mga wala pang 3 taong gulang ang maliliit na hugis at kasangkapan, at maghugas ng kamay pagkatapos maglaro.
+**Mga paalala sa kaligtasan:** Hindi para kainin o isubo ang play dough. Huwag ibigay sa batang wala pang 3, na maaaring isubo ito. Ilayo sa mga batang wala pang 3 ang maliliit na hugis at kagamitan, at maghugas ng kamay pagkatapos maglaro.
 
 **Mas madaling bersyon:** Gumamit ng mas malaking piraso ng dough at isang malaking cutter. Hayaang pindutin ng bata ang dough gamit ang palad.
 
-**Mas payapang bersyon:** Panatilihin ang dough sa iisang kulay. Umupo nang tahimik at pisilin ang sarili ninyong piraso.
+**Mas kalmadong bersyon:** Panatilihin ang dough sa iisang kulay. Umupo nang tahimik at pisilin ang sarili mong piraso.
 
-## Banayad na paghinga gamit ang bula
+## Mahinahong paghinga na may mga bula
 
-Ang pag-ihip ng bula sa pamamagitan ng straw sa baso ng tubig ay masayang aktibidad. Kailangan ng nasa hustong gulang na malapit sa lahat ng oras.
+Ang pag-ihip ng bula sa pamamagitan ng straw sa tasang may tubig ay masayang aktibidad. Kailangan ng adultong laging nasa malapit.
 
-**Ang kailangan:** malinaw na baso na kalahati ang puno ng tubig; plastik na straw; isang nasa hustong gulang na uupo sa tabi ng bata.
+**Kailangan:** malinaw na tasa, kalahating puno ng tubig; plastik na straw; isang adultong uupo sa tabi ng bata.
 
 **Mga hakbang:**
 
-1. Punuan ng kaunting tubig ang baso. Ilagay ang straw sa baso, na ang dulo nito ay bahagyang nasa ilalim ng ibabaw.
-2. Ipakita sa bata kung paano humihip nang dahan-dahan sa straw para makagawa ng maliliit na bula.
-3. Hayaang sumubok ang bata nang ilang beses, saka huminto. Huminto sandali sa pagitan ng mga pagsubok.
-4. Ibuhos ang tubig pagkatapos ng aktibidad, at ilayo ang straw sa mukha ng bata kapag hindi ginagamit.
+1. Punuin ng kaunting tubig ang tasa. Ilagay ang straw sa tasa, na ang dulo ay nasa ilalim lang ng ibabaw.
+2. Ipakita sa bata kung paano humihip nang marahan sa straw, para makagawa ng maliliit na bula.
+3. Hayaan silang subukan nang ilang beses, saka tumigil. Magpahinga sa pagitan ng mga pagsubok.
+4. Ibuhos ang tubig kapag tapos na ang aktibidad, at ilayo ang straw sa mukha ng bata kapag hindi ginagamit.
 
-**Mga paalala sa kaligtasan:** Manatili sa tabi ng bata sa buong aktibidad. Gumamit lang ng maikling plastik na straw na may baso ng tubig. Huwag hayaang uminom ang bata mula sa baso, at huwag hayaang humihip ang bata gamit ang straw sa bibig nang walang nagbabantay.
+**Mga paalala sa kaligtasan:** Manatili sa bata sa buong aktibidad. Gumamit lang ng maikling plastik na straw na may tasang tubig. Huwag hayaang uminom ang bata mula sa tasa, at huwag hayaang humihip ang bata gamit ang straw sa bibig nang walang nagbabantay.
 
-**Mas madaling bersyon:** Hayaang may nasa hustong gulang na humawak ng baso habang humihip ang bata. Alisin ang straw at humihip ng malambot na bula sa ibabaw ng plato.
+**Mas madaling bersyon:** Hayaang may adultong humawak ng tasa habang humihihip ang bata. Laktawan ang straw at humihip ng malalambot na bula sa plato.
 
-**Mas payapang bersyon:** Mag-alok ng isa o dalawang hinga, saka tumigil. Sapat na ang iisang bula.
+**Mas kalmadong bersyon:** Mag-alok ng isa o dalawang hinga, at saka tumigil. Sapat na ang isang bula.
 
-## Paggawa nito kasama ang lolo o lola
+## Pagsasagawa kasama ang lolo o lola
 
-Puwedeng magbasa nang tahimik ang lolo o lola habang nagkukulay ang bata, o gumuhit sa kabilang dulo ng mesa. Ang lolo o lolang nakatira nang malayo ay puwedeng magkulay ng parehong larawan habang nasa tawag, at ipapakita ng bata ang kanyang pahina. Para sa karagdagang ideya na gagawin nang magkasama, tingnan ang seksiyong [mga ideyang magkasama](/together/).
+Maaaring magbasa nang tahimik ang lolo o lola habang nagkukulay ang bata, o gumuhit sa kabilang dulo ng mesa. Ang lolo o lola na malayo ang tinitirhan ay maaaring magkulay ng parehong larawan habang nasa tawag, habang hawak ng bata ang kanyang pahina. Para sa mas maraming ideyang magagawa nang magkasama, tingnan ang seksiyong [mga ideya nang magkasama](/together/).
 
-## Kung hindi ito gumagana
+## Kung hindi gumagana
 
 - **Tumatanggi ang bata.** Tanggapin ito. Mag-alok ng ibang ideya sa ibang panahon, o umupo na lang nang magkasama.
-- **Lalong nabagabag ang bata.** Itigil ang aktibidad at bigyan siya ng espasyo. Manatiling malapit at kausapin siya nang mahinahon. Kung madalas mangyari ito, kumonsulta sa clinician ng inyong anak.
-- **Isinusubo ng bata ang dough o krayola.** Alisin ang bagay at itigil. Mag-alok ng ligtas na bagay na mahahawakan.
-- **Gusto pa ring magpatuloy ng bata.** Tumigil sa oras na pinlano ninyo, at sabihin kung ano ang susunod. Iwan ang mga materyales para sa ibang pagkakataon.
+- **Lalong nabagabag ang bata.** Itigil ang aktibidad, at bigyan sila ng espasyo. Manatili sa malapit at kausapin nang mahinahon. Kung madalas mangyari ito, kausapin ang sariling clinician ng iyong anak.
+- **Isinubo ng bata ang dough o krayola.** Alisin ang bagay, at tumigil. Mag-alok ng ligtas na bagay na mahahawakan.
+- **Gustong ituloy ng bata.** Tumigil kapag nakaplano nang tumigil, at sabihin kung ano ang susunod. Itabi ang mga materyales para sa ibang panahon.
 
-Kung may tanong kayo tungkol sa kalusugan ng inyong anak, kumonsulta sa clinician niya. Hindi kapalit ng usapang iyon ang mga aktibidad na ito.
+Kung may tanong ka tungkol sa kalusugan ng bata, tanungin ang sariling clinician ng iyong anak. Hindi kapalit ng usapang iyon ang mga aktibidad na ito.

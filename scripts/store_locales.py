@@ -9,8 +9,9 @@ One file per app language holds its App Store and Google Play listing text, the
 and the store locale codes it fills (Spanish fills Mexico and Spain, for example).
 English stays in `metadata/app-store.en-US.json` and
 `metadata/google-play.en-US.json`. The check enforces the store limits, the
-brand name, keyword rules and our tone rules; it cannot judge translation
-quality. Like `release_metadata.py`, this never publishes anything.
+store name (each listing translates the US name, recorded in `name_from`;
+naming direction 2026-12-04), keyword rules and our tone rules; it cannot
+judge translation quality. Like `release_metadata.py`, this never publishes anything.
 """
 from __future__ import annotations
 
@@ -21,7 +22,12 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 FOLDER = ROOT / 'metadata/i18n'
-BRAND = 'Creative Activities'
+US_LISTING = ROOT / 'metadata/app-store.en-US.json'
+
+
+def us_store_name() -> str:
+    """The canonical US store name every localized name is translated from."""
+    return json.loads(US_LISTING.read_text(encoding='utf-8'))['name']
 
 # App language -> (App Store locales, Google Play locales). English is the
 # source and lives elsewhere.
@@ -115,8 +121,6 @@ def _text_errors(section: str, data: dict, limits: dict[str, int]) -> list[str]:
             errors.append(f'{section}.{key}: {len(value)} characters, maximum {limit}')
         elif any(mark in value for mark in FORBIDDEN_MARKS):
             errors.append(f'{section}.{key}: no exclamation marks')
-    if BRAND not in str(data.get('name', '')):
-        errors.append(f'{section}.name: must contain "{BRAND}"')
     return errors
 
 
@@ -155,8 +159,13 @@ def validate(language: str, data: dict) -> list[str]:
         errors.append(f'google_play_locales: must be {list(play_locales)}')
     if data.get('review') not in ('unreviewed', 'reviewed'):
         errors.append('review: "unreviewed" or "reviewed"')
+    if data.get('name_from') != us_store_name():
+        errors.append(f'name_from: must be "{us_store_name()}"; translate the '
+                      'current US store name into the name fields')
     store = data.get('app_store') or {}
     play = data.get('google_play') or {}
+    if store.get('name') != play.get('name'):
+        errors.append('name: the App Store and Google Play names differ')
     errors += _text_errors('app_store', store, APP_STORE_LIMITS)
     errors += _keyword_errors(store)
     errors += _text_errors('google_play', play, PLAY_LIMITS)

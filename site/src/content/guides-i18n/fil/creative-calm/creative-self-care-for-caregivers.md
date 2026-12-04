@@ -1,27 +1,27 @@
 ---
-title: "Malikhaing Pag-aalaga sa Sarili para sa mga Tagapag-alaga: Maikling Pahinga at Saan Humingi ng Tulong"
+title: "Malikhaing Pag-aalaga sa Sarili para sa mga Tagapag-alaga: Maikling Pahinga at Saan Hahanap ng Tulong"
 seoTitle: "Malikhaing Pag-aalaga sa Sarili: Pahinga at Suporta"
-description: "Maikling malikhaing pahinga para sa mga nag-aalaga ng iba, at paano humanap ng respite care at suporta, kasama ang libreng helpline at ruta para sa krisis."
+description: "Maikling malikhaing pahinga para sa mga nag-aalaga ng iba, at kung paano humanap ng respite care at suporta, kasama ang libreng helpline at crisis route para sa mga tagapag-alagang labis na nahihirapan."
 section: creative-calm
 order: 60
 published: 2026-11-15
 updated: 2026-11-15
 translatedFrom: 2026-11-15
 summary: >-
-  Kung nag-aalaga kayo ng isang tao, ang maikling malikhaing pahinga ay makapagbibigay ng ilang tahimik na minuto. Subukan ang isang sketch, isang pinatuyong dahon, paboritong kanta, o simpleng card para sa kaibigan, at huminto kapag gusto na. May respite care at suporta ding available. Sa US, libre at kumpidensyal ang Alzheimer's Association 24/7 Helpline, at makakapag-usap kayo roon tungkol sa respite at mga lokal na opsyon. Ang pag-aalaga sa sarili ay bahagi ng pag-aalaga sa iba.
+  Kung nag-aalaga kayo ng isang tao, makapagbibigay sa inyo ng ilang tahimik na minuto ang maiikling malikhaing pahinga. Subukan ang sketch, pinatuyong dahon, paboritong awit o simpleng card para sa kaibigan, at huminto kapag gusto ninyo. May respite care at suporta rin. Sa US, libre at kumpidensyal ang 24/7 Helpline ng Alzheimer's Association, at makakapag-usap kayo roon tungkol sa respite at mga lokal na opsyon. Bahagi rin ng pag-aalaga sa iba ang pag-aalaga sa sarili.
 keyPoints:
-  - "Ang limang minutong malikhaing pahinga, gaya ng sketch o pinatuyong dahon, ay maaaring maging pansamantalang paghinto at hindi isa pang gawain."
-  - "Ang respite care ay maaaring ilang oras, isang araw, o mas mahabang pananatili, sa bahay o sa isang care setting. Magtanong nang maaga, hindi kapag nasa krisis na."
-  - "Humingi sa pamilya o mga kaibigan ng isang partikular na gawain. Karamihan sa mga tao ay gustong tumulong pero hindi alam kung ano ang maiaalok."
-  - "May libreng suporta: ang Alzheimer's Association 24/7 Helpline sa US, at ang Carers UK at Samaritans sa UK at Ireland."
-  - "Kung pakiramdam mong hindi mo na kayang magpatuloy, o may mga kaisipang saktan ang sarili mo, humingi agad ng tulong gamit ang seksyon tungkol sa krisis sa pahinang ito."
+  - "Ang limang minutong malikhaing pahinga, gaya ng sketch o pinatuyong dahon, ay maaaring maging pagpapahinga at hindi dagdag na gawain."
+  - "Maaaring ilang oras, isang araw, o mas mahabang pamamalagi ang respite care, sa bahay o sa care setting. Magtanong nang maaga, hindi sa panahon ng krisis."
+  - "Humingi sa pamilya o kaibigan ng isang tiyak na gawain. Karamihan ay gustong tumulong pero hindi alam kung ano ang maiaambag."
+  - "May libreng suporta: ang 24/7 Helpline ng Alzheimer's Association sa US, at ang Carers UK at Samaritans sa UK at Ireland."
+  - "Kung pakiramdam ninyo ay hindi na kayo makapagpapatuloy, o may mga kaisipang saktan ang sarili, humingi ng tulong ngayon gamit ang seksyong crisis sa pahinang ito."
 faq:
-  - q: "Ano ang mga senyales ng stress sa tagapag-alaga?"
-    a: "Kabilang sa mga karaniwang senyales ang pagod, pagkairita, hindi maayos na tulog, pakiramdam na malungkot o walang pag-asa, paglayo sa mga kaibigan, at paglaktaw sa sariling pagkain o medikal na pangangalaga. Ipinapayo ng Alzheimer's Association na kausapin ang doktor kung madalas mong mapansin ang ganitong mga senyales."
+  - q: "Ano ang mga senyales ng stress ng tagapag-alaga?"
+    a: "Kabilang sa karaniwang senyales ang pagod, pagkairita, hirap sa pagtulog, pakiramdam na malungkot o walang pag-asa, paglayo sa mga kaibigan, at paglaktaw sa sariling pagkain o pagpapagamot. Pinapayuhan ng Alzheimer's Association na kausapin ang doktor kung regular ninyong napapansin ang ganitong mga senyales."
   - q: "Paano ako makakahanap ng respite care?"
-    a: "Tumawag sa Alzheimer's Association 24/7 Helpline sa 1-800-272-3900, o gamitin ang Eldercare Locator sa eldercare.acl.gov o sa pagtawag sa 1-800-677-1116. Parehong makakaturo sa iyo ng mga lokal na serbisyo. Puwede ring manggaling ang respite sa pamilya, mga kaibigan, o mga volunteer."
+    a: "Tumawag sa 24/7 Helpline ng Alzheimer's Association sa 1-800-272-3900, o gamitin ang Eldercare Locator sa eldercare.acl.gov o sa pagtawag sa 1-800-677-1116. Parehong makakapagturo ng mga lokal na serbisyo. Maaari ring manggaling ang respite sa pamilya, kaibigan o boluntaryo."
   - q: "Paano kung pakiramdam ko ay hindi ko na kaya?"
-    a: "Humingi ng tulong ngayon, huwag hintayin ang krisis. Nakalista sa seksyon ng krisis sa ibaba ang mga libreng serbisyo ayon sa bansa. Sa emergency, tumawag sa lokal na emergency number ninyo."
+    a: "Humingi ng tulong ngayon, at huwag hintayin ang krisis. Nakalista sa seksyong crisis sa ibaba ang mga libreng serbisyo ayon sa bansa. Sa tunay na emergency, tawagan ang lokal na numero ng emergency."
 sources:
   - title: "Caregiver Stress"
     publisher: "Alzheimer's Association"
@@ -56,75 +56,75 @@ health: true
 crisisRoute: true
 ---
 
-Mahirap mag-alaga ng isang tao, at bahagi ng trabaho ang pag-aalaga rin sa sarili ninyo. Nag-aalok ang pahinang ito ng maikling malikhaing pahinga, at tumuturo sa totoong suporta kapag kailangan ninyo ng higit pa sa pahinga. Malikhaing gawain ang mga ito, hindi therapy. Kung kayo o ang taong inaalagaan ninyo ay may alalahanin sa kalusugan, makipag-usap po sa sarili ninyong doktor o lisensyadong propesyonal.
+Mahirap mag-alaga ng iba, at bahagi ng trabaho ang pag-aalaga sa sarili. Nag-aalok ang pahinang ito ng maiikling malikhaing pahinga, at tumuturo sa tunay na suporta kapag higit pa sa pahinga ang kailangan ninyo. Mga malikhaing aktibidad ito, hindi therapy. Kung kayo o ang taong inaalagaan ninyo ay may alalahanin sa kalusugan, kausapin ang sarili ninyong doktor o lisensyadong propesyonal.
 
-## Ano ang hitsura ng limang minutong malikhaing pahinga?
+## Ano ang itsura ng limang minutong malikhaing pahinga?
 
-Mahalaga ang maliliit na pahinga. Hindi nito maaalis ang pagod, pero makakatulong itong malampasan ang mahirap na hapon.
+Mahalaga ang maliliit na pahinga. Wala sa mga ito ang nakalulunas sa pagod, pero makatutulong ang mga ito para malampasan ang isang mahirap na hapon.
 
-- **Magpindot ng dahon.** Ilagay ang isang dahon sa pagitan ng mga pahina ng makapal na libro at balikan ito mamaya. May mga hakbang ang card na [press leaves and flowers](/activity/press-leaves-and-flowers/).
-- **Mag-sketch ng tanawin.** Iguhit ang isang bagay mula sa bintana, o sa mesa, gamit ang lapis. Hindi kailangang makita ito ng iba.
-- **Gumuhit ng pattern.** Ulitin ang isang simpleng hugis sa isang mahabang papel. Malinaw ang susunod na hakbang sa bawat pagkakataon sa card na [draw repeating patterns](/activity/draw-repeating-patterns/).
-- **Magpatugtog ng kantang gustong-gusto mo.** Ipikit ang mga mata, o dahan-dahang sumabay sa palo. Makakatulong ang card na [make a playlist together](/activity/make-a-playlist-together/) para makabuo ka ng isa.
-- **Sumulat ng maikling card.** Ilang linya para sa kaibigan, kasama ang simpleng drawing. Mabilis itong gawin gamit ang card na [make a greeting card](/activity/make-a-greeting-card/).
+- **Magpatuyo ng dahon.** Ilagay ang isang dahon sa pagitan ng mga pahina ng makapal na libro at balikan ito sa ibang pagkakataon. Nasa [card ng pagpapatuyo ng dahon at bulaklak](/activity/press-leaves-and-flowers/) ang mga hakbang.
+- **Mag-sketch ng tanawin.** Iguhit ang isang bagay mula sa bintana, o sa mesa, gamit ang lapis. Hindi kailangang makita ito ng sinuman.
+- **Gumuhit ng paulit-ulit na disenyo.** Ulitin ang isang simpleng hugis sa isang piraso ng papel. Nagbibigay ang [card ng pagguhit ng paulit-ulit na disenyo](/activity/draw-repeating-patterns/) ng malinaw na susunod na hakbang sa bawat pagkakataon.
+- **Tumugtog ng isang paboritong awit.** Ipikit ang mata, o tumapik nang tahimik. Makatutulong ang [card ng paggawa ng playlist nang sama-sama](/activity/make-a-playlist-together/) para makabuo ng isa.
+- **Sumulat ng maikling card.** Ilang linya sa kaibigan, may simpleng drawing. Mabilis itong gawin sa [card ng paggawa ng greeting card](/activity/make-a-greeting-card/).
 
 ## Paano naman ang mas mahabang pahinga?
 
-Maglaan ng isang oras, minsan o dalawang beses sa isang linggo, para sa isang bagay na walang layunin. Magpinta ng bato, mag-ayos ng bulaklak sa garapon, o humubog ng maliit na palayok mula sa luwad. Angkop para dito ang mga card na [paint a garden stone](/activity/paint-a-garden-stone/), [arrange flowers together](/activity/arrange-flowers-together/) at [shape a pinch pot](/activity/shape-a-pinch-pot/). Puwede kang gumawa mag-isa, o kasama ang taong inaalagaan mo kung gusto niya ito.
+Maglaan ng isang oras minsan o makalawang beses sa isang linggo para sa isang bagay na walang layunin. Magpinta ng bato, mag-ayos ng bulaklak sa garapon, o humubog ng maliit na paso mula sa clay. Angkop para dito ang mga card na [magpinta ng batong pang-hardin](/activity/paint-a-garden-stone/), [ayusin ang mga bulaklak nang sama-sama](/activity/arrange-flowers-together/) at [humubog ng pinch pot](/activity/shape-a-pinch-pot/). Maaari kayong gumawa nang mag-isa, o kasama ang taong inaalagaan ninyo kung nagugustuhan niya ito.
 
-Kung hindi ka maaaring umalis sa tabi ng taong inaalagaan mo, maaari pa ring maging pinagsasaluhan ang malikhaing pahinga. Puwedeng gawin nang magkatabi ang card na [sort buttons by color](/activity/sort-buttons-by-color/), o isang simpleng pattern sa isang papel.
+Kung hindi kayo makaalis sa tabi ng tao, maaari pa ring pagsaluhan ang pahinga. Puwedeng gawin nang magkatabi ang card na [pagbukud-bukurin ang mga butones ayon sa kulay](/activity/sort-buttons-by-color/) o isang simpleng disenyo sa papel.
 
 ## Mas magagaang pahinga
 
-- **Humiga.** Limang minuto nang nakapikit ang mga mata habang may paboritong kanta sa background.
-- **Mas kaunting pagpipilian.** Pumili ng isang kulay na lapis at isang papel. Sapat na iyon.
-- **Mababang enerhiya.** Umupo sa tabi ng bintana at bilangin ang mga ibon, o humawak ng makinis na bato.
-- **Mahinang paningin.** Gumamit ng malalaking marker at malaking papel, at ikuwento nang malakas ang ginagawa mo.
+- **Nakahiga.** Limang minuto nang nakapikit ang mata, may paboritong awit sa background.
+- **Kaunting pagpipilian.** Pumili ng isang kulay na lapis at isang papel. Sapat na iyon.
+- **Mababa ang enerhiya.** Umupo sa tabi ng bintana at bilangin ang mga ibon, o hawakan ang makinis na bato.
+- **Mahinang paningin.** Gumamit ng matapang na marker at malalaking papel, at ilarawan nang malakas ang ginagawa ninyo.
 
 ## Saan makakakuha ng respite care?
 
-Ang respite care ay panandaliang pag-aalaga sa taong inaalagaan ninyo, para makapagpahinga kayo. Inilalarawan ng [Alzheimer's Association](https://www.alz.org/help-support/caregiving/care-options/respite-care) ang tatlong karaniwang uri nito:
+Ang respite care ay panandaliang pag-aalaga sa taong inaalagaan ninyo, para makapagpahinga kayo. Inilalarawan ng [Alzheimer's Association](https://www.alz.org/help-support/caregiving/care-options/respite-care) ang tatlong karaniwang uri:
 
 | Uri | Ano ito |
 | --- | --- |
-| Tulong sa bahay | Darating sa tahanan ang isang kaibigan, kamag-anak, volunteer, o bayad na tagatulong |
-| Adult day center | Mga nakaplanong gawain sa grupo, kadalasan may sakay at pagkain |
-| Magdamag o maikling pananatili | Ang isang long-term care community ang mag-aalaga sa tao sa loob ng gabi o mas matagal pa |
+| Tulong sa bahay | Darating sa tahanan ang kaibigan, kamag-anak, boluntaryo o binabayarang katulong |
+| Adult day center | Mga planadong aktibidad sa grupo, kadalasan may sasakyan at pagkain |
+| Magdamag o maikling pamamalagi | Isang komunidad para sa pangmatagalang pangangalaga ang mag-aalaga sa tao sa isang gabi o higit pa |
 
-Maaaring walang bayad ang respite mula sa pamilya, mga kaibigan, o volunteer. Karaniwang sinisingil ang mga bayad na serbisyo kada oras, kada araw, o kada pananatili. Magtanong sa Helpline tungkol sa pondo at mga opsyon sa inyong lugar bago pa kailanganin. Subukang kumuha ng provider sa tahimik na panahon, para kilala ninyo sila kapag biglang kailangan ng pahinga.
+Maaaring walang bayad ang respite mula sa pamilya, kaibigan o boluntaryo. Kadalasang sinisingil kada oras, kada araw o kada pamamalagi ang mga binabayarang serbisyo. Itanong sa Helpline ang tungkol sa pondo at mga opsyon sa inyong lugar, bago pa ninyo kailanganin. Subukan ang isang provider sa tahimik na sandali, para kilala ninyo sila kapag biglang kailangan ang pahinga.
 
 ## Saan makakahanap ng suporta?
 
-- **Alzheimer's Association 24/7 Helpline: 1-800-272-3900.** Libre, kumpidensyal, at may tauhan sa buong araw at gabi ang linyang ito sa US. May tulong sa maraming wika sa pamamagitan ng bilingual na tauhan o serbisyo ng interpreter. Puwede kayong makipag-usap tungkol sa stress ng tagapag-alaga, mga opsyon sa respite, at mga lokal na programa. Hindi nagbibigay ng medikal na payo ang mga tauhan.
-- **Eldercare Locator: 1-800-677-1116 o eldercare.acl.gov.** Pampublikong serbisyo sa US na nagkokonekta sa inyo sa mga lokal na serbisyo para sa matatanda at kanilang pamilya.
-- **Mga support group ng Alzheimer's Association.** Ang mga grupo para sa tagapag-alaga, personal man o online, ay pinangungunahan ng sinanay na facilitator. Itanong sa Helpline kung alin ang malapit sa inyo.
+- **24/7 Helpline ng Alzheimer's Association: 1-800-272-3900.** Libre, kumpidensyal, at may staff sa buong oras ang linyang ito sa US. May tulong sa maraming wika sa pamamagitan ng bilingguwal na staff o serbisyo ng interpreter. Maaari ninyong pag-usapan ang stress ng tagapag-alaga, mga opsyon sa respite, at mga lokal na programa. Hindi nagbibigay ng medikal na payo ang mga staff.
+- **Eldercare Locator: 1-800-677-1116 o eldercare.acl.gov.** Pampublikong serbisyo sa US na nag-uugnay sa inyo sa mga lokal na serbisyo para sa nakatatanda at sa kanilang pamilya.
+- **Mga support group ng Alzheimer's Association.** Mga grupo para sa tagapag-alaga, nang personal at online, na pinangungunahan ng sinanay na facilitator. Itanong sa Helpline kung alin ang malapit sa inyo.
 - **Carers UK.** Impormasyon at payo para sa mga tagapag-alaga sa UK, kabilang ang tulong sa praktikal na bahagi ng pag-aalaga.
-- **Samaritans: 116 123 (UK at Ireland).** Libre, at bukas nang 24 oras sa isang araw, 365 araw sa isang taon, para sa sinumang nangangailangan ng makakausap.
+- **Samaritans: 116 123 (UK at Ireland).** Libre, bukas 24 oras sa isang araw, 365 araw sa isang taon, para sa sinumang gustong makipag-usap.
 - **Find A Helpline.** Naglilista ng mga libreng helpline sa maraming bansa, kapag hindi ninyo alam kung aling serbisyo ang tatawagan.
 
-## Paano humingi ng tulong sa pamilya at mga kaibigan?
+## Paano humingi ng tulong sa pamilya at kaibigan?
 
-Maging tiyak. Karamihan sa mga tao ay gustong tumulong pero hindi alam kung ano ang maiaalok.
+Maging tiyak. Maraming tao ang gustong tumulong pero hindi alam kung ano ang maiaambag.
 
-- **Gumawa ng listahan** ng mga gawaing puwedeng saluhin ng iba, at hayaan silang pumili ng isa.
-- **Magsimula sa maliit.** Isang hapon, o isang tawag sa telepono bawat linggo, ay magandang unang hiling.
-- **Itugma ang gawain sa tao.** Ang pinsang marunong magluto ay puwedeng magdala ng hapunan tuwing Huwebes. Ang kapitbahay na magaling sa mga papeles ay puwedeng tumulong sa mga dokumento.
+- **Gumawa ng listahan** ng mga gawaing maaaring akuin ng iba, at hayaang pumili ang mga tao ng isa.
+- **Magsimula sa maliit.** Isang hapon lang, o isang tawag sa telepono kada linggo, ay magandang unang hiling.
+- **Itugma ang gawain sa tao.** Ang pinsang marunong magluto ay maaaring magdala ng hapunan tuwing Huwebes. Ang kapitbahay na magaling sa mga papeles ay maaaring tumulong sa dokumento.
 - **Mag-text o mag-email** kung mahirap humingi nang harapan.
-- **Asahan ang ilang pagtanggi.** Subukang huwag itong dibdibin, at magtanong sa iba.
+- **Asahan ang ilang hindi.** Subukang huwag itong personalin, at magtanong sa iba.
 
 ## Kailan dapat humingi ng agarang tulong?
 
-Kung pakiramdam ninyong hindi na ninyo kayang magpatuloy, kung pakiramdam ninyong walang pag-asa, o kung may mga kaisipang saktan ang sarili ninyo, humingi ng tulong ngayon. Sa US, tumawag o mag-text sa 988 para maabot ang [988 Suicide & Crisis Lifeline](https://988lifeline.org/), libre at available nang 24 oras sa isang araw. Sa UK at Ireland, tumawag sa Samaritans sa 116 123. Sa ibang lugar, naglilista ang [Find A Helpline](https://findahelpline.com/) ng mga libreng serbisyo ayon sa bansa. Kung may taong nasa agarang panganib, tumawag sa lokal na emergency number.
+Kung pakiramdam ninyo ay hindi na kayo makapagpapatuloy, kung wala na kayong pag-asa, o kung may mga kaisipang saktan ang sarili, humingi ng tulong ngayon. Sa US, tumawag o mag-text sa 988 para maabot ang [988 Suicide & Crisis Lifeline](https://988lifeline.org/), libre at bukas 24 oras sa isang araw. Sa UK at Ireland, tumawag sa Samaritans sa 116 123. Sa iba pang lugar, naglilista ang [Find A Helpline](https://findahelpline.com/) ng mga libreng serbisyo ayon sa bansa. Kung may taong nasa agarang panganib, tawagan ang lokal na numero ng emergency.
 
-Makipag-usap sa doktor ninyo kung madalas ang mga senyales ng pagkapagod, kung nalulungkot kayo nang ilang linggo, o kung nahihirapan kayong makayanan ang sitwasyon. Sabihin sa kanila na kayo ay tagapag-alaga. Matutulungan nila kayong magplano ng suporta para sa inyong dalawa.
+Kausapin ang inyong doktor kung regular ang senyales ng pagkapagod, kung ilang linggo na kayong malungkot, o kung nahihirapan kayong makayanan. Sabihin sa kanila na tagapag-alaga kayo. Makakatulong sila sa pagpaplano ng suporta para sa inyong dalawa.
 
 ## Mga paalala sa kaligtasan
 
-- Gamitin nang maingat ang gunting at mga kasangkapan sa paggawa, at ilayo ang mga ito sa taong inaalagaan ninyo.
-- Iwasan ang sariwang bulaklak, dahon, at tuyong halamang gamot kung may allergy o problema sa paghinga ang sinuman. Suriin ang mga halaman bago hawakan.
-- Hindi kinakain ang luwad at pintura. Maghugas ng kamay pagkatapos gamitin.
-- Magpahinga rin mula sa pahinga. Ang malikhaing oras ay hindi dapat maging isa pang trabaho.
+- Gumamit ng gunting at kagamitan sa paggawa nang maingat, at ilayo ang mga ito sa taong inaalagaan ninyo.
+- Iwasan ang sariwang bulaklak, dahon at pinatuyong damong gamot kung may allergy o problema sa paghinga ang sinuman. Suriin ang mga halaman bago hawakan.
+- Hindi pagkain ang clay at pintura. Maghugas ng kamay pagkatapos gamitin.
+- Magpahinga rin mula sa pahinga. Hindi dapat maging isa pang trabaho ang malikhaing oras.
 
-## Kung hindi ito gumagana
+## Kung hindi gumagana
 
-Kung ang malikhaing pahinga ay parang isa pang gawain, subukan ang mas maliit na bagay o umupo na lang nang tahimik. Kung paulit-ulit bumabalik ang parehong stress, humingi ng tulong sa mismong pag-aalaga, hindi lang sa pahinga. Ang support group, respite visit, o pag-uusap sa doktor ay maaaring makatulong nang higit pa sa anumang gawain. Ang pahinga ay hindi gantimpalang kailangan pang kitain. Bahagi ito ng pagpapatuloy.
+Kung parang isa na namang gawain ang malikhaing pahinga, subukan ang mas maliit o umupo na lang. Kung paulit-ulit bumabalik ang parehong stress, humingi ng tulong sa mismong pag-aalaga, hindi lang sa pahinga. Maaaring mas malaki ang maitulong ng support group, respite visit o usapan sa doktor kaysa anumang aktibidad. Hindi gantimpalang kinikita ang pahinga. Bahagi ito ng pagpapatuloy.

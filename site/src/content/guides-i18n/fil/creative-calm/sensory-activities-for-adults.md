@@ -1,27 +1,27 @@
 ---
-title: "Mga Gawaing Pandama para sa Matatanda: Hawak, Amoy, Tunog at Tanaw"
-seoTitle: "Gawaing Pandama para sa Matatanda: Ideya at Kaligtasan"
-description: "Gawaing pandama para sa matatanda gamit ang texture, amoy, tunog at tanaw. May pagpipiliang mahina ang pandama at mga paalala sa kaligtasan."
+title: "Mga Gawaing Pandama para sa mga Adulto: Paghawak, Amoy, Tunog at Paningin"
+seoTitle: "Mga Gawaing Pandama para sa Adulto: Mga Ideya at Kaligtasan"
+description: "Mga gawaing pandama para sa mga adulto gamit ang tekstura, amoy, tunog, at paningin. May opsyon na mababa ang pandama, mga paalala sa pagkabulol at allergy, at madaling ayusin."
 section: creative-calm
 order: 40
 published: 2026-11-15
 updated: 2026-11-15
 translatedFrom: 2026-11-15
 summary: >-
-  Gumagamit ang mga gawaing pandama ng hawak, amoy, tunog at tanaw: masahe ng kamay gamit ang lotion na walang amoy, basket ng malambot na tela, sariwang dahon ng herbs na aamuyin, tunog ng kalikasan, o mga ibon sa bintana. Hindi kailangan ng espesyal na kasanayan at walang tamang sagot. Tingnan muna kung may alerdyi, problema sa balat at panganib na mabulunan, isang pandama lang ang ialok sa bawat pagkakataon, at huminto kung mukhang hindi komportable ang tao. Malikhaing gawain ito, hindi terapiya.
+  Gumagamit ang mga gawaing pandama ng paghawak, amoy, tunog, at paningin: masahe sa kamay gamit ang lotion na walang amoy, basket ng malalambot na tela, sariwang damo na aamuyin, tunog ng kalikasan, o mga ibon sa bintana. Hindi nila kailangan ng espesyal na kasanayan o tamang sagot. Tingnan muna kung may allergy, problema sa balat, at panganib ng pagkabulol, mag-alok ng isang pandama sa bawat pagkakataon, at huminto kung mukhang hindi komportable ang tao. Ito ay gawaing malikhain, hindi therapy.
 keyPoints:
-  - "Walang tamang sagot ang mga gawaing pandama, kaya angkop ang mga ito sa matandang nakaupo, nakahiga o naglalakad."
-  - "Isang pandama lang ang ialok sa bawat pagkakataon, sa tahimik na silid, at magtanong muna bago humawak."
-  - "Itago sa malayo ang maliliit na bagay, lotion at mga produktong may amoy, dahil maaaring isubo ng sinuman ang mga ito."
-  - "Tingnan kung may alerdyi, problema sa balat at paghinga bago gumamit ng lotion o amoy."
-  - "May nagugustuhan ang banayad at pamilyar na amoy. Ayon sa isang Cochrane review, walang sapat na ebidensyang nakakatulong ang aromatherapy sa mga taong may dementia, kaya ituring lang na kasiyahan ang amoy."
+  - "Walang tamang sagot sa mga gawaing pandama, kaya angkop ang mga ito sa adultong nakaupo, nasa kama, o naglalakad."
+  - "Mag-alok ng isang pandama sa bawat pagkakataon, sa tahimik na kuwarto, at magtanong muna bago humawak."
+  - "Ilayo ang maliliit na bagay, lotion, at mga produktong may amoy, dahil maaaring ilagay ng sinuman ang mga bagay sa bibig."
+  - "Tingnan muna ang allergy, problema sa balat, at paghinga bago gumamit ng lotion o amoy."
+  - "Maaaring magustuhan ng ilang tao ang banayad at pamilyar na amoy. Ayon sa isang pagsusuri ng Cochrane, walang sapat na ebidensyang nakatutulong ang aromatherapy sa mga taong may dementia, kaya ituring lamang ang amoy bilang kasiyahan."
 faq:
-  - q: "Ano ang magagandang gawaing pandama para sa matatanda?"
-    a: "Mga simpleng ideya ang masahe ng kamay gamit ang lotion na walang amoy, paghawak ng malambot na tela, pag-amoy ng herbs, pakikinig sa paboritong musika o tunog ng kalikasan, at panonood ng mga ibon mula sa bintana. Isa lang ang ialok sa bawat pagkakataon at pagmasdan kung paano tumutugon ang tao."
-  - q: "Ligtas ba ang mga gawaing pandama para sa taong naisusubo ang mga bagay?"
-    a: "Maaari, basta maingat. Gumamit lamang ng malalaking bagay na hindi malulunok, at itago sa malayo ang lotion, sabon at mga produktong may amoy pagkatapos, dahil maaari silang magmukhang o umamoy na pagkain. Samahan ang tao sa buong panahon."
+  - q: "Ano ang magagandang gawaing pandama para sa mga adulto?"
+    a: "Kabilang sa simpleng ideya ang masahe sa kamay gamit ang lotion na walang amoy, paghawak ng malalambot na tela, pag-amoy ng damo, pakikinig sa paboritong musika o tunog ng kalikasan, at panonood ng ibon mula sa bintana. Mag-alok ng isa sa bawat pagkakataon at bantayan kung paano tumutugon ang tao."
+  - q: "Ligtas ba ang mga gawaing pandama para sa taong naglalagay ng bagay sa bibig?"
+    a: "Maaari, kung maingat. Gumamit lamang ng malalaking bagay na hindi malulunok, at pagkatapos ay itago nang maayos ang lotion, sabon, at mga produktong may amoy, dahil maaaring magmukha o umamoy na parang pagkain ang mga ito. Manatili sa tabi ng tao sa buong panahon."
   - q: "Nakakatulong ba ang aromatherapy sa dementia?"
-    a: "Ayon sa isang Cochrane review ng 13 pag-aaral na may 708 katao, pawang nasa mga care home, walang sapat na ebidensyang nakakabuti ang aromatherapy sa mga taong may dementia. Maaaring nakakatuwa ang banayad at pamilyar na amoy, pero hindi ito gamot."
+    a: "Isang pagsusuri ng Cochrane sa 13 pag-aaral na may 708 katao, lahat ay nakatira sa care home, ang nakakitang walang sapat na ebidensyang kapaki-pakinabang ang aromatherapy para sa mga taong may dementia. Puwedeng ikatuwa ang banayad at pamilyar na amoy, pero hindi ito paggamot."
 sources:
   - title: "Late-Stage Alzheimer's & Dementia Caregiving"
     publisher: "Alzheimer's Association"
@@ -38,85 +38,85 @@ health: true
 crisisRoute: false
 ---
 
-Gumagamit ang mga gawaing pandama ng hawak, amoy, tunog at tanaw. Hindi kasama ang panlasa, kaya walang bagay dito na dapat kainin. Simpleng karanasan ang mga ito na nakasentro sa isang pandama sa bawat pagkakataon, tulad ng paghaplos sa malambot na bandana, pag-amoy ng mint, o pakikinig sa ulan. Malikhaing gawain ito, hindi terapiya. Nakakatulong ang ilang simpleng pag-iingat para maging nakakarelaks ito para sa lahat. Kung ikaw o ang taong inaalagaan mo ay may alalahanin sa kalusugan, gaya ng hirap sa paglunok, kondisyon sa balat o alerdyi, kumonsulta muna sa sarili ninyong doktor o lisensyadong propesyonal.
+Gumagamit ang mga gawaing pandama ng paghawak, amoy, tunog, at paningin. Hindi kasama rito ang panlasa, kaya walang bagay dito na dapat kainin. Simpleng karanasan ang mga ito na nakatuon sa isang pandama sa bawat pagkakataon, gaya ng pagdama ng malambot na scarf, pag-amoy ng mint, o pakikinig sa ulan. Gawaing malikhain ito, hindi therapy. Ilang pagsusuri sa kaligtasan ang nakakapagpagaan nito para sa lahat. Kung ikaw o ang taong inaalagaan mo ay may alalahanin sa kalusugan, gaya ng hirap sa paglunok, kondisyon sa balat, o allergy, makipag-usap muna sa sarili mong doktor o lisensyadong propesyonal.
 
 ## Para kanino ito?
 
-Angkop ang mga gawaing pandama sa mga matatanda sa iba't ibang yugto ng buhay. Mainam ang mga ito para sa taong mahilig humawak ng mga bagay, sa taong kulang sa lakas at gustong banayad na gawain, at sa taong halos buong araw ay nasa upuan o kama. Maaari rin itong pagsaluhan ng iba't ibang henerasyon, tulad ng bata at matanda na humahawak sa iisang basket ng tela. Mga mungkahi ang mga ito, hindi diyagnosis.
+Angkop ang mga gawaing pandama sa mga adultong nasa iba't ibang yugto ng buhay. Mabuti ang mga ito para sa taong mahilig humawak ng mga bagay, sa taong kakaunti na ang enerhiya at gusto ng banayad na gawain, at sa taong halos buong araw ay nasa upuan o kama. Puwede rin itong pagsaluhan ng iba't ibang henerasyon, gaya ng bata at adulto na humahawak sa iisang basket ng tela. Mga mungkahi ang mga ito, hindi diagnosis.
 
 ## Ano ang kailangan?
 
-- Basket o kahon para sa mga gamit, may takip kung gusto ninyong maayos ang lahat
-- Malalaki at ligtas na gamit: parisukat na malambot na tela, kahoy na sandok, makinis na bato, isang sanga ng herbs
-- Lotion na walang amoy o banayad, kung malusog ang balat at hindi alerdyik ang tao
-- Tahimik na silid, nakapatay ang telebisyon
-- Maligamgam na tela, isang basong tubig at upuan para sa tao
+- Basket o kahon para sa mga gamit, na may takip kung gusto mong maayos ito
+- Malalaki at ligtas na gamit: malambot na parisukat na tela, kahoy na sandok, makinis na bato, o isang sanga ng damo
+- Lotion na walang amoy o banayad, kung malusog ang balat at hindi allergic ang tao
+- Tahimik na kuwarto, na naka-off ang telebisyon
+- Maligamgam na basahan, isang tasa ng tubig, at upuan para sa tao
 
-## Mga ideya sa pandama, isa-isa
+## Mga ideya sa pandama, pandama kada pandama
 
-**Hawak**
+**Paghawak**
 
-- **Masahe ng kamay.** Painitin nang kaunti ang lotion na walang amoy sa mga palad ninyo at haplusin nang dahan-dahan mula pulso hanggang dulo ng mga daliri. Nasa [bigyan ng masahe ang kamay](/activity/give-a-hand-massage/) ang mga hakbang.
-- **Basket ng tela.** Malalaking parisukat ng velvet, corduroy, fleece, satin at lana na hahaplusin at tutupiin. Ginagawang bagay na maitatago ng [gumawa ng texture board](/activity/make-a-texture-board/) ang parehong ideya.
-- **Pagtupi at pagpapakinis.** Malinis na tuwalya o napkin na tutupiin, papatungan at muling tutupiin. Maayos na gawain ang [magtupi ng tuwalya nang magkasama](/activity/fold-towels-together/).
-- **Maligamgam na tela.** Maligamgam at basang tela para sa mga kamay sa malamig na araw. Subukan muna ang init sa sarili ninyong pulso.
+- **Masahe sa kamay.** Painitin nang kaunti ang lotion na walang amoy sa iyong mga kamay, at haplusin nang dahan-dahan mula pulso hanggang dulo ng daliri. Nasa [card ng pagbibigay ng masahe sa kamay](/activity/give-a-hand-massage/) ang mga hakbang.
+- **Basket ng tela.** Malalaking parisukat ng velvet, corduroy, fleece, satin, at lana na hahaplusin at tutupiin. Ginagawang bagay na maitatago ng [card ng texture board](/activity/make-a-texture-board/) ang parehong ideya.
+- **Pagtutupi at pagpapakinis.** Malinis na basahan o napkin na tutupiin, papatungan, at tutupiin muli. Matatag na gawain ang [card ng pagtutupi ng tuwalya nang magkasama](/activity/fold-towels-together/).
+- **Maligamgam na basahan.** Maligamgam at basang basahan para sa mga kamay sa malamig na araw. Subukan muna ang temperatura sa sarili mong pulso.
 
 **Amoy**
 
-- **Sariwang herbs.** Ikuskos ang dahon ng mint, rosemary o basil sa pagitan ng mga daliri, saka ilapit sa ilong.
-- **Amoy ng kusina.** Kapeng tinitimpla, tinapay na tinotost, o dalandang binabalatan sa malapit.
-- **Tuyong lavender.** Maliit na sachet na tinahi nang sarado. Ipinapakita ng [gumawa ng lavender sachet](/activity/make-a-lavender-sachet/) kung paano.
+- **Sariwang damo.** Kuskusin ang dahon ng mint, rosemary, o basil sa pagitan ng mga daliri, saka ilapit sa ilong.
+- **Amoy ng kusina.** Kapeng tinitimpla, tinapay na tinutostado, o balat ng dalandan na binabalatan sa malapit.
+- **Pinatuyong lavender.** Maliit na supot na tinahi ang bukana. Ipinapakita ng [card ng paggawa ng supot ng lavender](/activity/make-a-lavender-sachet/) kung paano.
 
 **Tunog**
 
-- **Paboritong musika.** Mga pamilyar na kanta sa mahinang volume. Tingnan ang [musika para sa kalma at koneksyon](/creative-calm/music-for-calm-and-connection/).
-- **Tunog ng kalikasan.** Ulan, alon o huni ng ibon, na mahinang pinatutugtog.
-- **Shaker.** Ginagawa ng [gumawa ng sealed shaker](/activity/make-a-sealed-shaker/) na ligtas na instrumento ang shaker na sasabay sa musika.
+- **Paboritong musika.** Mga pamilyar na kanta sa banayad na volume. Tingnan ang [musika para sa katahimikan at koneksyon](/creative-calm/music-for-calm-and-connection/).
+- **Tunog ng kalikasan.** Ulan, alon, o huni ng ibon, na mahinang patutugtugin.
+- **Shaker.** Ang [card ng paggawa ng nakasarang shaker](/activity/make-a-sealed-shaker/) ay gumagawa ng ligtas na shaker na maaaring kasabayan ng musika.
 
-**Tanaw**
+**Paningin**
 
-- **Pagmamasid sa bintana.** Bird feeder sa labas ng bintana, o tanawin ng kalye. Mga ideya ang nasa [panoorin ang mga ibon mula sa bintana](/activity/watch-birds-from-a-window/).
-- **Kulay at disenyo.** Ayusin ang mga butones o piraso ng tela ayon sa kulay gamit ang [ayusin ang mga butones ayon sa kulay](/activity/sort-buttons-by-color/). Malalaking butones lamang ang gamitin.
-- **Bulaklak.** Ang [ayusin ang mga bulaklak nang magkasama](/activity/arrange-flowers-together/) ay banayad na paraan para hawakan, tingnan at amuyin ang sariwang bulaklak.
+- **Pagmamasid sa bintana.** Bird feeder sa labas ng bintana, o tanaw ng kalsada. Nagbibigay ng ideya ang [card ng panonood ng ibon mula sa bintana](/activity/watch-birds-from-a-window/).
+- **Kulay at disenyo.** Ayusin ang mga butones o tirang tela ayon sa kulay gamit ang [card ng pag-aayos ng butones ayon sa kulay](/activity/sort-buttons-by-color/). Malalaking butones lamang ang piliin.
+- **Bulaklak.** Ang [card ng pag-aayos ng bulaklak nang magkasama](/activity/arrange-flowers-together/) ay banayad na paraan para hawakan, tingnan, at amuyin ang sariwang bulaklak.
 
 ## Paano gumawa ng kahon ng pandama?
 
-1. Pumili ng temang konektado sa buhay ng tao: dagat, hardin, kusina, pagawaan o pananahi.
-2. Pumili ng lima o anim na malalaki at ligtas na bagay, tulad ng malaking kabibe, kahoy na sandok, malambot na bandana, nakasarang sachet ng lavender o makinis na kahoy na bloke.
-3. Suriin ang bawat bagay para sa maliliit na piyesa, matutulis na gilid, nakalaylay na sinulid at anumang madaling mabasag.
-4. Ilabas ang isang bagay sa bawat pagkakataon. Ibigay ito, ilarawan, at hayaang tuklasin ito ng tao.
-5. Itabi ang kahon pagkatapos, at suriin ulit ang mga bagay bago gamitin sa susunod.
+1. Pumili ng temang konektado sa buhay ng tao: dagat, hardin, kusina, pagawaan, o pananahi.
+2. Pumili ng lima o anim na malalaki at ligtas na bagay, gaya ng malaking kabibe, kahoy na sandok, malambot na scarf, nakasarang supot ng lavender, o makinis na kahoy na bloke.
+3. Suriin ang bawat bagay para sa maliliit na bahagi, matutulis na gilid, lumuluwag na sinulid, at anumang madaling masira.
+4. Ilabas ang isang bagay sa bawat pagkakataon. Iabot ito, ilarawan, at hayaang tuklasin ng tao.
+5. Itago ang kahon pagkatapos, at suriing muli ang mga bagay bago gamitin sa susunod.
 
-## Para sa nakatatanda o taong may dementia
+## Paggawa nito kasama ang nakatatandang adulto o taong may dementia
 
-Pinakamahalaga ang mga gawaing pandama sa mga huling yugto ng dementia. Sinasabi ng [Alzheimer's Association](https://www.alz.org/help-support/caregiving/stages-behaviors/late-stage) na sa puntong ito, pangunahing nararanasan ng tao ang mundo sa pamamagitan ng mga pandama, at maipapakita ang malasakit sa pamamagitan ng hawak, tunog, tanaw, panlasa at amoy. Sinasabi naman ng [NHS](https://www.nhs.uk/conditions/dementia/living-with-dementia/activities/) na madalas nakatuon sa mga pandama ang mga gawain sa huling yugto, tulad ng pagpapatugtog ng musika, paghawak ng mga bagay at masahe ng kamay.
+Pinakamahalaga ang mga gawaing pandama sa mga huling yugto ng dementia. Sinasabi ng [Alzheimer's Association](https://www.alz.org/help-support/caregiving/stages-behaviors/late-stage) na sa puntong ito ay pangunahing nararanasan ng tao ang mundo sa pamamagitan ng mga pandama, at maipapahayag mo ang pag-aalaga sa pamamagitan ng paghawak, tunog, paningin, panlasa, at amoy. Sinasabi ng [NHS](https://www.nhs.uk/conditions/dementia/living-with-dementia/activities/) na madalas nakatuon sa mga pandama ang mga gawain sa huling yugto, gaya ng pagpapatugtog ng musika, paghawak ng mga bagay, at masahe sa kamay.
 
-Lumapit mula sa harapan, banggitin ang pangalan ng tao, at magtanong o magsabi bago humawak: "May lotion po ako. Gusto po ba ninyo ng masahe sa kamay?" Mag-alok ng isang bagay sa bawat pagkakataon. Bantayan ang mas malambot na mukha, nakarelaks na kamay o ngiti. Ang pag-iwas, pagkunot ng noo o pagkabalisa ay senyales na huminto. Panatilihing mga limang mahinahong minuto ang sesyon.
+Lumapit sa harapan, sabihin ang pangalan ng tao, at magtanong o magsabi muna bago humawak: “May lotion ako. Gusto mo bang haplusin ang kamay mo?” Mag-alok ng isang bagay sa bawat pagkakataon. Bantayan ang mas malambot na mukha, nakarelaks na kamay, o ngiti. Kapag umiiwas, nakakunot ang noo, o nagiging balisa, huminto na. Panatilihing mga limang kalmadong minuto ang sesyon.
 
 ## Mga paalala sa kaligtasan
 
-Banayad ang mga gawaing pandama, pero may mahahalagang panganib, lalo na para sa taong maaaring isubo ang mga bagay o may problema sa paglunok.
+Banayad ang mga gawaing pandama, pero may mga panganib na mahalagang bantayan, lalo na para sa taong maaaring maglagay ng bagay sa bibig o may problema sa paglunok.
 
-| Panganib | Ang gawin |
+| Panganib | Ano ang gagawin |
 | --- | --- |
-| Pagkasakal | Gumamit lamang ng bagay na sobrang laki para malunok. Walang butones, kuwintas, barya o maliliit na laruan na nakalaylay sa kahon. |
-| Mga bagay na mukhang pagkain | Itago o ilayo ang lotion, sabon, shampoo at pabango pagkatapos gamitin, dahil maaari silang magmukhang o umamoy na pagkain. Alisin ang artipisyal na prutas. |
-| Alerdyi | Tingnan kung may alerdyi sa mani, latex, lana, halaman o pabango bago magsimula. |
-| Matapang na amoy | Iwasan ang matapang na pabango at essential oil, lalo na kung may hika o ibang problema sa paghinga. Mas ligtas ang banayad at natural na amoy. |
-| Balat | Suriin kung may sugat, bitak o manipis na balat bago ang masahe. Gumamit ng banayad na presyon at huminto kung napapangiwi ang tao. |
-| Temperatura | Subukan muna sa sarili ninyong pulso ang maiinit na tela at inumin. |
-| Matutulis o nakalalasong gamit | Walang matutulis na kasangkapan, salamin o nakalalasong materyales sa paggawa. |
+| Pagkabulol | Gumamit lamang ng mga bagay na masyadong malaki para malunok. Walang butones, kuwintas, barya, o maliliit na laruang nakakalat sa kahon. |
+| Mga bagay na mukhang pagkain | Itago o ilayo ang lotion, sabon, shampoo, at pabango pagkatapos gamitin, dahil maaaring magmukha o umamoy na parang pagkain ang mga ito. Alisin ang artipisyal na prutas. |
+| Allergy | Suriin muna ang allergy sa mani, latex, lana, halaman, o pabango bago magsimula. |
+| Malalakas na amoy | Iwasan ang malalakas na pabango at essential oil, lalo na kung may hika o ibang problema sa paghinga. Mas ligtas ang banayad at natural na amoy. |
+| Balat | Suriin kung may sugat, sira, o manipis na balat bago ang masahe. Gumamit ng banayad na presyon, at huminto kung napapangiwi ang tao. |
+| Temperatura | Subukan muna sa sarili mong pulso ang maiinit na basahan at inumin. |
+| Matutulis o nakakalasong bagay | Walang matutulis na kasangkapan, bubog, o nakakalasong materyales sa sining. |
 
 ## Nakakatulong ba ang aromatherapy?
 
-Malamang na hindi, sa anumang masusukat na paraan. Nakita ng [Cochrane review ng aromatherapy para sa dementia](https://www.cochrane.org/evidence/CD003150_aromatherapy-dementia) ang 13 pag-aaral na may 708 katao, pawang nakatira sa mga care home. Maliliit ang mga pag-aaral, hindi magkakatugma ang mga resulta nila, at walang nakitang benepisyo sa mga sukat na sinuri nito. Kung nagugustuhan ng tao ang banayad at pamilyar na amoy, gaya ng lavender mula sa hardin, magandang dahilan iyon para ibahagi ito. Hindi ito gamot.
+Malamang na hindi sa anumang masusukat na paraan. Nakita ng isang [pagsusuri ng Cochrane tungkol sa aromatherapy para sa dementia](https://www.cochrane.org/evidence/CD003150_aromatherapy-dementia) ang 13 pag-aaral na may 708 katao, lahat ay nakatira sa care home. Maliliit ang mga pag-aaral, hindi nagkasundo ang mga resulta, at walang ebidensyang nakatulong ito sa mga resultang tiningnan nito. Kung nag-eenjoy ang tao sa banayad at pamilyar na amoy, gaya ng lavender mula sa hardin, magandang dahilan iyon para ibahagi ito. Hindi ito paggamot.
 
-## Opsyon na mahina ang pandama
+## Opsyong mababa ang pandama
 
-May mga taong nakakapagod ang maraming pandamang pumapasok. Ang bersyong mahina ang pandama ay gumagamit ng isang bagay, malambot na ilaw, maiinit na kumot at walang amoy. Magsama kayong nakaupo at hayaang gumalaw ang ilaw sa dingding, o hawakan ang isang makinis na bato. Panatilihing mahina ang boses at mag-alok ng pahinga anumang oras. Kung tumalikod ang tao o pumikit, kumpleto na ang sesyon.
+May mga taong napapagod sa maraming pandama. Ang bersyong mababa ang pandama ay gumagamit ng isang bagay, malambot na ilaw, mainit na kumot, at walang amoy. Umupo nang magkasama at hayaang gumalaw ang ilaw sa dingding, o humawak ng isang makinis na bato. Panatilihing mahina ang boses, at mag-alok ng pahinga kahit kailan mo gusto. Kung tumalikod ang tao o pumikit, kumpleto na ang sesyon.
 
 ## Kung hindi gumagana
 
-Kung mukhang hindi komportable ang tao, huminto, itabi ang bagay at manatiling tahimik na kasama. Subukan ang ibang pandama sa ibang araw, o sa ibang oras ng araw. May mas gusto ng sesyon sa umaga, at may mas gusto kapag tahimik na ang bahay sa gabi. Ang maagang pagtigil ay mabuting resulta.
+Kung mukhang hindi komportable ang tao, huminto, itabi ang gamit, at umupo nang tahimik. Subukan ang ibang pandama sa ibang araw, o sa ibang oras ng araw. May mas gusto ang sesyon sa umaga, at may mas gusto kapag tahimik na ang bahay sa gabi. Magandang resulta ang maagang paghinto.
 
-Ang [paghinga nang mahinahon](/games/calm-breathing/) ay banayad na paraan para tapusin ang sesyon, na may isang mabagal na hinga bawat isa at walang pressure na gumawa pa.
+Ang [pahinga sa paghinga](/games/calm-breathing/) ay banayad na paraan para tapusin ang sesyon, na may isang mabagal na hininga bawat isa at walang pressure na gumawa pa ng iba.

@@ -41,7 +41,7 @@ Status and existing behavior come from the [senior-first feature catalog](../sen
 
 ### APP-014 · App-to-website handoff: every activity links to its full guide
 
-Priority P0 · Phase S2 · Status new · Pillars: all
+Priority P0 · Phase S2 · Status partial · Pillars: all
 
 Why: The app must send people back to real activities. A link to the full guide and printable card keeps the website useful on its own ([MISSION](../../../MISSION.md), "get people off the app"; [VISION](../../../VISION.md), "app bridges").
 
@@ -57,6 +57,10 @@ Acceptance:
 Depends on: GM-028, GM-031, APP-001.
 
 Risks / not doing: No interstitial asking people to install the app on web pages. No install banner on activity pages. See [DESIGN](../../../DESIGN.md) section 9.
+
+Status note (2026-11-22): Built as components, not yet placed on a screen. `activityGuideUri` (lib/shared/links/activity_guide_link.dart) builds `https://creativeactivities.org/activity/<slug>/` with no query or fragment, matching the website route. `ActivityGuideActions` (lib/shared/widgets/activity_guide_actions.dart) opens it with url_launcher in the external browser; if that fails, it shows the address and a QR code drawn on device with the `qr` package (pure Dart). Open points: no app activity has a website slug yet, so no screen shows the action; the offline check is "browser did not open", not a connectivity check; VoiceOver and TalkBack, target-size and 200% text checks on device are not done.
+
+Status note (2026-11-22, APP-014): Placed on each activity card screen (`ActivityCardPage`) through the existing `ActivityGuideActions`. Every bundled card has a slug, so the button opens `/activity/<slug>/` with no query or fragment. Device checks for the browser handoff, VoiceOver, TalkBack and target size remain open.
 
 ### APP-018 · Screen-reader-first activity reading
 
@@ -113,6 +117,8 @@ Depends on: GM-023, GM-025, GM-029.
 
 Risks / not doing: Duplicated content drifts. Use one content source for both app and site. Do not bundle unreviewed translations.
 
+Status note (2026-11-22): Built on this branch. `site/scripts/export-app-cards.ts` writes `assets/cards/cards.v1.json` (version 1, 56 listed cards, a `generatedFrom` content hash) from the website cards, validated by the site card schema. Each card carries its id, slug, name, summary, finder facts (minutes, cost, mess, energy, supervision, settings, groups, senses, variation kinds, safety flags), materials, steps, safety notes, stop note, crisis flag, content version and a reviewed or not-reviewed status. No author, reviewer name, image, changelog or source link is bundled. A vitest check in `site/src/lib/app-cards.test.ts` fails when the file is stale and names the refresh command. The app reads the file with a strict parser (`lib/features/activity_cards/data/activity_catalog.dart`); an unreadable or invalid file hides the finder and shows a calm message. Card text is English; other languages wait for review (APP-025). Crisis routes match the website wording, with no "Numbers checked on" date because no route has a recorded check and source (decision of 2026-11-22). Not checked here: the size budget on the lowest supported device (GM-029) and a card-by-card comparison on a device.
+
 ### APP-002 · Print an activity card or pack from the app
 
 Priority P1 · Phase S2 · Status new · Pillars: MAKE, CARE, GROW
@@ -133,7 +139,7 @@ Risks / not doing: No printer accounts or print-service integrations.
 
 ### APP-003 · Personal activity plan on the device
 
-Priority P1 · Phase S2 · Status new · Pillars: all, TOGETHER
+Priority P1 · Phase S2 · Status partial · Pillars: all, TOGETHER
 
 Why: A free weekly plan of three to five activities is a proven low-commitment entry point ([R2 §3 #4]). The core job is "one visit, twenty minutes" ([MISSION](../../../MISSION.md), problem statement).
 
@@ -148,6 +154,8 @@ Acceptance:
 Depends on: APP-001, APP-002, GM-003, GM-027.
 
 Risks / not doing: Do not build a calendar. A plan is a short list.
+
+Status note (2026-11-22): Built as a personal plan page with a title, an optional note and up to five entries, stored on the device under `personal_plan.v1`, reached from the Home menu row "My plan for a visit". Entries are picture pack ids or bundled activity cards (APP-001); a card is stored as `card:` followed by its card id, so records saved before cards were added load unchanged. Packs and cards share the five-item cap. On an activity card, "Add to my plan" adds the card, or says calmly that it is already listed, the plan is full, there is no plan yet, or the saved plan cannot be read; the saved record is never overwritten in those cases. In the plan, a card entry opens its card and a card no longer in the bundled file can still be removed. An unreadable saved record is reported and kept until the person starts a new plan. Printing (APP-002) is not built. The app has no central data-deletion control; the plan is removed by its own delete button and by uninstalling the app. Not checked here: the three-tap target on a device, VoiceOver and TalkBack, and the 1-page print. An app build that predates card entries reads a plan holding a card as unreadable and does not change it.
 
 ### APP-004 · On-device "We tried this" list
 
@@ -169,7 +177,7 @@ Risks / not doing: The number must never become a target people feel they miss. 
 
 ### APP-005 · Offline finder with the website filters
 
-Priority P1 · Phase S2 · Status new · Pillars: all
+Priority P1 · Phase S2 · Status partial · Pillars: all
 
 Why: "Fit the moment, not the demographic" is the product's second difference ([MISSION](../../../MISSION.md), "What makes us different").
 
@@ -183,7 +191,11 @@ Acceptance:
 
 Depends on: APP-001, GM-024.
 
+Status note (2026-11-22): the filter rules, a shared fixture and the finder screen are built on `specs/app-005-finder`. The fixture is generated from the website finder by `site/scripts/export-finder-fixture.ts` (56 cards, 38 queries) and checked by `test/features/finder`. The screen is not in navigation yet: the app bundles only picture data (id, label, drawing), with no time, materials, setting, group, mess, energy, supervision, sense or safety fields, so there is nothing to filter. Bundling card facts as a versioned asset, with no network, is a decision for the maintainer. The airplane-mode check is a widget test with HTTP disabled. The device airplane-mode and screen-reader checks stay open.
+
 Risks / not doing: Do not add an opaque "match score" ([DESIGN](../../../DESIGN.md) section 3).
+
+Status note (2026-11-22, APP-005): The finder is in the Home menu as "Find an activity", over the bundled cards (APP-001). Each result opens its activity card. The card facts come from the same website data as the shared fixture, which is still checked separately. Airplane mode is covered by widget tests with HTTP disabled. Device airplane-mode and screen-reader checks stay open.
 
 ### APP-006 · Helper mode on one device
 
@@ -241,7 +253,7 @@ Risks / not doing: No dynamic shortcuts that show progress or missed days.
 
 ### APP-020 · Share an activity as text and a link
 
-Priority P1 · Phase S2 · Status new · Pillars: all
+Priority P1 · Phase S2 · Status partial · Pillars: all
 
 Why: Useful sharing is a main distribution route ([VISION](../../../VISION.md), "distribution"). File sharing is deferred (GM-022), so this item shares text only.
 
@@ -256,6 +268,10 @@ Acceptance:
 Depends on: APP-001, GM-022 (not used).
 
 Risks / not doing: No file or photo sharing without a separate approval.
+
+Status note (2026-11-22): Built as a pure payload builder, `activityShareText` (lib/shared/sharing/activity_share_text.dart). It returns the activity name, a short line and the APP-014 canonical link, one per line, and nothing else; it returns null for an invalid slug. `ActivityGuideActions` sends it with share_plus. Cancelling shows no message; a failed share shows a calm message. Unit tests cover the payload and widget tests cover the buttons. Open points: no screen places the action yet (see APP-014); the share sheet itself and sharing offline are not checked on device.
+
+Status note (2026-11-22, APP-020): Placed on each activity card screen beside the website link. It shares the name, summary and canonical link only. Device checks of the share sheet remain open.
 
 ### APP-025 · Language status and picker
 
@@ -311,7 +327,7 @@ Risks / not doing: Not a training course and not clinical guidance.
 
 ### APP-030 · "I have this" materials checklist
 
-Priority P1 · Phase S2 · Status new · Pillars: MAKE, GROW
+Priority P1 · Phase S2 · Status partial · Pillars: MAKE, GROW
 
 Why: The promise is an activity that fits "what you have" ([MISSION](../../../MISSION.md), supporting promise).
 
@@ -325,6 +341,10 @@ Acceptance:
 Depends on: APP-001.
 
 Risks / not doing: Do not recommend purchases.
+
+Status note (2026-11-22): The tick store (`material_ticks.v1`, per activity, at most ten materials per activity and 200 activities) and the "I have this / Need to get" checklist are built and tested, with no product or shopping links. The checklist is not shown on any screen yet: the app has no per-activity materials data, which waits on APP-001. Ticks are cleared only by their own clear call; no central data-deletion control exists. Not checked here: VoiceOver, TalkBack and one-switch use on a device.
+
+Status note (2026-11-22, APP-030): The "I have this" checklist is shown on each activity card screen for that card, keyed by the card id. Device checks for VoiceOver, TalkBack and one-switch use remain open.
 
 ### APP-031 · Picture-only card view
 
@@ -373,11 +393,11 @@ Risks / not doing: A flag is not a decision. Promotion needs the pilot evidence.
 | APP-016 | No-account device transfer | P2 · S3 · new | Move plans and the tried list to another device by QR code or a local file. Nothing is stored on a server. The code expires. | Approval (file exchange; GM-022 deferred). APP-003, APP-004 |
 | APP-017 | Household profiles without health data | P2 · S3 · new | A nickname, favorites and plans for each person in the household. No age, diagnosis or condition field. No child accounts. | Approval. GM-020, GM-027 |
 | APP-021 | Memory card image | P2 · S2 · new | Renders "We tried this: four pairs with Grandad" on the device, for the person to save or share. No photos unless added; no identifiers. Spoiler-free by design ([R4 §3 #2]). | APP-020 |
-| APP-022 | Bedside mode | P2 · S2 · new | One large activity, a low-brightness theme, no sound by default, large controls within one-hand reach. | GM-015, GM-016 |
-| APP-023 | Optional haptics | P2 · S2 · new | Off by default. Never the only feedback for any action. | GM-015 |
+| APP-022 | Bedside mode | P2 · S2 · partial | One large activity, a low-brightness theme, no sound by default, large controls within one-hand reach. Status 2026-11-22: built as a bedside theme in the comfort settings, from bedside tokens in DESIGN.md. Taps make no click sound in this mode. Open: the one large activity layout and the one hand reach layout are not built; the device check and the person check are not done. | GM-015, GM-016 |
+| APP-023 | Optional haptics | P2 · S2 · partial | Off by default. Never the only feedback for any action. Status 2026-11-22: built. Off by default; a switch in the comfort settings turns on a selection click per tile tap, with no new permission. A refused buzz changes nothing, and a test checks that a match works with haptics refused. Device check open. | GM-015 |
 | APP-024 | Dark theme after contrast check | P3 · S2 · partial | Ship only after contrast and photo-viewing checks ([baseline](../senior-first/baseline.md), R0 integration). | None |
 | APP-027 | Adult-set child mode | P3 · S3 · new | An adult chooses activities for children. No child accounts, no child sign-in, no child data. | Approval. UK Children's Code and COPPA review first ([R5 §5.1]). Children are a later audience ([VISION](../../../VISION.md), Stage 3). |
-| APP-028 | One-switch and keyboard play | P2 · S2 · new | Every picture game can be played with one switch or an external keyboard ([R4 §8 #32]). | GM-013, GM-017 |
+| APP-028 | One-switch and keyboard play | P2 · S2 · partial | Every picture game can be played with one switch or an external keyboard ([R4 §8 #32]). Status 2026-11-22: keyboard part built on the matching game and the puzzle: Tab order, arrow keys, Enter and Space, and a visible focus ring. One switch input is not built, and the one switch device pass stays open. | GM-013, GM-017 |
 | APP-032 | Read-aloud for cards | P2 · S3 · proposed | User-started playback with an on-device voice and an always-visible Stop. | Approval (GM-011). No voice recording, no microphone |
 | APP-033 | Printable "what we did" log | P3 · S3 · new | A one-page summary of tried activities, printed by the person for a family book. | APP-004, APP-002 |
 | APP-035 | Opt-in aggregate counts | P3 · S3 · new | If ever approved, anonymous counts of "We tried this" as the north-star input. No identifiers, no health context. | Approval. No custom telemetry is approved today ([validation](../senior-first/validation.md)); see [metrics](17-metrics-and-evidence.md) |

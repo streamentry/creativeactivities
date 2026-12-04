@@ -1,33 +1,34 @@
 ---
-title: "Quando Quem Vive com Demência Recusa ou se Irrita com uma Atividade"
-seoTitle: "Quando Quem Vive com Demência Recusa uma Atividade"
-description: "Porque é que quem vive com demência pode recusar ou irritar-se com uma atividade, o que tentar, o que evitar e quando uma mudança súbita exige um médico."
+title: "Quando uma pessoa com demência recusa ou fica frustrada com uma atividade"
+seoTitle: "Quando uma pessoa com demência recusa uma atividade"
+description: "Porque é que uma pessoa que vive com demência pode recusar ou ficar aborrecida com uma atividade, o que experimentar em vez disso, o que evitar e quando uma mudança súbita precisa de um médico."
 section: caregiving
 order: 3
 updated: 2026-10-25
 translatedFrom: 2026-10-25
 summary: >-
-  Quando quem tem demência diz não, aceite com calma e tente de novo mais tarde ou ofereça outra
-  coisa. A recusa costuma ter uma razão: a tarefa parece difícil ou infantil, a pessoa está
-  cansada, com dor, com fome ou sobrecarregada pelo barulho. Não discuta nem insista. Simplifique,
-  ofereça duas escolhas ou peça a ajuda da pessoa. Um comportamento súbito ou que muda depressa,
-  sobretudo depois de uma infeção ou de um medicamento novo, precisa de um médico sem demora.
+  Quando alguém com demência diz não, aceite com calma e tente outra vez mais tarde
+  ou proponha algo diferente. A recusa tem muitas vezes uma razão: a tarefa parece
+  difícil ou infantil demais, a pessoa está cansada, com dor, com fome ou sobrecarregada
+  pelo barulho. Não discuta nem insista. Simplifique, proponha duas opções ou peça a
+  sua ajuda. Um comportamento súbito ou que muda depressa, sobretudo depois de uma
+  infeção ou de um medicamento novo, precisa de um médico sem demora.
 keyPoints:
-  - "Um “não” é uma resposta a respeitar, não um problema a vencer."
-  - "A recusa costuma ter uma causa: é difícil demais, infantil demais, cansaço, mal-estar, desconforto ou sobrecarga."
+  - "Um \"não\" é uma resposta a respeitar, e não um problema a vencer."
+  - "A recusa tem normalmente uma causa: é difícil demais, infantil, cansaço, mal-estar, desconforto ou sobrecarga."
   - "Recue, espere e tente mais tarde, noutro momento ou com uma versão mais simples."
-  - "Pedir ajuda resulta melhor do que pedir uma demonstração de capacidade."
-  - "Nunca discuta, insista, faça perguntas de teste nem corrija. Veja se está a apressar ou a pressionar demasiado."
-  - "Um comportamento súbito ou que muda rapidamente, sobretudo com infeção ou medicamentos novos, deve ser levado a um médico de imediato."
+  - "Pedir ajuda funciona melhor do que pedir-lhe que faça bem uma tarefa."
+  - "Nunca discuta, insista, ponha à prova nem corrija. Verifique se está a apressar ou a pressionar."
+  - "Um comportamento súbito ou que muda depressa, sobretudo com infeção ou medicamentos novos, deve ser levado a um médico de imediato."
 faq:
-  - q: "Há problema em deixar a pessoa saltar atividades por completo?"
-    a: "Não, em qualquer dia. Sentar-se juntos, ouvir música ou ver o movimento da rua pode chegar. Se a pessoa deixar de gostar de tudo ao longo de semanas, fale com o médico, porque o humor em baixo, a dor ou outros problemas de saúde podem fazer parte do quadro."
+  - q: "Há problema em deixar que a pessoa salte atividades?"
+    a: "Não, em qualquer dia. Estar sentados juntos, ouvir música ou ver o mundo passar pode chegar. Se alguém deixar de gostar de tudo ao longo de semanas, mencione-o ao médico, porque o humor em baixo, a dor ou outros problemas de saúde podem fazer parte do quadro."
   - q: "Porque recusa coisas de que antes gostava?"
-    a: "Um antigo passatempo pode tornar-se frustrante quando agora exige capacidades que a demência tornou mais difíceis, e a pessoa pode sentir vergonha. Experimente uma parte mais simples da mesma atividade, como separar botões em vez de coser, ou ver fotos de jardins em vez de plantar."
-  - q: "Devo tentar convencê-la?"
-    a: "Não. Pressionar alguém a fazer algo que a demência tornou difícil é um gatilho conhecido de agitação. Aceite o não, mude de assunto e volte a propor mais tarde ou de outra forma."
+    a: "Um antigo passatempo pode tornar-se frustrante quando agora exige competências que a demência tornou mais difíceis, e a pessoa pode sentir vergonha. Experimente uma parte mais simples da mesma atividade, como separar botões em vez de coser, ou ver imagens de jardins em vez de plantar."
+  - q: "Devo tentar convencer a pessoa?"
+    a: "Não. Pressionar alguém a fazer algo que a demência tornou difícil é um gatilho conhecido de agitação. Aceite o não, mude de assunto e proponha de novo mais tarde ou de outra forma."
   - q: "Quando é que uma mudança de comportamento é uma emergência?"
-    a: "Ligue para o número de emergência da sua zona se alguém estiver em perigo ou apresentar sinais de emergência médica. Em caso de confusão súbita ou de comportamento que muda depressa ao longo de horas ou dias, sobretudo com febre, infeção ou um medicamento novo, contacte o médico de imediato."
+    a: "Ligue para o 112 se alguém estiver em perigo ou apresentar sinais de emergência médica. Em caso de confusão súbita ou de comportamento que muda depressa ao longo de horas ou dias, sobretudo com febre, infeção ou um medicamento novo, contacte o médico de imediato."
 sources:
   - title: "Activities"
     publisher: "Alzheimer's Association"
@@ -49,87 +50,87 @@ related: [caregiving/how-to-play-together, caregiving/communication-tips, caregi
 health: false
 ---
 
-Prepara tudo, propõe um jogo ou uma caminhada e ouve “Não”. Ou a atividade começa bem e acaba com um tablet afastado e uma palavra seca. É desanimador, e é muito comum. A recusa e a frustração são, em geral, uma mensagem, e não teimosia. Perceber qual é a mensagem costuma mostrar o que tentar a seguir.
+Prepara tudo, propõe um jogo ou um passeio, e ouve um "não". Ou a atividade começa bem e acaba com um tablet afastado e uma palavra seca. É desanimador, e é muito comum. A recusa e a frustração são normalmente uma mensagem, e não teimosia. Perceber qual é a mensagem muitas vezes mostra o que tentar a seguir.
 
-## Porque é que quem tem demência recusa atividades?
+## Porque é que alguém com demência recusa atividades?
 
-Normalmente há uma razão, mesmo que a pessoa não a consiga explicar por palavras. A [Alzheimer's Association](https://www.alz.org/help-support/caregiving/daily-care/activities) observa que a resistência pode significar que a pessoa não consegue fazer a tarefa ou tem medo de tentar. As causas mais comuns incluem:
+Normalmente há uma razão, mesmo que a pessoa não consiga pô-la em palavras. A [Alzheimer's Association](https://www.alz.org/help-support/caregiving/daily-care/activities) refere que a resistência pode significar que a pessoa não consegue fazer a tarefa ou tem medo de tentar. Entre as causas comuns:
 
-- **Parece difícil demais.** A atividade passa a exigir capacidades que a demência tornou difíceis, e falhar à frente de alguém é embaraçoso.
-- **Parece infantil.** Os adultos reparam em imagens caricatas, vozes de criança e atividades que parecem feitas para miúdos.
+- **Parece difícil demais.** A atividade exige agora competências que a demência tornou difíceis, e falhar à frente de alguém é embaraçoso.
+- **Parece infantil.** Os adultos notam imagens caricatas, vozes de criança e atividades que parecem feitas para crianças.
 - **Cansaço.** Muitas pessoas têm menos energia ao fim do dia. Veja [atividades calmas para o fim da tarde](/creative-calm/calm-afternoon-activities/).
-- **Desconforto físico.** O [National Institute on Aging (NIA)](https://www.nia.nih.gov/health/alzheimers-changes-behavior-and-communication/alzheimers-caregiving-managing-personality-and) indica dor, falta de sono, dificuldade em ver ou ouvir, prisão de ventre, fome, sede e efeitos secundários de medicamentos novos como possíveis causas de sofrimento.
-- **Estímulos a mais.** Televisão alta, várias conversas ou uma sala cheia podem sobrecarregar.
-- **Sensação de pressão.** O NIA aponta a pressão para fazer algo que o Alzheimer tornou muito difícil, ou para recordar factos ou pessoas, como causa de agitação.
-- **Humor em baixo.** Perder o interesse pelas coisas pode ser sinal de depressão, o que vale a pena levar ao médico.
-- **Simplesmente não quer.** Os adultos têm o direito de dizer não.
+- **Desconforto físico.** O [National Institute on Aging (NIA)](https://www.nia.nih.gov/health/alzheimers-changes-behavior-and-communication/alzheimers-caregiving-managing-personality-and) indica a dor, a falta de sono, dificuldades de visão ou audição, prisão de ventre, fome, sede e efeitos secundários de medicamentos novos como possíveis causas de sofrimento.
+- **Demasiada coisa a acontecer.** Uma televisão alta, várias conversas ou uma sala cheia podem ser avassaladores.
+- **Sensação de pressão.** O NIA aponta ser pressionado a fazer algo que a doença de Alzheimer tornou muito difícil, ou a lembrar acontecimentos ou pessoas, como causa de agitação.
+- **Humor em baixo.** Perder o interesse pelas coisas pode ser sinal de depressão, o que vale a pena falar com um médico.
+- **Simplesmente não quer.** Os adultos podem dizer que não.
 
-## O que tentar quando a pessoa disser não?
+## O que devo tentar quando dizem que não?
 
 Aceite o não com calma e depois mude alguma coisa: a hora, a atividade, a dificuldade ou a forma de pedir.
 
-1. **Deixe para lá por agora.** “Tudo bem. Talvez mais tarde.” Depois passe a outra coisa, sem suspirar.
-2. **Tente de novo mais tarde.** A Alzheimer's Association sugere tentar outra vez mais tarde, ou noutra altura do dia.
-3. **Torne tudo mais pequeno.** Uma só ronda em vez de um jogo inteiro. Uma toalha em vez do cesto da roupa. Menos imagens, menos escolhas, imagens deixadas à vista.
-4. **Ofereça duas opções.** “Queres ver as fotos dos pássaros ou ouvir um pouco de música?” Poder escolher devolve a sensação de controlo.
-5. **Peça ajuda em vez de desempenho.** “Podes ajudar-me a separar estas?” ou “Qual cor achas mais bonita?” Sentir-se necessário é muito diferente de ser testado.
-6. **Comece você mesmo.** Inicie a atividade ao lado da pessoa sem perguntar. Muita gente junta-se quando algo já está a acontecer e, se não se juntar, vocês passaram na mesma tempo juntos.
-7. **Mude para algo físico ou relaxante.** Um passeio curto, música, um lanche, dobrar roupa ou uma pausa de [respiração calma](/games/calm-breathing/) juntos. A NIA sugere desviar a atenção para a música, um livro ou um passeio.
-8. **Deixe a pessoa fazer à maneira dela.** Se quiser jogar de um modo diferente das regras, aceite. A Alzheimer's Association recomenda ser flexível.
+1. **Deixe passar por agora.** "Tudo bem. Talvez mais tarde." E passe a outra coisa sem suspirar.
+2. **Tente de novo mais tarde.** A Alzheimer's Association sugere tentar mais tarde ou noutra altura do dia.
+3. **Torne tudo mais pequeno.** Uma peça em vez do jogo todo. Uma toalha em vez do cesto da roupa. Menos imagens, menos escolhas, imagens à vista.
+4. **Proponha duas opções.** "Quer ver as imagens dos pássaros ou ouvir um pouco de música?" Uma escolha devolve um sentido de controlo.
+5. **Peça ajuda em vez de desempenho.** "Podia ajudar-me a separar estas?" ou "Pode dizer-me qual a cor que fica melhor?" Sentir-se necessário é muito diferente de ser posto à prova.
+6. **Comece você a atividade.** Comece ao lado da pessoa sem perguntar. Muitas pessoas juntam-se quando algo já está a acontecer e, se não se juntarem, passaram tempo juntos na mesma.
+7. **Mude para algo físico ou calmante.** Um passeio curto, música, um lanche, dobrar roupa, ou uma pausa partilhada de [respiração calma](/games/calm-breathing/). O NIA sugere redirecionar a atenção para a música, um livro ou um passeio.
+8. **Deixe fazer à sua maneira.** Se quiser jogar de forma diferente das regras, acompanhe. A Alzheimer's Association aconselha flexibilidade.
 
-## O que dizer quando a pessoa fica frustrada?
+## O que devo dizer quando ficam frustrados?
 
-Abrande, fale mais baixo e tranquilize. A [orientação da Alzheimer's Association sobre agitação](https://www.alz.org/help-support/caregiving/stages-behaviors/anxiety-agitation) sugere recuar e pedir licença, usar afirmações calmas e positivas e oferecer uma escolha orientada entre duas opções. Algumas frases neste espírito:
+Abrande, baixe a voz e tranquilize. As [orientações da Alzheimer's Association sobre agitação](https://www.alz.org/help-support/caregiving/stages-behaviors/anxiety-agitation) sugerem recuar e pedir licença, usar frases calmas e positivas, e oferecer uma escolha guiada entre duas opções. Frases nesse espírito:
 
-- “Desculpe, esta está a ser chata. Vamos parar.”
-- “Está a sair-se bem. Estou aqui consigo.”
-- “Tem tempo para me ajudar com outra coisa?”
-- “Que tal um chá em vez disso?”
+- "Lamento, esta está a ser irritante. Vamos parar."
+- "Está a correr bem. Estou aqui mesmo ao lado."
+- "Tem tempo para me ajudar com outra coisa?"
+- "Preferimos tomar um chá?"
 
-Depois, termine a atividade sem fazer disso um caso. A página [primeiros passos após o diagnóstico](/caregiving/after-dementia-diagnosis/) é um bom ponto de partida para encontrar apoio.
+Depois termine a atividade sem fazer disso um caso. A página [primeiros passos depois de um diagnóstico](/caregiving/after-dementia-diagnosis/) é um ponto de partida para apoio.
 
 ## O que devo evitar?
 
 Algumas reações naturais tendem a piorar as coisas.
 
-- **Discutir ou insistir.** “Vamos, só mais uma” ou “Você adora isto” raramente ajudam.
-- **Fazer perguntas de teste ou corrigir.** “Sabe o que é isto?” ou “Não, esse está errado” aumenta a pressão.
-- **Levar para o lado pessoal.** O NIA lembra que é a doença, e não a pessoa, que causa estas mudanças.
-- **Apressar ou pressionar.** A Alzheimer's Association aconselha a não levantar a voz, a não mostrar alarme, a não encurralar, a não aglomerar, a não conter, a não criticar, a não ignorar nem discutir com a pessoa, e a evitar movimentos bruscos fora do campo de visão dela.
-- **Usar a culpa.** “Preparei tudo isto para si” deixa os dois pior.
-- **Rotular.** “Teimosa” ou “difícil” esconde a razão verdadeira e torna a solução mais difícil.
+- **Discutir ou insistir.** "Vamos lá, só mais um" ou "Você adora isto" raramente ajudam.
+- **Pôr à prova ou corrigir.** "Sabe o que isto é?" ou "Não, esse está errado" aumentam a pressão.
+- **Levar para o lado pessoal.** O NIA lembra aos cuidadores que é a doença, e não a pessoa, que provoca estas mudanças.
+- **Apertar ou apressar.** A Alzheimer's Association aconselha a não levantar a voz, a não mostrar alarme, a não encurralar nem se aglomerar à volta da pessoa, a não a conter fisicamente, a não criticar, a não ignorar nem discutir, e a evitar movimentos bruscos fora do seu campo de visão.
+- **Usar a culpa.** "Preparei tudo isto para si" deixa os dois pior.
+- **Rotular.** "Teimoso" ou "difícil" esconde a razão real e torna o problema mais difícil de resolver.
 
-## Como descobrir o que está por trás das recusas repetidas?
+## Como descobrir o que está por trás de recusas repetidas?
 
-Anote algo simples durante uma ou duas semanas. O NIA diz que registar as mudanças de comportamento ajuda cuidadores e profissionais de saúde a reconhecer um padrão e a perceber a causa.
+Mantenha uma nota simples durante uma ou duas semanas. O NIA diz que registar as mudanças de comportamento pode ajudar cuidadores e profissionais de saúde a reconhecer um padrão e a perceber a causa.
 
 Anote:
 
 - a hora do dia;
-- o que ofereceu e como pediu;
-- o que estava a acontecer à volta (barulho, visitas, televisão);
-- como a pessoa dormiu, comeu e bebeu, e quando foi à casa de banho pela última vez;
-- qualquer medicamento novo ou doença recente.
+- o que propôs e como pediu;
+- o que se passava à sua volta (barulho, visitas, televisão);
+- como dormiu, comeu e bebeu, e quando foi à casa de banho pela última vez;
+- quaisquer medicamentos novos ou doença recente.
 
-Os padrões costumam aparecer depressa: recusas que só acontecem depois das 4 da tarde, só com um certo jogo ou só quando a televisão está ligada. O [guia sobre comportamentos na demência](https://www.caregiver.org/resource/caregivers-guide-understanding-dementia-behaviors/) da Family Caregiver Alliance resume bem: não podemos mudar a pessoa, mas podemos mudar o nosso próprio comportamento e o ambiente.
+Os padrões costumam aparecer depressa: recusas que só acontecem depois das 4 da tarde, só com um determinado jogo, ou só quando a televisão está ligada. O [guia sobre comportamentos da demência](https://www.caregiver.org/resource/caregivers-guide-understanding-dementia-behaviors/) da Family Caregiver Alliance diz isto com simplicidade: não conseguimos mudar a pessoa, mas podemos mudar a nossa forma de agir e o ambiente.
 
-## Quando devo falar com um médico sobre recusa ou irritação?
+## Quando devo falar com um médico sobre recusa ou frustração?
 
-Fale com um médico quando o comportamento mudar de repente, depressa ou junto com sinais de doença. O NIA diz que mudanças súbitas ou que oscilam rapidamente, sobretudo se a pessoa teve uma infeção ou alterações recentes na medicação, devem ser levadas de imediato ao conhecimento de um médico.
+Fale com um médico quando o comportamento mudar de forma súbita, rápida ou junto com sinais de doença. O NIA diz que mudanças súbitas ou muito flutuantes no comportamento, sobretudo se a pessoa tiver tido uma infeção ou alterações recentes na medicação, devem ser comunicadas a um médico de imediato.
 
 Contacte o médico sem demora se notar:
 
 - confusão súbita ou uma grande mudança ao longo de horas ou dias;
-- sinais de dor, como fazer careta, proteger uma parte do corpo ou ter dificuldade nova em mover-se;
+- sinais de dor, como caretas, proteção de uma parte do corpo, ou dificuldade nova em mover-se;
 - febre ou outros sinais de infeção;
 - medicamentos novos ou alterados seguidos de uma mudança de comportamento;
-- perda de interesse em quase tudo, choro frequente ou isolamento que dure mais de algumas semanas;
-- recusa de comida ou bebida.
+- perda de interesse em quase tudo, choro fácil ou isolamento que dure mais de duas semanas;
+- recusa de comida ou de bebida.
 
-A Alzheimer's Association recomenda uma avaliação médica completa para qualquer pessoa com sintomas de comportamento, sobretudo quando surgem de repente. A Family Caregiver Alliance também aconselha a confirmar primeiro com o médico, porque os problemas de comportamento podem ter uma causa médica. Não comece, pare nem altere nenhum medicamento sem falar com um médico ou farmacêutico.
+A Alzheimer's Association recomenda uma avaliação médica completa a quem tenha sintomas de comportamento, sobretudo quando surgem de repente. A Family Caregiver Alliance também aconselha a confirmar primeiro com o médico, porque os problemas de comportamento podem ter uma causa médica. Não comece, pare nem altere nenhum medicamento sem falar com um médico ou farmacêutico.
 
-Se alguém estiver em perigo ou houver sinais de emergência médica, ligue para o número de emergência da sua zona. O NIA sugere avisar quem atender que a pessoa tem demência. Se a raiva se tornar agressão física, afaste-se e peça orientação ao médico ou à equipa de cuidados.
+Se alguém estiver em perigo ou houver sinais de emergência médica, ligue para o 112. O NIA sugere dizer a quem atende que a pessoa tem demência. Se a raiva se tornar física, afaste-se e peça conselho ao médico ou à equipa de cuidados.
 
-## Há problema em não fazer nada?
+## Há problema se não fizermos nada?
 
-Não. Alguns dias, a melhor atividade é nenhuma: estar sentados juntos, dar as mãos, ouvir um disco preferido ou observar pássaros pela janela. Isso não é um fracasso. O nosso [guia para jogar juntos](/caregiving/how-to-play-together/) explica porque é que parar cedo, ou nem começar, pode ser a decisão certa.
+Não. Alguns dias, a melhor atividade é não fazer nenhuma: estar sentados juntos, dar as mãos, ouvir um disco preferido ou ver os pássaros pela janela. Isso não é um fracasso. O nosso [guia para jogar em conjunto](/caregiving/how-to-play-together/) explica porque parar cedo, ou nunca começar, pode ser a decisão certa.
