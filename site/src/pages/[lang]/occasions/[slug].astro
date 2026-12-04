@@ -1,0 +1,19 @@
+---
+import type { GetStaticPaths } from 'astro';
+import HubView from '../../../views/HubView.astro';
+import { translatedHubs } from '../../../i18n/activity-translations';
+import { localeInfo } from '../../../i18n/locales';
+
+// Occasion hubs are served at /<language>/occasions/<slug>/, like /occasions/<slug>/ in English.
+export const getStaticPaths = (async () =>
+  (await translatedHubs())
+    .filter((hub) => hub.id.startsWith('occasions/'))
+    .map((hub) => ({
+      params: { lang: localeInfo(hub.lang).prefix, slug: hub.id.slice('occasions/'.length) },
+      props: { lang: hub.lang },
+    }))) satisfies GetStaticPaths;
+
+const { slug } = Astro.params;
+const { lang } = Astro.props;
+---
+<HubView id={`occasions/${slug}`} lang={lang} />

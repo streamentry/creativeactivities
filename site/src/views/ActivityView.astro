@@ -13,45 +13,49 @@ import ActivityFeedback from '../components/ActivityFeedback.astro';
 import SuggestCorrection from '../components/SuggestCorrection.astro';
 import { SITE } from '../lib/site';
 import { breadcrumbs, howTo } from '../lib/schema';
-import {
-  SAFETY_FLAG_LABELS,
-  TYPE_LABELS,
-  VARIATION_LABELS,
-  factList,
-  glance,
-  listedActivities,
-  reviewByline,
-  REVIEW_LIMIT,
-} from '../lib/activities';
+import { factList, glance, listedActivities, reviewByline } from '../lib/activities';
 import { resolveGuide } from '../i18n/guides';
 import { qrSvg } from '../lib/qr';
 import ActivityChanges from '../components/ActivityChanges.astro';
-import { PAUSE_LINE, SCOPE_LINE } from '../lib/scope';
 import { STAGE_TEXT } from '../lib/group-stage';
 import { relatedCards, type RelatedFacts } from '../lib/related';
 import { overdueSince } from '../../scripts/review-queue-lib.mjs';
 import { CardListen, StepListen } from '../components/CardListen';
 import { PlainToggle } from '../components/PlainToggle';
-import { ui } from '../i18n/ui';
+import { fill, templateParts, ui } from '../i18n/ui';
+import { localeInfo, localePath } from '../i18n/locales';
+import { cardLanguages, findTranslatedCard, translatedCards } from '../i18n/activity-translations';
+import { isStale } from '../../scripts/translation-freshness-lib.mjs';
 
 interface Props {
+  /** The English entry: the source of every fact. */
   activity: CollectionEntry<'activityCards'>;
+  /** Language of the page; English unless the card has a translation into it. */
+  lang?: string;
 }
-const { activity } = Astro.props;
-const d = activity.data;
+const { activity, lang = 'en' } = Astro.props;
+const translated = lang === 'en' ? undefined : await findTranslatedCard(lang, activity.id);
+if (lang !== 'en' && !translated) throw new Error(`No ${lang} translation of activity ${activity.id}`);
+/** The card as this page shows it: English, or the English facts with the translation's words. */
+const d = translated ? translated.data : activity.data;
+const t = ui(lang);
+const a = t.activity;
+const l = (p: string) => localePath(lang, p);
 const withdrawn = d.withdrawn;
-const { Content } = await render(activity);
-const path = `/activity/${activity.id}/`;
+const { Content } = await render(translated ? (translated.translation as NonNullable<typeof translated.translation>) : activity);
+const path = l(`/activity/${activity.id}/`);
 const crumbs = [
-  { href: '/activity/', label: 'Find an activity' },
+  // The finder has no translated version yet, so its link stays the English page.
+  { href: '/activity/', label: a.findAnActivity },
   { href: path, label: d.name },
 ];
 /** The labelled ticket under the title: the facts a caregiver needs before starting. */
-const LEDGER = ['Setup', 'Activity', 'Cost', 'Mess', 'Where', 'Help'];
-const ledger = factList(d, 'en').filter((f) => LEDGER.includes(f.label));
-const qr = qrSvg(`${SITE.url}${path}`, `QR code for the ${d.name} page`);
+const LEDGER = ['setup', 'activity', 'cost', 'mess', 'where', 'help'];
+const ledger = factList(d, lang, a).filter((f) => LEDGER.includes(f.key));
+const qr = qrSvg(`${SITE.url}${path}`, fill(a.qrLabel, { name: d.name }));
+const dateLocale = lang === 'en' ? 'en-US' : localeInfo(lang).bcp47;
 const dateText = (date: Date) =>
-  date.toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC' });
+  date.toLocaleDateString(dateLocale, { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC' });
 const isoDate = (date: Date) => date.toISOString().slice(0, 10);
 /** MET-011: only a review date counts; an edit never resets the clock, and a card with no review is not yet reviewed. */
 const reviewedOn = d.review?.date ? isoDate(d.review.date) : null;
@@ -60,6 +64,10 @@ const reviewDue = reviewedOn ? overdueSince(reviewedOn, isoDate(new Date())) : n
 
 const all = await getCollection('activityCards');
 const shown = listedActivities(all);
+/** Cards with a translation into this page's language, so related cards link to the page in the reader's language. */
+const translatedHere = new Map(
+  lang === 'en' ? [] : (await translatedCards()).filter((c) => c.lang === lang).map((c) => [c.id, c] as const),
+);
 /** Related cards: hand-picked first, then the best functional matches to three (WEB-008). */
 const facts = (a: (typeof shown)[number]): RelatedFacts => ({
   slug: a.id,
@@ -79,8 +87,8 @@ const guides = withdrawn
   : (
       await Promise.all(
         d.guides.map(async (ref) => {
-          const guide = await resolveGuide('en', ref);
-          return guide ? { href: `/${guide.id}/`, title: guide.entry.data.title } : null;
+          const guide = await resolveGuide(lang, ref);
+          return guide ? { href: localePath(guide.lang, `/${guide.id}/`), title: guide.entry.data.title, lang: guide.lang } : null;
         }),
       )
     )
@@ -92,13 +100,23 @@ const materialsImages = d.images.filter((image) => image.kind === 'materials');
 const stepImages = (step: number) => d.images.filter((image) => image.step === step);
 const hasSmallParts = d.safetyFlags.includes('small-parts');
 /** WEB-020: the Listen controls. Safety notes shown above the steps are read first. */
-const listen = ui('en').listen;
+const listen = t.listen;
 const listenStep = { listen: listen.listen, stop: listen.stop, stepLabel: listen.stepLabel, stopStep: listen.stopStep };
 // Read-aloud says the safety flags and notes before the steps, so a listener hears them before starting.
-const listenLead = [...d.safetyFlags.map((flag) => SAFETY_FLAG_LABELS[flag]).filter(Boolean), ...d.safety];
+const listenLead = [...d.safetyFlags.map((flag) => a.safetyFlags[flag]).filter(Boolean), ...d.safety];
+/** The group view's dialog and the client script's messages are English only for now, so a translated page leaves the group button out. */
+const offerGroupView = lang === 'en';
+/** The reviewer's notes are English; a translated page marks them so screen readers read them correctly. */
+const reviewLang = lang === 'en' ? undefined : 'en';
+/** Messages the page script shows; English is the fallback inside the script. */
+const scriptText = JSON.stringify({ saveForLater: a.saveForLater, saved: a.saved, saveBlocked: a.saveBlocked, savedStatus: a.savedStatus, removedStatus: a.removedStatus, linkCopied: a.linkCopied, copyThisLink: a.copyThisLink });
+// L10N: a translation made from an older English card says so, and points to the current one.
+const isoDay = (date: Date) => date.toISOString().slice(0, 10);
+const stale = translated !== undefined && translated.translation !== undefined && isStale(isoDay(translated.translation.data.translatedFrom), isoDay(activity.data.updated));
+const available = await cardLanguages(activity.id);
 
 const jsonLd = withdrawn
-  ? [breadcrumbs(crumbs)]
+  ? [breadcrumbs(crumbs, lang)]
   : [
       howTo({
         path,
@@ -109,38 +127,52 @@ const jsonLd = withdrawn
         totalMinutes: d.prepMinutes + d.activityMinutes[1],
         supplies: d.materials,
         steps: d.steps,
+        ...(lang === 'en' ? {} : { lang: localeInfo(lang).bcp47 }),
       }),
-      breadcrumbs(crumbs),
+      breadcrumbs(crumbs, lang),
     ];
 ---
-<BaseLayout title={d.seoTitle ?? d.name} description={d.description} type="article" image="/og/activities.png" jsonLd={jsonLd} noindex={Boolean(withdrawn)}>
-  <Breadcrumbs items={crumbs} />
-  <div class="container activity activity-page" data-view={withdrawn ? undefined : activity.id}>
+<BaseLayout title={d.seoTitle ?? d.name} description={d.description} type="article" image="/og/activities.png" jsonLd={jsonLd} noindex={Boolean(withdrawn)} available={available}>
+  <Breadcrumbs items={crumbs} lang={lang} />
+  <div class="container activity activity-page" data-view={withdrawn ? undefined : activity.id} data-text={lang === 'en' ? undefined : scriptText}>
+    {
+      stale && (
+        <aside class="notice" aria-label={t.guide.staleAria} lang={t.guide.staleText === ui('en').guide.staleText ? 'en' : undefined} data-stale-translation>
+          <Icon name="info" />
+          <div>
+            <strong>{t.guide.staleTitle}</strong>
+            <p>
+              {t.guide.staleText} {a.staleSafety}{' '}
+              <a href={`/activity/${activity.id}/`} hreflang="en" lang="en">{t.guide.staleLink}</a>
+            </p>
+          </div>
+        </aside>
+      )
+    }
     {
       withdrawn ? (
         <header class="activity-head">
-          <p class="eyebrow">Withdrawn</p>
+          <p class="eyebrow">{a.withdrawn}</p>
           <h1>{d.name}</h1>
           <section class="activity-withdrawn" aria-labelledby="withdrawn-title">
-            <h2 id="withdrawn-title">This activity has been withdrawn</h2>
+            <h2 id="withdrawn-title">{a.withdrawnTitle}</h2>
             <p>{withdrawn.reason}</p>
             <p>
-              Withdrawn on <time datetime={isoDate(withdrawn.date)}>{dateText(withdrawn.date)}</time>. Please do not print
-              or use this card.
+              {templateParts(a.withdrawnOn).map((part) => ('slot' in part ? <time datetime={isoDate(withdrawn.date)}>{dateText(withdrawn.date)}</time> : part.text))}
             </p>
             {withdrawn.replacement && <p>{withdrawn.replacement}</p>}
             <p>
-              <a href="/activity/">Find another activity</a>
+              <a href="/activity/">{a.findAnother}</a>
             </p>
           </section>
         </header>
       ) : (
         <>
     <header class="activity-head">
-      <p class="eyebrow">{TYPE_LABELS[d.type]}</p>
+      <p class="eyebrow">{a.types[d.type]}</p>
       <h1 data-stage="title">{d.name}</h1>
       <p class="activity-head__summary" data-stage="summary">{d.summary}</p>
-      <p class="activity-scope">{SCOPE_LINE}</p>
+      <p class="activity-scope">{a.scopeLine}</p>
       <dl class="activity-ledger">
         {
           ledger.map((f) => (
@@ -151,34 +183,41 @@ const jsonLd = withdrawn
           ))
         }
       </dl>
-      {hasSmallParts && <p class="activity-age"><strong>{SAFETY_FLAG_LABELS['small-parts']}.</strong></p>}
-      <p class="activity-materials"><strong>Materials:</strong> {d.materials.length} everyday things, listed below</p>
+      {hasSmallParts && <p class="activity-age"><strong>{a.safetyFlags['small-parts']}.</strong></p>}
+      <p class="activity-materials"><strong>{a.materialsLabel}</strong> {fill(a.materialsSummary, { n: d.materials.length })}</p>
       <div class="btn-row no-print">
-        <a class="btn btn--primary" href="#steps"><Icon name="play" />Start activity</a>
-        <button type="button" class="btn" data-group-stage hidden><Icon name="people" />{STAGE_TEXT.open}</button>
-        <button type="button" class="btn" data-print hidden><Icon name="print" />Print the card</button>
+        <a class="btn btn--primary" href="#steps"><Icon name="play" />{a.startActivity}</a>
+        {offerGroupView && <button type="button" class="btn" data-group-stage hidden><Icon name="people" />{STAGE_TEXT.open}</button>}
+        <button type="button" class="btn" data-print hidden><Icon name="print" />{a.printCard}</button>
         <button type="button" class="btn" data-save={activity.id} aria-pressed="false" hidden>
-          <Icon name="heart" /><span data-save-label>Save for later</span>
+          <Icon name="heart" /><span data-save-label>{a.saveForLater}</span>
         </button>
-        <button type="button" class="btn" data-share={activity.id} data-share-text={activity.data.summary} hidden><Icon name="share" />Share</button>
+        <button type="button" class="btn" data-share={activity.id} data-share-text={d.summary} hidden><Icon name="share" />{a.share}</button>
       </div>
-      <p class="no-print activity-large-print"><a href={`${path}large-print/`}>Large-print card</a> (same steps, bigger type)</p>
+      <p class="no-print activity-large-print">{
+        lang === 'en' ? (
+          <><a href={`${path}large-print/`}>{a.largePrint}</a> {a.largePrintNote}</>
+        ) : (
+          /* The large-print card is not translated yet: it stays the English page. */
+          <><a href={`/activity/${activity.id}/large-print/`} hreflang="en" lang="en">{ui('en').activity.largePrint}</a> {ui('en').activity.largePrintNote}</>
+        )
+      }</p>
       <p class="activity-status no-print" data-activity-status role="status" aria-live="polite"></p>
-      {d.enjoy && <p class="activity-head__enjoy"><strong>Who might enjoy it:</strong> {d.enjoy}</p>}
+      {d.enjoy && <p class="activity-head__enjoy"><strong>{a.whoEnjoy}</strong> {d.enjoy}</p>}
     </header>
 
     <div class="activity-layout">
       <div class="activity-main">
         <section class="activity-need" aria-labelledby="need">
-          <h2 id="need">What you need</h2>
-          {materialsImages.map((image) => <ActivityImage image={image} variant="materials" />)}
+          <h2 id="need">{a.whatYouNeed}</h2>
+          {materialsImages.map((image) => <ActivityImage image={image} variant="materials" lang={lang} />)}
           <ul class="activity-list activity-check" data-stage="materials">
             {d.materials.map((m) => <li>{m}</li>)}
           </ul>
           {
             d.substitutions.length > 0 && (
               <>
-                <h3>No need to buy anything special</h3>
+                <h3>{a.noNeedToBuy}</h3>
                 <ul class="activity-list">
                   {d.substitutions.map((s) => <li>{s}</li>)}
                 </ul>
@@ -188,17 +227,17 @@ const jsonLd = withdrawn
         </section>
 
         <section class="reveal" aria-labelledby="steps">
-          <h2 id="steps" tabindex="-1">What to do</h2>
+          <h2 id="steps" tabindex="-1">{a.whatToDo}</h2>
           <CardListen client:idle title={d.name} steps={d.steps} lead={listenLead} ui={listen} />
-          {d.plainSteps && <PlainToggle client:idle />}
-          {resultImages.map((image) => <ActivityImage image={image} />)}
+          {d.plainSteps && (lang === 'en' ? <PlainToggle client:idle /> : <PlainToggle client:idle label={a.shortSteps} />)}
+          {resultImages.map((image) => <ActivityImage image={image} lang={lang} />)}
           <ol class="activity-steps" data-stage="steps">
             {
               d.steps.map((step, i) => (
                 <li>
                   {step}
                   <StepListen client:idle n={i + 1} text={step} ui={listenStep} />
-                  {stepImages(i + 1).map((image) => <ActivityImage image={image} />)}
+                  {stepImages(i + 1).map((image) => <ActivityImage image={image} lang={lang} />)}
                 </li>
               ))
             }
@@ -211,23 +250,24 @@ const jsonLd = withdrawn
         </section>
 
         <section class="activity-stop reveal" aria-labelledby="stop">
-          <h2 id="stop">It is okay to stop or change it</h2>
+          <h2 id="stop">{a.okToStop}</h2>
           <p data-stage="stop">{d.stopNote}</p>
-          <p>{PAUSE_LINE}</p>
+          <p>{a.pauseLine}</p>
         </section>
 
-        <ActivityFeedback activity={activity.id} />
+        {/* The feedback form is English only for now; its language is stated so screen readers read it correctly. */}
+        {lang === 'en' ? <ActivityFeedback activity={activity.id} /> : <div lang="en"><ActivityFeedback activity={activity.id} /></div>}
 
         <section class="activity-adapt reveal" aria-labelledby="adapt">
-          <h2 id="adapt">Make it easier or different</h2>
+          <h2 id="adapt">{a.makeEasier}</h2>
           {
             d.variations.length > 1 && (
               <nav class="variation-chips no-print" aria-labelledby="variation-chips-label">
-                <p id="variation-chips-label" class="variation-chips__label">Jump to a version</p>
+                <p id="variation-chips-label" class="variation-chips__label">{a.jumpToVersion}</p>
                 <ul class="variation-chips__list">
                   {d.variations.map((v) => (
                     <li>
-                      <a href={`#${v.kind}`} data-variation={v.kind}>{VARIATION_LABELS[v.kind]}</a>
+                      <a href={`#${v.kind}`} data-variation={v.kind}>{a.variations[v.kind]}</a>
                     </li>
                   ))}
                 </ul>
@@ -238,7 +278,7 @@ const jsonLd = withdrawn
             {
               d.variations.map((v) => (
                 <div id={v.kind} class="activity-variation" tabindex="-1">
-                  <dt>{VARIATION_LABELS[v.kind]}</dt>
+                  <dt>{a.variations[v.kind]}</dt>
                   <dd>{v.text}</dd>
                 </div>
               ))
@@ -246,50 +286,51 @@ const jsonLd = withdrawn
           </dl>
         </section>
 
-        {d.crisisRoute && <CrisisRoute />}
+        {d.crisisRoute && (lang === 'en' ? <CrisisRoute /> : <div lang="en"><CrisisRoute /></div>)}
 
         <section class="activity-safety reveal" aria-labelledby="safety">
-          <h2 id="safety"><Icon name="shield" />Safety</h2>
-          <SafetyFlags flags={d.safetyFlags} />
+          <h2 id="safety"><Icon name="shield" />{a.safety}</h2>
+          <SafetyFlags flags={d.safetyFlags} lang={lang} />
           <ul class="activity-list">
             {d.safety.map((s) => <li>{s}</li>)}
           </ul>
-          <p class="muted">These are practical suggestions, not medical advice. You know the person best.</p>
+          <p class="muted">{a.medicalNote}</p>
         </section>
 
         {
           d.review && (
             <section class="activity-review reveal" aria-labelledby="review">
-              <h2 id="review">What the reviewer checked</h2>
-              <p>{d.review.scope}</p>
-              <p class="muted">{REVIEW_LIMIT}</p>
-              <h3>Not for</h3>
-              <ul class="activity-list">
+              <h2 id="review">{a.reviewHeading}</h2>
+              {lang !== 'en' && <p class="muted">{a.originalReviewNote}</p>}
+              <p lang={reviewLang}>{d.review.scope}</p>
+              <p class="muted" lang={reviewLang}>{ui('en').activity.reviewLimit}</p>
+              <h3 lang={reviewLang}>{ui('en').activity.notFor}</h3>
+              <ul class="activity-list" lang={reviewLang}>
                 {d.review.notFor.map((s) => <li>{s}</li>)}
               </ul>
-              <h3>Not for use without someone nearby</h3>
-              <ul class="activity-list">
+              <h3 lang={reviewLang}>{ui('en').activity.notUnsupervised}</h3>
+              <ul class="activity-list" lang={reviewLang}>
                 {d.review.notUnsupervised.map((s) => <li>{s}</li>)}
               </ul>
-              <h3>Stop if</h3>
-              <ul class="activity-list">
+              <h3 lang={reviewLang}>{ui('en').activity.stopIf}</h3>
+              <ul class="activity-list" lang={reviewLang}>
                 {d.review.stopSigns.map((s) => <li>{s}</li>)}
               </ul>
             </section>
           )
         }
 
-        <section class="prose activity-about reveal" aria-label="About this activity">
+        <section class="prose activity-about reveal" aria-label={a.aboutAria}>
           <Content />
         </section>
       </div>
 
-      <aside class="activity-aside" aria-label="At a glance">
+      <aside class="activity-aside" aria-label={a.atAGlance}>
         <div class="aside-box">
-          <h2>At a glance</h2>
+          <h2>{a.atAGlance}</h2>
           <dl class="activity-facts">
             {
-              factList(d, 'en').map((f) => (
+              factList(d, lang, a).map((f) => (
                 <div>
                   <dt>{f.label}</dt>
                   <dd>{f.value}</dd>
@@ -304,17 +345,22 @@ const jsonLd = withdrawn
     {
       related.length > 0 && (
         <section class="section activity-next no-print reveal" aria-labelledby="next">
-          <h2 id="next">What to try next</h2>
+          <h2 id="next">{a.tryNext}</h2>
           <ul class="activity-grid">
-            {related.map((a) => (
-              <li>
-                <a class="activity-card" href={`/activity/${a.id}/`}>
-                  <span class="activity-card__type">{TYPE_LABELS[a.data.type]}</span>
-                  <span class="activity-card__name">{a.data.name}</span>
-                  <span class="activity-card__glance">{glance(a.data).slice(0, 3).join(' · ')}</span>
-                </a>
-              </li>
-            ))}
+            {related.map((r) => {
+              const there = translatedHere.get(r.id);
+              const inEnglish = lang !== 'en' && !there;
+              const shownData = there ? there.data : r.data;
+              return (
+                <li>
+                  <a class="activity-card" href={inEnglish ? `/activity/${r.id}/` : l(`/activity/${r.id}/`)} hreflang={inEnglish ? 'en' : undefined}>
+                    <span class="activity-card__type">{a.types[r.data.type]}</span>
+                    <span class="activity-card__name" lang={inEnglish ? 'en' : undefined}>{shownData.name}</span>
+                    <span class="activity-card__glance">{glance(r.data, a).slice(0, 3).join(' · ')}</span>
+                  </a>
+                </li>
+              );
+            })}
           </ul>
         </section>
       )
@@ -323,38 +369,47 @@ const jsonLd = withdrawn
       )
     }
 
-    {!withdrawn && <ActivityChanges changes={d.changes} updated={d.updated} />}
+    {!withdrawn && <ActivityChanges changes={d.changes} updated={d.updated} lang={lang} />}
 
     <footer class="activity-byline">
       <p>
         {/* Explicit spaces: Astro drops the line breaks between text, expressions and tags. */}
-        By {d.author}.{' '}
-        {d.review && <>{reviewByline(d.review, dateText(d.review.date))}{' '}</>}
-        Published <time datetime={isoDate(d.published)}>{dateText(d.published)}</time>, updated{' '}
-        <time datetime={isoDate(d.updated)}>{dateText(d.updated)}</time>.{' '}
+        {fill(a.byAuthor, { author: d.author })}{' '}
+        {d.review && <>{reviewByline(d.review, dateText(d.review.date), a)}{' '}</>}
+        {templateParts(a.publishedUpdated).map((part) =>
+          'slot' in part ? (
+            part.slot === 'published' ? (
+              <time datetime={isoDate(d.published)}>{dateText(d.published)}</time>
+            ) : (
+              <time datetime={isoDate(d.updated)}>{dateText(d.updated)}</time>
+            )
+          ) : (
+            part.text
+          ),
+        )}{' '}
         {!reviewedOn && (
           <>
-            <span data-review-missing>Not yet reviewed by an outside reviewer.</span>{' '}
+            <span data-review-missing>{a.notYetReviewedOutside}</span>{' '}
           </>
         )}
         {reviewDue && (
           <>
-            <strong data-review-due>Due for a check since <time datetime={reviewDue}>{dateText(new Date(`${reviewDue}T00:00:00Z`))}</time>.</strong>{' '}
-            Read the safety notes with extra care until it is checked.{' '}
+            <strong data-review-due>{templateParts(a.dueSince).map((part) => ('slot' in part ? <time datetime={reviewDue}>{dateText(new Date(`${reviewDue}T00:00:00Z`))}</time> : part.text))}</strong>{' '}
+            {a.dueNote}{' '}
           </>
         )}
-        <a href="/editorial-policy/">How we write</a> ·{' '}
-        <a href="/corrections/#report-safety">Report a safety problem</a>
+        <a href={l('/editorial-policy/')}>{a.howWeWrite}</a> ·{' '}
+        <a href="/corrections/#report-safety">{a.reportSafety}</a>
       </p>
-      <SuggestCorrection title={d.name} path={path} />
+      <SuggestCorrection title={d.name} path={path} lang={lang} />
       {
         guides.length > 0 && (
           <p class="no-print">
-            Recommended in:{' '}
+            {a.recommendedIn}{' '}
             {guides.map((g, i) => (
               <>
                 {i > 0 && ', '}
-                <a href={g.href}>{g.title}</a>
+                <a href={g.href} hreflang={g.lang !== lang ? g.lang : undefined} lang={g.lang !== lang ? g.lang : undefined}>{g.title}</a>
               </>
             ))}
           </p>
@@ -365,14 +420,9 @@ const jsonLd = withdrawn
           <>
             <div class="print-only print-qr">
               <Fragment set:html={qr} />
-              <p>
-                Scan for easier versions, safety notes and more ideas, or visit {SITE.domain}{path}.
-                Free to print and share for personal and noncommercial use.
-              </p>
+              <p>{fill(a.printQr, { url: `${SITE.domain}${path}` })}</p>
             </div>
-            <p class="print-only print-version">
-              Version {isoDate(d.updated)} · {SITE.domain}{path}
-            </p>
+            <p class="print-only print-version">{fill(a.printVersion, { date: isoDate(d.updated), url: `${SITE.domain}${path}` })}</p>
           </>
         )
       }
@@ -389,6 +439,21 @@ const jsonLd = withdrawn
   const viewed = document.querySelector<HTMLElement>('[data-view]')?.dataset.view;
   if (viewed) track('activity_view', { activity: viewed });
 
+  // The page's own wording for the messages below; English when the page gives none.
+  const text: Record<string, string> = {
+    saveForLater: 'Save for later',
+    saved: 'Saved',
+    saveBlocked: 'This browser did not allow saving. The page address still works as a bookmark.',
+    savedStatus: 'Saved on this device. Find it under Saved activities on the Find an activity page.',
+    removedStatus: 'Removed from saved activities.',
+    linkCopied: 'Link copied. Paste it into a message or an email.',
+    copyThisLink: 'Copy this link to share it: {url}',
+  };
+  try {
+    Object.assign(text, JSON.parse(document.querySelector<HTMLElement>('[data-text]')?.dataset.text ?? '{}'));
+  } catch {
+    // Keep the English messages.
+  }
   const status = document.querySelector<HTMLElement>('[data-activity-status]');
   const say = (text: string) => {
     if (status) status.textContent = text;
@@ -402,20 +467,20 @@ const jsonLd = withdrawn
     const label = saveButton.querySelector<HTMLElement>('[data-save-label]');
     const show = (saved: boolean) => {
       saveButton.setAttribute('aria-pressed', String(saved));
-      if (label) label.textContent = saved ? 'Saved' : 'Save for later';
+      if (label) label.textContent = (saved ? text.saved : text.saveForLater) ?? '';
     };
     show(isSaved(loadSaved(storage), slug));
     saveButton.hidden = false;
     saveButton.addEventListener('click', () => {
       const next = toggleSaved(loadSaved(storage), slug);
       if (!saveSaved(storage, next)) {
-        say('This browser did not allow saving. The page address still works as a bookmark.');
+        say(text.saveBlocked ?? '');
         return;
       }
       const saved = isSaved(next, slug);
       show(saved);
       if (saved) track('activity_save', { activity: slug });
-      say(saved ? 'Saved on this device. Find it under Saved activities on the Find an activity page.' : 'Removed from saved activities.');
+      say((saved ? text.savedStatus : text.removedStatus) ?? '');
     });
   }
 
@@ -436,9 +501,9 @@ const jsonLd = withdrawn
       }
       try {
         await navigator.clipboard.writeText(url);
-        say('Link copied. Paste it into a message or an email.');
+        say(text.linkCopied ?? '');
       } catch {
-        say(`Copy this link to share it: ${url}`);
+        say((text.copyThisLink ?? '').replace('{url}', url));
       }
     });
   }

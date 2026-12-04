@@ -1,0 +1,11 @@
+---
+import type { GetStaticPaths } from 'astro';
+import HubView from '../../views/HubView.astro';
+import { hubStaticPaths } from '../../i18n/activity-translations';
+
+// Built only in the languages this hub is translated into (src/content/hubs-i18n/<code>/grandparent-grandchild-activities.md).
+export const getStaticPaths = (() => hubStaticPaths('grandparent-grandchild-activities')) satisfies GetStaticPaths;
+
+const { lang } = Astro.props;
+---
+<HubView id="grandparent-grandchild-activities" lang={lang} />

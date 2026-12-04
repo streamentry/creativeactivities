@@ -1,5 +1,7 @@
 ---
 /** A step, result or materials picture (WEB-012): always alt text, a caption and a visible credit. */
+import { fill, ui } from '../i18n/ui';
+
 interface Props {
   /** "materials" pictures sit in "What you need" and stay off the printed card (the list covers it). */
   variant?: 'result' | 'materials';
@@ -9,13 +11,15 @@ interface Props {
     caption: string;
     provenance: { creator: string; rights: string };
   };
+  lang?: string;
 }
-const { image, variant = 'result' } = Astro.props;
+const { image, variant = 'result', lang = 'en' } = Astro.props;
+const credit = fill(ui(lang).activity.pictureCredit, { creator: image.provenance.creator, rights: image.provenance.rights });
 ---
 <figure class:list={['activity-figure', variant === 'materials' && 'activity-figure--materials']}>
   <img src={image.src} alt={image.alt} width="240" height="240" loading="lazy" decoding="async" />
   <figcaption>
     <span>{image.caption}</span>
-    <span class="activity-figure__credit">Picture: {image.provenance.creator}. {image.provenance.rights}</span>
+    <span class="activity-figure__credit">{credit}</span>
   </figcaption>
 </figure>

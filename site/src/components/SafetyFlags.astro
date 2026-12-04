@@ -1,16 +1,19 @@
 ---
-import { SAFETY_FLAG_LABELS, type SafetyFlag } from '../lib/activities';
+import type { SafetyFlag } from '../lib/activities';
+import { ui } from '../i18n/ui';
 
 interface Props {
   flags: readonly SafetyFlag[];
+  lang?: string;
 }
-const { flags } = Astro.props;
+const { flags, lang = 'en' } = Astro.props;
+const a = ui(lang).activity;
 ---
-<ul class="flag-chips" aria-label="Safety flags for this activity">
+<ul class="flag-chips" aria-label={a.safetyFlagsAria}>
   {
     flags.map((flag) => (
       <li class:list={['flag-chip', `flag-chip--${flag}`]} data-flag={flag}>
-        {SAFETY_FLAG_LABELS[flag]}
+        {a.safetyFlags[flag]}
       </li>
     ))
   }

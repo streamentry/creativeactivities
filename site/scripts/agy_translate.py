@@ -10,7 +10,10 @@ the changed strings of each dictionary (merged into the existing translation)
 and every changed guide that is not retired. Finished tasks are recorded in
 `--progress`, so a long run can stop and resume.
 
-Kinds: ui, games, play (JSON dictionaries) and guides (markdown). A language
+Kinds: ui, games, play (JSON dictionaries), guides (markdown) and cards (the 56 activity cards and the
+hubs, one task per card or hub: `card/<slug>`, `hub/<id>`; `--cards a,b,occasions/gift` limits them).
+A ui file that only lacks a whole top-level section of English (for example `activity`) gets just that
+section translated and merged in. A language
 whose file is missing, or still an English copy, is (re)translated; finished
 files are skipped, so the script can be stopped and started again. Output is
 validated (keys, {placeholders}, HTML tags, plural forms, guide frontmatter)
@@ -37,6 +40,10 @@ SITE = Path(__file__).resolve().parent.parent
 I18N = SITE / 'src/i18n'
 GUIDES = SITE / 'src/content/guides'
 GUIDES_I18N = SITE / 'src/content/guides-i18n'
+CARDS_EN = SITE / 'src/content/activity-cards'
+CARDS_I18N = SITE / 'src/content/activity-cards-i18n'
+HUBS_EN = SITE / 'src/content/hubs'
+HUBS_I18N = SITE / 'src/content/hubs-i18n'
 # Languages whose guides stay in English (src/i18n/english-guides.txt): guides are never translated
 # into them; their site and game strings still are.
 ENGLISH_GUIDES = {c for line in (SITE / 'src/i18n/english-guides.txt').read_text().splitlines()
@@ -441,6 +448,10 @@ def translate_json(kind: str, lang: dict, cats: list[str], only: set | None = No
     en = json.loads((I18N / kind / 'en.json').read_text())
     work = json.loads(json.dumps(en))
     existing = I18N / kind / f'{code}.json'
+    if only is None and kind == 'ui':
+        gap = missing_units(code)
+        if gap:  # a translated file that lacks English strings (a whole section such as `activity`, or single keys): translate only those and keep the rest
+            only = gap
     if only is not None and existing.exists():
         # Keep the current translation and refresh only the changed English strings. A string the
         # language does not have yet is translated too; leaving it out kept it in English for good.
@@ -695,11 +706,234 @@ def structure_mismatches(src: str, out: str) -> list[str]:
             return [f'structure check failed: {e}']
 
 
+# ---------------------------------------------------------------- cards and hubs
+
+_CHECK = None
+
+
+def card_checker():
+    """scripts/check-card-translation.py as a module (the same checks `check-card-translation.py <code>` runs)."""
+    global _CHECK
+    if _CHECK is None:
+        import importlib.util
+        spec = importlib.util.spec_from_file_location('check_card_translation', SITE / 'scripts/check-card-translation.py')
+        _CHECK = importlib.util.module_from_spec(spec)
+        sys.modules['check_card_translation'] = _CHECK
+        spec.loader.exec_module(_CHECK)  # type: ignore[union-attr]
+    return _CHECK
+
+
+def card_source(unit: str) -> Path:
+    """'card/<slug>' or 'hub/<id>' -> the English file."""
+    kind, _, name = unit.partition('/')
+    return (CARDS_EN if kind == 'card' else HUBS_EN) / f'{name}.md'
+
+
+def card_target(code: str, unit: str) -> Path:
+    kind, _, name = unit.partition('/')
+    return (CARDS_I18N if kind == 'card' else HUBS_I18N) / code / f'{name}.md'
+
+
+def card_units(selected: list[str] | None = None) -> list[str]:
+    """Every translatable card and hub, in order (cards first). Withdrawn or declined cards are never built
+    in another language, so they are left out. `selected` takes slugs, hub ids, or card/<slug>, hub/<id>."""
+    import yaml
+    units_ = []
+    for p in sorted(CARDS_EN.glob('*.md')):
+        front = yaml.safe_load(p.read_text().split('---', 2)[1])
+        if not (front.get('withdrawn') or front.get('reviewDeclined')):
+            units_.append(f'card/{p.stem}')
+    units_ += [f'hub/{p.relative_to(HUBS_EN).with_suffix("").as_posix()}' for p in sorted(HUBS_EN.rglob('*.md'))]
+    if not selected:
+        return units_
+    result = []
+    for raw in selected:
+        v = raw.strip().replace('\\', '/').removesuffix('.md')
+        if v.startswith('/') or '..' in Path(v).parts:
+            raise ValueError(f'invalid card or hub: {raw}')
+        match = [u for u in units_ if u == v or u.partition('/')[2] == v]
+        if not match:
+            raise ValueError(f'unknown (or withdrawn) card or hub: {raw}')
+        result += [u for u in match if u not in result]
+    return result
+
+
+def card_problems(code: str, unit: str, text: str, path: Path | None = None) -> str:
+    """Everything wrong with a candidate translation: the repo checker's errors (run on a temp copy so the
+    real file is never touched), plus pictures and change notes the English has but the file lacks."""
+    import yaml
+    chk = card_checker()
+    kind, _, name = unit.partition('/')
+    src = card_source(unit).read_text()
+    errs: list[str] = []
+    try:
+        fa = yaml.safe_load(src.split('---', 2)[1])
+        yaml.safe_load(text.split('---', 2)[1])
+    except Exception as e:  # noqa: BLE001
+        return f'frontmatter YAML invalid: {e}'
+    with tempfile.TemporaryDirectory() as d:
+        tmp = path or Path(d, 'candidate.md')
+        if path is None:
+            tmp.write_text(text, encoding='utf-8')
+        try:
+            errors, _w = (chk.check_card if kind == 'card' else chk.check_hub)(code, name, tmp)
+            front, _b = chk.guide.split(tmp)
+        except Exception as e:  # noqa: BLE001
+            return f'unreadable: {e}'
+    errs += errors
+    if kind == 'card':
+        if fa.get('images') and not front.get('images'):
+            errs.append(f'`images` is missing: give alt and caption for each of the {len(fa["images"])} pictures')
+        if fa.get('changes') and not front.get('changeNotes'):
+            errs.append(f'`changeNotes` is missing: translate the note of each of the {len(fa["changes"])} change entries')
+        if fa.get('substitutions') and not front.get('substitutions'):
+            errs.append('`substitutions` is missing')
+    mixed = mixed_script_words(src, text)
+    if mixed:
+        errs.append(f'letters from two alphabets in one word (retype in one script): {" ".join(mixed[:8])}')
+    return '; '.join(dict.fromkeys(errs))
+
+
+def card_done(code: str, unit: str) -> bool:
+    t = card_target(code, unit)
+    if not t.exists():
+        return False
+    en = card_source(unit).read_text().split('---', 2)[-1].strip()
+    txt = t.read_text()
+    try:
+        return txt.split('---', 2)[-1].strip() != en and not card_problems(code, unit, txt, t)
+    except Exception:  # noqa: BLE001
+        return False
+
+
+def card_skeleton(unit: str) -> tuple[str, str]:
+    """(English file in the translated-file format, plain-language list of the shape it must keep)."""
+    import yaml
+    kind, _, _name = unit.partition('/')
+    raw = card_source(unit).read_text()
+    _, fm, body = raw.split('---', 2)
+    f = yaml.safe_load(fm)
+    keys = ('name', 'seoTitle', 'description', 'summary', 'enjoy', 'materials', 'substitutions', 'steps', 'plainSteps', 'variations',
+            'images', 'safety', 'stopNote', 'changeNotes') if kind == 'card' else ('title', 'seoTitle', 'description', 'eyebrow', 'lede', 'choosing', 'faq')
+    view = {k: f[k] for k in keys if k in f and k not in ('images', 'changeNotes')}
+    if kind == 'card':
+        if f.get('images'):
+            view['images'] = [{'alt': i['alt'], 'caption': i['caption']} for i in f['images']]
+        if f.get('changes'):
+            view['changeNotes'] = [c['note'] for c in f['changes']]
+        view = {k: view[k] for k in keys if k in view}
+    view['translatedFrom'] = f['updated']
+    shape = []
+    for k, v in view.items():
+        if k == 'variations':
+            shape.append(f'variations: exactly {len(v)} entries, each {{kind, text}}, kinds in this order: {", ".join(x["kind"] for x in v)} (copy `kind` unchanged, translate `text`)')
+        elif k == 'faq':
+            shape.append(f'faq: exactly {len(v)} entries, each {{q, a}}')
+        elif k == 'images':
+            shape.append(f'images: exactly {len(v)} entries, each {{alt, caption}} only (no src, kind or provenance)')
+        elif isinstance(v, list):
+            shape.append(f'{k}: exactly {len(v)} items')
+    dump = yaml.safe_dump(view, allow_unicode=True, sort_keys=False, width=100000, default_flow_style=False)
+    return f'---\n{dump}---{body}'.rstrip() + '\n', '\n'.join(f'- {x}' for x in shape)
+
+
+def translate_card(lang: dict, unit: str) -> str:
+    code = lang['code']
+    kind = unit.partition('/')[0]
+    skeleton, shape = card_skeleton(unit)
+    upd = re.search(r'^translatedFrom:\s*(\S+)', skeleton, re.M).group(1)
+    what = 'activity card' if kind == 'card' else 'topic hub page'
+    keys = ('name, seoTitle, description, summary, enjoy, materials, substitutions, steps, plainSteps, variations (text only), images (alt and caption), safety, stopNote, changeNotes'
+            if kind == 'card' else 'title, seoTitle, description, eyebrow, lede, choosing, faq (q and a)')
+    base = (f'{RULES}\nTranslate this {what} from English into {lang["english"]} ({lang["native"]}). The file below is already in the exact translated-file format: '
+            f'it has only the translatable frontmatter keys, then the Markdown body. Translate the values of {keys} where they are present, and the whole body. '
+            'Rules for the file:\n'
+            '- Return the same keys in the same order, and NEVER add another key (no id, type, safetyFlags, supervision, guides, related, sources, provenance or anything else). Leave out a key that is not in the file below.\n'
+            f'- Lists keep their exact length and order; never merge, split or drop an item:\n{shape}\n'
+            f'- Keep `translatedFrom: {upd}` unchanged.\n'
+            '- Write every text value in double quotes (escape inner double quotes), so colons and quotation marks stay valid YAML; `lede` may use the `>-` folded style as in the file.\n'
+            '- Body: translate it as Markdown with the same headings (same levels, same order), the same link targets in the same order (the links stay English paths such as /activity/make-a-playlist-together/; translate only the link text), and the same lists.\n'
+            '- Keep every number as the same digits (times, quantities, ages). Keep the card/hub meaning and safety advice exact: never soften or drop a safety line.\n'
+            'Return ONLY the full translated file starting with ---, no code fence, no commentary.\n\n')
+    last = ''
+    for attempt in range(3):
+        out = agy(base + skeleton + (f'\n\nYour previous answer failed these checks, fix them:\n{last}' if last else ''), timeout=1500).strip()
+        out = re.sub(r'^```\w*\n|\n```$', '', out).strip()
+        if not out.startswith('---') or out.count('---') < 2:
+            last = 'file must start with --- and hold frontmatter between two --- lines'
+            continue
+        out = re.sub(r'^translatedFrom:.*$', f'translatedFrom: {upd}', out, count=1, flags=re.M) if re.search(r'^translatedFrom:', out, re.M) else out
+        problems = card_problems(code, unit, out + '\n')
+        if not problems:
+            target = card_target(code, unit)
+            target.parent.mkdir(parents=True, exist_ok=True)
+            tmp = target.with_name('.tmp-' + target.name)
+            tmp.write_text(out + '\n', encoding='utf-8')
+            tmp.replace(target)
+            return str(target)
+        last = problems
+    raise RuntimeError(f'{code}/{unit}: {last}')
+
+
+def changed_cards(ref: str) -> list[str]:
+    """Cards and hubs whose English file changed since `ref` (only live, translatable ones)."""
+    out = subprocess.run(['git', 'diff', '--name-only', ref, 'HEAD', '--', 'site/src/content/activity-cards', 'site/src/content/hubs'],
+                         capture_output=True, text=True, cwd=SITE.parent, check=True).stdout.split()
+    live = set(card_units())
+    found = []
+    for f in out:
+        rel = f.removeprefix('site/src/content/')
+        u = ('card/' + rel.removeprefix('activity-cards/') if rel.startswith('activity-cards/') else 'hub/' + rel.removeprefix('hubs/')).removesuffix('.md')
+        if u in live and u not in found:
+            found.append(u)
+    return found
+
+
 # ---------------------------------------------------------------- orchestration
+
+def missing_sections(code: str, kind: str = 'ui') -> list[str]:
+    """Top-level English keys the translated dictionary lacks entirely, when the file otherwise
+    exists and is readable (an unreadable or absent file is a full translation, not a gap)."""
+    p = I18N / kind / f'{code}.json'
+    if not p.exists():
+        return []
+    try:
+        t = json.loads(p.read_text())
+        en = json.loads((I18N / kind / 'en.json').read_text())
+    except Exception:  # noqa: BLE001
+        return []
+    return [k for k in en if not k.startswith('_') and k not in t]
+
+
+def missing_units(code: str) -> set:
+    """Paths of English ui strings the translated file lacks, when that file is otherwise a real translation
+    (an absent, unreadable or still-English file is a full translation instead, so this is empty)."""
+    p = I18N / 'ui' / f'{code}.json'
+    if not p.exists():
+        return set()
+    try:
+        t = json.loads(p.read_text())
+        en = json.loads((I18N / 'ui' / 'en.json').read_text())
+    except Exception:  # noqa: BLE001
+        return set()
+    gap, same, total = set(), 0, 0
+    for path, v in units(en):
+        try:
+            tv = get_path(t, path)
+        except (KeyError, IndexError, TypeError):
+            gap.add(path)
+            continue
+        if isinstance(v, str) and len(v) > 3:
+            total += 1
+            same += tv == v
+    return gap if total and same / total < 0.3 else set()
+
 
 def json_done(kind: str, code: str) -> bool:
     p = I18N / kind / f'{code}.json'
     if not p.exists():
+        return False
+    if kind == 'ui' and missing_sections(code):
         return False
     if kind == 'play':
         return True
@@ -754,12 +988,16 @@ def changed_guides(ref: str) -> list[str]:
     return [r for r in rels if (GUIDES / r).exists() and r.removesuffix('.md') not in retired]
 
 
-def pending(kinds, codes, guides: list[str] | None = None):
+def pending(kinds, codes, guides: list[str] | None = None, cards: list[str] | None = None):
     todo = []
     rels = guide_paths(guides) if 'guides' in kinds else []
+    cus = card_units(cards) if 'cards' in kinds else []
     for code in codes:
         for k in kinds:
-            if k == 'guides':
+            if k == 'cards':
+                if code not in ENGLISH_GUIDES:
+                    todo += [('cards', code, u) for u in cus if not card_done(code, u)]
+            elif k == 'guides':
                 if code not in ENGLISH_GUIDES:
                     todo += [('guides', code, r) for r in rels if not guide_done(code, r)]
             elif not json_done(k, code):
@@ -775,6 +1013,7 @@ def main():
     ap.add_argument('--jobs', type=int, default=5, help='parallel tasks, capped at 5')
     ap.add_argument('--limit', type=int, default=0)
     ap.add_argument('--guides', default='', help='comma-separated guide paths (section/slug); only these guides are considered')
+    ap.add_argument('--cards', default='', help='comma-separated card slugs / hub ids (occasions/gift); only these cards and hubs are considered')
     ap.add_argument('--free-only', action='store_true', help='use only free contributor/free-tier translation backends')
     ap.add_argument('--backends', default='haiku', help='comma-separated: haiku (default), agy, opencode')
     ap.add_argument('--changed-since', default='', help='git ref: refresh only English strings and guides changed since then')
@@ -799,6 +1038,9 @@ def main():
     selected_guides = [guide.strip() for guide in a.guides.split(',') if guide.strip()]
     if selected_guides and 'guides' not in kinds:
         ap.error('--guides requires guides in --kinds')
+    selected_cards = [c.strip() for c in a.cards.split(',') if c.strip()]
+    if selected_cards and 'cards' not in kinds:
+        ap.error('--cards requires cards in --kinds')
     only_units = {}
     progress_file = Path(a.progress) if a.progress else None
     def on_disk() -> set:
@@ -809,19 +1051,26 @@ def main():
 
     finished = on_disk()
     if a.changed_since:
-        only_units = {k: changed_units(k, a.changed_since) for k in kinds if k != 'guides'}
+        only_units = {k: changed_units(k, a.changed_since) for k in kinds if k not in ('guides', 'cards')}
         rels = guide_paths(selected_guides) if selected_guides else changed_guides(a.changed_since)
+        try:
+            cus = (card_units(selected_cards) if selected_cards else changed_cards(a.changed_since)) if 'cards' in kinds else []
+        except ValueError as error:
+            ap.error(str(error))
         todo = []
         for c in codes:  # language order from --langs, so the biggest languages can go first
             for k in kinds:
-                if k == 'guides':
+                if k == 'cards':
+                    if c not in ENGLISH_GUIDES:
+                        todo += [('cards', c, u) for u in cus if f'cards|{c}|{u}' not in finished]
+                elif k == 'guides':
                     if c not in ENGLISH_GUIDES:
                         todo += [('guides', c, r) for r in rels if f'guides|{c}|{r}' not in finished]
                 elif only_units.get(k) and f'{k}|{c}|' not in finished:
                     todo.append((k, c, None))
     else:
         try:
-            todo = pending(kinds, codes, selected_guides or None)
+            todo = pending(kinds, codes, selected_guides or None, selected_cards or None)
         except ValueError as error:
             ap.error(str(error))
     by = {}
@@ -850,6 +1099,8 @@ def main():
         try:
             if k == 'guides':
                 res = t, translate_guide(lang, r)
+            elif k == 'cards':
+                res = t, translate_card(lang, r)
             else:
                 with lock:
                     if c not in cats:

@@ -1,0 +1,11 @@
+---
+import type { GetStaticPaths } from 'astro';
+import HubView from '../../views/HubView.astro';
+import { hubStaticPaths } from '../../i18n/activity-translations';
+
+// Built only in the languages this hub is translated into (src/content/hubs-i18n/<code>/easy-grip-crafts.md).
+export const getStaticPaths = (() => hubStaticPaths('easy-grip-crafts')) satisfies GetStaticPaths;
+
+const { lang } = Astro.props;
+---
+<HubView id="easy-grip-crafts" lang={lang} />

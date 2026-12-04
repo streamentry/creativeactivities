@@ -68,7 +68,7 @@ describe('TSA-030: art therapy boundary extends the existing page', () => {
 
 describe('TSA-027: crisis route on printed cards and activity pages', () => {
   it('shows the route on the page when the card opts in', () => {
-    expect(read('../views/ActivityView.astro')).toMatch(/\{d\.crisisRoute && <CrisisRoute \/>\}/);
+    expect(read('../views/ActivityView.astro')).toMatch(/\{d\.crisisRoute && .*<CrisisRoute \/>/);
   });
 
   it('prints the route on the card when the card opts in, with the verified numbers only', () => {

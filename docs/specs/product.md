@@ -31,6 +31,13 @@ A story appearing here is not proof of full device verification. Import errors r
 
 ## Boundaries and expansion
 
+The approved direction for the craft release (2026-12-04) is **Art Projects &
+Activities**, with **Easy Crafts for Seniors** as the App Store subtitle. Adapt
+six existing website craft cards for offline use as the first slice. Each card
+should have a short materials list, three to five steps, and an easier version.
+Offer photo matching and viewing alongside the projects. See the
+[naming decision and search evidence](../strategy/us-aso.md#approved-name-and-product-direction-2026-12-04).
+
 No AI processing, custom backend, account service, cloud sync, album watcher, remote family roles, clinical monitoring, diagnosis, cognitive scoring or therapeutic promises. No automatic difficulty escalation or forced naming of relatives.
 
 Current release scope remains one bounded collection, matching/viewing and included content. Persistent comfort, safe resume, descriptions and favorites are proposed next improvements. New puzzle/sorting modes are separately validated experiments. Multiple albums, file sharing, reminders and payments require explicit approval; specifying them does not implement or approve them. Voice recording remains deferred.

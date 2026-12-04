@@ -9,6 +9,10 @@ Renamed from **Golden Moments** (2026-11-13). The app now ships as new store rec
 **On-device name:** `Creative Activities`  
 **Candidate version:** `1.4.1+8` (next candidate; 1.4.0 build 7 is on the App Store; public release remains manual).
 
+**Approved direction for the craft release:** **Art Projects & Activities**
+with the App Store subtitle **Easy Crafts for Seniors**. Build offline craft
+guides first. See the [naming decision](docs/strategy/us-aso.md#approved-name-and-product-direction-2026-12-04).
+
 ## Start here
 
 | Question | Source of truth |

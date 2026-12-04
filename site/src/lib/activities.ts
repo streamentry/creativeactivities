@@ -4,6 +4,17 @@
  * English-first: translation waits for cultural and safety review.
  */
 
+import en from '../i18n/ui/en.json' with { type: 'json' };
+import { fill } from '../i18n/fill';
+
+/**
+ * The interface labels live in the UI dictionary (`activity` section of src/i18n/ui/<code>.json). The English
+ * constants below are read from it, so there is one source; functions that show text to a reader take the
+ * labels of the page language (`ui(lang).activity`) and default to English.
+ */
+export type ActivityLabels = typeof en.activity;
+const EN: ActivityLabels = en.activity;
+
 export type ActivityType = 'art' | 'craft' | 'nature' | 'music' | 'sensory' | 'conversation';
 export type ActivitySetting = 'tabletop' | 'seated' | 'bedside' | 'standing' | 'outdoors';
 export type ActivityGroup = 'one-to-one' | 'small-group' | 'intergenerational';
@@ -28,68 +39,46 @@ export interface ActivityFacts {
   safetyFlags?: readonly SafetyFlag[];
 }
 
-export const TYPE_LABELS: Record<ActivityType, string> = {
-  art: 'Painting and drawing',
-  craft: 'Making and crafts',
-  nature: 'Plants and nature',
-  music: 'Music',
-  sensory: 'Touch and texture',
-  conversation: 'Stories and talk',
-};
+export const TYPE_LABELS: Record<ActivityType, string> = EN.types;
 
-export const SETTING_LABELS: Record<ActivitySetting, string> = {
-  tabletop: 'at a table',
-  seated: 'seated-friendly',
-  bedside: 'bedside',
-  standing: 'standing',
-  outdoors: 'outdoors',
-};
+export const SETTING_LABELS: Record<ActivitySetting, string> = EN.settings;
 
-export const GROUP_LABELS: Record<ActivityGroup, string> = {
-  'one-to-one': 'Two of you',
-  'small-group': 'A small group',
-  intergenerational: 'With grandchildren',
-};
+export const GROUP_LABELS: Record<ActivityGroup, string> = EN.groups;
 
-export const VARIATION_LABELS: Record<string, string> = {
-  easier: 'Make it easier',
-  'less-sensory': 'Less to see, hear or touch',
-  seated: 'Seated',
-  bedside: 'In bed or an armchair',
-  'more-collaborative': 'More of a shared effort',
-  'for-a-group': 'For a group',
-  'with-children': 'With children',
-  'low-vision': 'For low vision',
-  nonverbal: 'Without words',
-  'large-grip': 'Easier to grip',
-};
-
-const COST: Record<ActivityFacts['cost'], string> = { free: 'free', low: 'low cost', some: 'some cost' };
-const MESS: Record<ActivityFacts['mess'], string> = { none: 'no mess', low: 'little mess', medium: 'some mess' };
+export const VARIATION_LABELS: Record<string, string> = EN.variations;
 
 /** "15–30 min", or "20 min" when both ends match. */
-export function minutesRange([min, max]: readonly [number, number]): string {
-  return min === max ? `${min} min` : `${min}–${max} min`;
+export function minutesRange([min, max]: readonly [number, number], labels: ActivityLabels = EN): string {
+  return min === max ? fill(labels.minSingle, { n: min }) : fill(labels.minRange, { min, max });
+}
+
+/** "15–30 minutes", the long form used in the fact list. */
+function minutesRangeLong([min, max]: readonly [number, number], labels: ActivityLabels): string {
+  return min === max ? fill(labels.minSingleLong, { n: min }) : fill(labels.minRangeLong, { min, max });
 }
 
 /** The at-a-glance line under the title (DESIGN.md › Signature experience). */
-export function glance(a: ActivityFacts): string[] {
-  const prep = a.prepMinutes === 0 ? 'no setup' : `${a.prepMinutes} min setup`;
-  const where = a.settings.includes('seated') ? SETTING_LABELS.seated : SETTING_LABELS[a.settings[0]];
-  return [prep, `${minutesRange(a.activityMinutes)} activity`, where, COST[a.cost]];
+export function glance(a: ActivityFacts, labels: ActivityLabels = EN): string[] {
+  const prep = a.prepMinutes === 0 ? labels.noSetup : fill(labels.setupMinutes, { n: a.prepMinutes });
+  const where = a.settings.includes('seated') ? labels.settings.seated : labels.settings[a.settings[0]];
+  return [prep, fill(labels.activityMinutes, { range: minutesRange(a.activityMinutes, labels) }), where, labels.cost[a.cost]];
 }
 
+/** The keys of the fact list, so a page can pick facts without matching on translated labels. */
+export type FactKey = keyof ActivityLabels['facts'];
+
 /** Full facts for the fact list: label and value pairs, cased for the page language. */
-export function factList(a: ActivityFacts, lang: string): { label: string; value: string }[] {
+export function factList(a: ActivityFacts, lang: string, labels: ActivityLabels = EN): { key: FactKey; label: string; value: string }[] {
+  const f = labels.facts;
   return [
-    { label: 'Setup', value: a.prepMinutes === 0 ? 'None' : `About ${a.prepMinutes} minutes` },
-    { label: 'Activity', value: minutesRange(a.activityMinutes).replace('min', 'minutes') },
-    { label: 'Cost', value: capitalize(COST[a.cost], lang) },
-    { label: 'Mess', value: capitalize(MESS[a.mess], lang) },
-    { label: 'Energy', value: a.energy === 'low' ? 'Low, mostly sitting still' : 'Some moving about' },
-    { label: 'Where', value: capitalize(a.settings.map((s) => SETTING_LABELS[s]).join(', '), lang) },
-    { label: 'Help', value: a.supervision === 'nearby' ? 'Someone nearby' : 'Hands-on help' },
-    { label: 'Who', value: capitalize(a.groups.map((g) => GROUP_LABELS[g].toLocaleLowerCase(lang)).join(', '), lang) },
+    { key: 'setup', label: f.setup, value: a.prepMinutes === 0 ? labels.setupNone : fill(labels.setupAbout, { n: a.prepMinutes }) },
+    { key: 'activity', label: f.activity, value: minutesRangeLong(a.activityMinutes, labels) },
+    { key: 'cost', label: f.cost, value: capitalize(labels.cost[a.cost], lang) },
+    { key: 'mess', label: f.mess, value: capitalize(labels.mess[a.mess], lang) },
+    { key: 'energy', label: f.energy, value: a.energy === 'low' ? labels.energyLow : labels.energyMedium },
+    { key: 'where', label: f.where, value: capitalize(a.settings.map((s) => labels.settings[s]).join(', '), lang) },
+    { key: 'help', label: f.help, value: a.supervision === 'nearby' ? labels.helpNearby : labels.helpHandsOn },
+    { key: 'who', label: f.who, value: capitalize(a.groups.map((g) => labels.groups[g].toLocaleLowerCase(lang)).join(', '), lang) },
   ];
 }
 
@@ -234,18 +223,7 @@ export const SAFETY_FLAGS = [
 export type SafetyFlag = (typeof SAFETY_FLAGS)[number];
 
 /** The label shown as a chip beside the flag, in plain words. */
-export const SAFETY_FLAG_LABELS: Record<SafetyFlag, string> = {
-  'small-parts': 'Not for under 3: small parts',
-  'sharp-tool': 'Adult needed for sharp tools',
-  heat: 'Adult needed for heat',
-  adhesive: 'Check for glue or tape sensitivity',
-  'skin-contact': 'Check for skin sensitivity to paint or materials',
-  allergen: 'Check for food or plant allergies',
-  ingestion: 'Keep away from mouths',
-  water: 'Spills and wet floors',
-  'fall-risk': 'Check the chair and space before standing',
-  none: 'No listed safety flag. Read the safety notes.',
-};
+export const SAFETY_FLAG_LABELS: Record<SafetyFlag, string> = EN.safetyFlags;
 
 /** Flags a visitor can leave out in the finder (spec 02 section 4.3, filter: yes). */
 export const FILTERABLE_FLAGS: readonly SafetyFlag[] = ['small-parts', 'sharp-tool', 'heat', 'adhesive', 'skin-contact'];
@@ -275,11 +253,12 @@ export function listedActivities<T extends { data: { withdrawn?: unknown; review
 export function reviewByline(
   review: { name: string; credential: string; body?: string | undefined } | undefined,
   dateText: string,
+  labels: ActivityLabels = EN,
 ): string {
-  if (!review) return 'Not yet reviewed by an outside expert.';
+  if (!review) return labels.reviewNone;
   const who = review.body ? `${review.credential} (${review.body})` : review.credential;
-  return `Reviewed by ${review.name}, ${who}, on ${dateText}.`;
+  return fill(labels.reviewedBy, { name: review.name, credential: who, date: dateText });
 }
 
 /** What a shown review says about its limit: a review checks the card, it does not make the activity therapy (CNT-1004). */
-export const REVIEW_LIMIT = 'This review checked what is written here. It does not make the activity therapy.';
+export const REVIEW_LIMIT = EN.reviewLimit;

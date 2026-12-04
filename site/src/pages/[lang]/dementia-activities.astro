@@ -1,0 +1,11 @@
+---
+import type { GetStaticPaths } from 'astro';
+import HubView from '../../views/HubView.astro';
+import { hubStaticPaths } from '../../i18n/activity-translations';
+
+// Built only in the languages this hub is translated into (src/content/hubs-i18n/<code>/dementia-activities.md).
+export const getStaticPaths = (() => hubStaticPaths('dementia-activities')) satisfies GetStaticPaths;
+
+const { lang } = Astro.props;
+---
+<HubView id="dementia-activities" lang={lang} />
