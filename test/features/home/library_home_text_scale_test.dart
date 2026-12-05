@@ -5,9 +5,9 @@ import 'package:creative_activities/features/home/cubit/home_cubit.dart';
 import 'package:creative_activities/features/home/presentation/screens/home_page.dart';
 import 'package:creative_activities/l10n/l10n.dart';
 import 'package:creative_activities/shared/widgets/pack_card.dart';
-import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 /// The real included catalog, so long titles and themes are exercised.

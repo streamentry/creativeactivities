@@ -7,7 +7,7 @@ The product and photo specifications remain authoritative for feature scope.
 ## Toolchain and dependencies
 
 Use `.fvmrc`, `pubspec.yaml`, `pubspec.lock`, and the actual CI workflows together.
-The inspected baseline on 2026-10-18 pins Flutter 3.47.7; read the current files
+The inspected baseline on 2026-12-05 pins Flutter 3.50.2; read the current files
 rather than copying that version into new scripts. Use Flutter's bundled Dart.
 Do not run a broad upgrade or change minimum platform versions for convenience.
 

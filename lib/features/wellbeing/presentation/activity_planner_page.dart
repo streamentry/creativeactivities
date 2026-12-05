@@ -6,7 +6,7 @@ import 'package:creative_activities/features/wellbeing/data/routines.dart';
 import 'package:creative_activities/features/wellbeing/presentation/daily_moment_page.dart';
 import 'package:creative_activities/l10n/l10n.dart';
 import 'package:creative_activities/shared/widgets/gm_choice_rows.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Suggested routines for the day, for oneself or for someone one cares for.
 /// Choosing a time and a person only changes the suggestions; nothing is saved

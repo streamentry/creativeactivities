@@ -2,8 +2,8 @@ import 'package:creative_activities/design_system.dart';
 import 'package:creative_activities/features/today/data/today_notes.dart';
 import 'package:creative_activities/features/today/presentation/today_page.dart';
 import 'package:creative_activities/l10n/l10n.dart';
-import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 class _Shared {

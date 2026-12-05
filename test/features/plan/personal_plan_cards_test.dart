@@ -4,8 +4,8 @@ import 'package:creative_activities/data/models/pack.dart';
 import 'package:creative_activities/features/activity_cards/data/activity_catalog.dart';
 import 'package:creative_activities/features/activity_cards/presentation/activity_card_page.dart';
 import 'package:creative_activities/features/plan/presentation/personal_plan_page.dart';
-import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 import '../../helpers/pump_app.dart';

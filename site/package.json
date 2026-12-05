@@ -48,12 +48,12 @@
     "content:validate": "node scripts/content-validate.mjs"
   },
   "dependencies": {
-    "@astrojs/react": "7.1.0",
-    "@tanstack/react-store": "0.11.2",
-    "astro": "7.4.7",
+    "@astrojs/react": "7.1.9",
+    "@tanstack/react-store": "0.11.4",
+    "astro": "7.4.13",
     "qrcode-generator": "1.4.4",
-    "react": "19.3.0",
-    "react-dom": "19.3.0"
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
   },
   "devEngines": {
     "runtime": {
@@ -64,12 +64,12 @@
   },
   "devDependencies": {
     "@resvg/resvg-js": "2.6.2",
-    "@types/react": "19.3.0",
+    "@types/react": "19.3.3",
     "@types/react-dom": "19.3.0",
-    "axe-core": "4.14.0",
-    "playwright": "1.56.1",
+    "axe-core": "4.14.1",
+    "playwright": "1.65.1",
     "typescript": "6.0.3",
-    "vitest": "5.0.4",
-    "wrangler": "4.151.1"
+    "vitest": "5.1.2",
+    "wrangler": "4.169.0"
   }
 }

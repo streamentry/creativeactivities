@@ -3,7 +3,7 @@ import 'package:creative_activities/features/activity_cards/data/activity_catalo
 import 'package:creative_activities/features/activity_cards/presentation/activity_card_page.dart';
 import 'package:creative_activities/features/finder/presentation/finder_page.dart';
 import 'package:creative_activities/l10n/l10n.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Find an activity (APP-005) over the cards bundled in the app (APP-001).
 /// Reads the bundled file once. If the file is unreadable, it says so calmly

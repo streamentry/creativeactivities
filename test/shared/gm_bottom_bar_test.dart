@@ -1,8 +1,8 @@
 import 'package:creative_activities/design_system.dart';
 import 'package:creative_activities/l10n/l10n.dart';
 import 'package:creative_activities/shared/widgets/gm_bottom_bar.dart';
-import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// The colour of the line along the top of the bar.
 Color _line(WidgetTester tester) {

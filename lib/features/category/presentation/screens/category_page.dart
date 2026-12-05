@@ -5,7 +5,7 @@ import 'package:creative_activities/data/services/sound_service.dart';
 import 'package:creative_activities/design_system.dart';
 import 'package:creative_activities/l10n/l10n.dart';
 import 'package:creative_activities/shared/widgets/category_card.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Page to display all categories
 class CategoryPage extends StatelessWidget {

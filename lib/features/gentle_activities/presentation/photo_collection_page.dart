@@ -13,8 +13,8 @@ import 'package:creative_activities/features/gentle_activities/presentation/pict
 import 'package:creative_activities/features/gentle_activities/presentation/picture_view.dart';
 import 'package:creative_activities/l10n/l10n.dart';
 import 'package:creative_activities/shared/utils/experiments.dart';
-import 'package:flutter/material.dart';
 import 'package:image_picker/image_picker.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:path_provider/path_provider.dart';
 
 Future<Directory> _supportDirectory() async {

@@ -6,9 +6,9 @@ import 'package:creative_activities/features/reminders/presentation/reminder_pag
 import 'package:creative_activities/features/wellbeing/presentation/daily_moment_page.dart';
 import 'package:creative_activities/l10n/l10n.dart';
 import 'package:creative_activities/shared/native/gm_native.dart';
-import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 import '../../helpers/l10n_helpers.dart';
