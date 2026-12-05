@@ -7,7 +7,7 @@ import 'package:creative_activities/l10n/fallback_localizations.dart';
 import 'package:creative_activities/l10n/l10n.dart';
 import 'package:creative_activities/l10n/pack_text.dart';
 import 'package:creative_activities/l10n/script_typography.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:provider/provider.dart';
 
 class App extends StatefulWidget {

@@ -5,8 +5,8 @@ import 'package:creative_activities/features/gentle_activities/presentation/pict
 import 'package:creative_activities/features/gentle_activities/presentation/picture_sort_page.dart';
 import 'package:creative_activities/l10n/l10n.dart';
 import 'package:creative_activities/shared/utils/experiments.dart';
-import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 /// The pilot games are listed on Home only in builds made with

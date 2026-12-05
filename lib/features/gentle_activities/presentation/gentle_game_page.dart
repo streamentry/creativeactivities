@@ -13,9 +13,9 @@ import 'package:creative_activities/l10n/l10n.dart';
 import 'package:creative_activities/shared/rating/review_request.dart';
 import 'package:creative_activities/shared/sharing/share_invitation.dart';
 import 'package:creative_activities/shared/widgets/gm_bottom_bar.dart';
-import 'package:flutter/material.dart';
 import 'package:flutter/rendering.dart';
 import 'package:flutter/services.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:provider/provider.dart';
 
 /// The matching activity: the board comes first, "Done for now" is always
@@ -395,40 +395,38 @@ class _GentleGamePageState extends State<GentleGamePage> {
   }
 
   void _showHelp() {
-    unawaited(
-      showModalBottomSheet<void>(
-        context: context,
-        isScrollControlled: true,
-        builder: (context) => SafeArea(
-          child: SingleChildScrollView(
-            padding: const EdgeInsets.fromLTRB(
-              gmSpaceLg,
-              0,
-              gmSpaceLg,
-              gmSpaceLg,
-            ),
-            child: Column(
-              crossAxisAlignment: CrossAxisAlignment.start,
-              mainAxisSize: MainAxisSize.min,
-              children: [
-                Text(
-                  context.l10n.gentleGameHowThisWorks,
-                  style: Theme.of(context).textTheme.headlineSmall,
+    showModalBottomSheet<void>(
+      context: context,
+      isScrollControlled: true,
+      builder: (context) => SafeArea(
+        child: SingleChildScrollView(
+          padding: const EdgeInsets.fromLTRB(
+            gmSpaceLg,
+            0,
+            gmSpaceLg,
+            gmSpaceLg,
+          ),
+          child: Column(
+            crossAxisAlignment: CrossAxisAlignment.start,
+            mainAxisSize: MainAxisSize.min,
+            children: [
+              Text(
+                context.l10n.gentleGameHowThisWorks,
+                style: Theme.of(context).textTheme.headlineSmall,
+              ),
+              const SizedBox(height: gmSpaceMd),
+              Text(context.l10n.gentleGameHelpHowToPlay),
+              const SizedBox(height: gmSpaceMd),
+              Text(context.l10n.gentleGameHelpNoWrongAnswer),
+              const SizedBox(height: gmSpaceLg),
+              SizedBox(
+                width: double.infinity,
+                child: FilledButton(
+                  onPressed: () => Navigator.pop(context),
+                  child: Text(context.l10n.gentleGameBackToPictures),
                 ),
-                const SizedBox(height: gmSpaceMd),
-                Text(context.l10n.gentleGameHelpHowToPlay),
-                const SizedBox(height: gmSpaceMd),
-                Text(context.l10n.gentleGameHelpNoWrongAnswer),
-                const SizedBox(height: gmSpaceLg),
-                SizedBox(
-                  width: double.infinity,
-                  child: FilledButton(
-                    onPressed: () => Navigator.pop(context),
-                    child: Text(context.l10n.gentleGameBackToPictures),
-                  ),
-                ),
-              ],
-            ),
+              ),
+            ],
           ),
         ),
       ),
@@ -436,16 +434,14 @@ class _GentleGamePageState extends State<GentleGamePage> {
   }
 
   void _showSettings() {
-    unawaited(
-      showModalBottomSheet<void>(
-        context: context,
-        isScrollControlled: true,
-        builder: (context) => GentleComfortSheet(
-          initial: _prefs,
-          maxPairs: widget.pictures.length,
-          onChanged: _applyPreferences,
-          onReset: _resetPreferences,
-        ),
+    showModalBottomSheet<void>(
+      context: context,
+      isScrollControlled: true,
+      builder: (context) => GentleComfortSheet(
+        initial: _prefs,
+        maxPairs: widget.pictures.length,
+        onChanged: _applyPreferences,
+        onReset: _resetPreferences,
       ),
     );
   }

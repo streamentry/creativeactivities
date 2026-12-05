@@ -6,8 +6,8 @@ import 'package:creative_activities/features/gentle_activities/models/activity_p
 import 'package:creative_activities/features/gentle_activities/presentation/gentle_game_page.dart';
 import 'package:creative_activities/features/gentle_activities/presentation/gentle_home_page.dart';
 import 'package:creative_activities/l10n/l10n.dart';
-import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 import '../../helpers/home_menu.dart';

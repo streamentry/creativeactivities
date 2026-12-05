@@ -7,7 +7,7 @@ import 'package:creative_activities/features/gentle_activities/presentation/pict
 import 'package:creative_activities/features/wellbeing/data/daily_moment_pictures.dart';
 import 'package:creative_activities/features/wellbeing/data/moment_history.dart';
 import 'package:creative_activities/l10n/l10n.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// The Daily moment: three pictures to look at and talk about, one at a time,
 /// about 5 to 10 minutes if the person wants that long. There is no clock,

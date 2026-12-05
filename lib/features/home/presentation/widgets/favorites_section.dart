@@ -3,7 +3,7 @@ import 'package:creative_activities/design_system.dart';
 import 'package:creative_activities/l10n/l10n.dart';
 import 'package:creative_activities/shared/widgets/pack_card.dart';
 import 'package:creative_activities/shared/widgets/pack_grid.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// The packs the person marked as favorites, first on the page so they are
 /// easy to find again (GM-020, GM-026). Only explicit choices: there is no

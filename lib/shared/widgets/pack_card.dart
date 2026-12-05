@@ -5,7 +5,7 @@ import 'package:creative_activities/l10n/l10n.dart';
 import 'package:creative_activities/l10n/pack_text.dart';
 import 'package:creative_activities/shared/widgets/gm_mounted_picture.dart';
 import 'package:creative_activities/shared/widgets/pressable.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Every pack is bundled and starts with a single tap.
 ///

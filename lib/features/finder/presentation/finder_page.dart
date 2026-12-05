@@ -2,7 +2,7 @@ import 'package:creative_activities/design_system.dart';
 import 'package:creative_activities/features/finder/data/finder_card.dart';
 import 'package:creative_activities/features/finder/data/finder_filters.dart';
 import 'package:creative_activities/l10n/l10n.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// The offline finder (APP-005). It filters the cards it is given with the
 /// website's rules and explains why each activity fits. It makes no network
