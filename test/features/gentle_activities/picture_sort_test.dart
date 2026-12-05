@@ -5,8 +5,8 @@ import 'package:creative_activities/features/gentle_activities/models/activity_p
 import 'package:creative_activities/features/gentle_activities/models/sort_board.dart';
 import 'package:creative_activities/features/gentle_activities/presentation/picture_sort_page.dart';
 import 'package:creative_activities/l10n/l10n.dart';
-import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Icon stand-ins for the bundled drawings, with the same ids and names.
 const _pictures = [

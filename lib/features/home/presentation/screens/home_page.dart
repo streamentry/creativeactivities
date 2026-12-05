@@ -14,8 +14,8 @@ import 'package:creative_activities/features/home/presentation/widgets/pack_choi
 import 'package:creative_activities/features/home/presentation/widgets/setting_modal.dart';
 import 'package:creative_activities/features/pack/presentation/screens/pack_page.dart';
 import 'package:creative_activities/l10n/l10n.dart';
-import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Home page of the Memory Lane app
 class HomePage extends StatelessWidget {

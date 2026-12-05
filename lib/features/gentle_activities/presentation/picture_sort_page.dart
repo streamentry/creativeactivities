@@ -6,7 +6,7 @@ import 'package:creative_activities/features/gentle_activities/models/sort_board
 import 'package:creative_activities/features/gentle_activities/presentation/picture_view.dart';
 import 'package:creative_activities/l10n/l10n.dart';
 import 'package:creative_activities/shared/widgets/gm_bottom_bar.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Experimental picture sorting (GM-010, GAME-017): choose a picture, then
 /// tap the basket it belongs in. A wrong basket moves nothing and is named

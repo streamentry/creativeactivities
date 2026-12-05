@@ -3,9 +3,9 @@ import 'package:creative_activities/l10n/l10n.dart';
 import 'package:creative_activities/shared/links/activity_guide_link.dart';
 import 'package:creative_activities/shared/sharing/activity_share_text.dart';
 import 'package:creative_activities/shared/widgets/activity_guide_actions.dart';
-import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:material_ui/material_ui.dart';
 
 const _activity = ActivityGuide(
   slug: 'make-a-greeting-card',

@@ -3,7 +3,7 @@ import 'dart:async';
 import 'package:creative_activities/design_system.dart';
 import 'package:creative_activities/features/wellbeing/data/moment_history.dart';
 import 'package:creative_activities/l10n/l10n.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// My progress: the days a Daily moment was finished, newest first, kept on
 /// this phone. It shows dates only. There is no count, score, streak or list

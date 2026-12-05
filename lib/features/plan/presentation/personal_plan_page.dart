@@ -9,7 +9,7 @@ import 'package:creative_activities/features/activity_cards/presentation/activit
 import 'package:creative_activities/features/plan/data/personal_plan.dart';
 import 'package:creative_activities/l10n/l10n.dart';
 import 'package:creative_activities/l10n/pack_text.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Loads the activities a plan can refer to. Injected in tests.
 typedef LoadPacks = Future<List<Pack>> Function();

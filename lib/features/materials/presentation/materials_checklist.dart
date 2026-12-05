@@ -3,7 +3,7 @@ import 'dart:async';
 import 'package:creative_activities/design_system.dart';
 import 'package:creative_activities/features/materials/data/material_ticks.dart';
 import 'package:creative_activities/l10n/l10n.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// "I have this" ticks for one activity's materials, saved on this device.
 /// It contains no shopping or product links. When every material is ticked

@@ -35,7 +35,7 @@ import 'package:creative_activities/shared/native/gm_native.dart';
 import 'package:creative_activities/shared/rating/review_request.dart';
 import 'package:creative_activities/shared/sharing/share_invitation.dart';
 import 'package:creative_activities/shared/utils/experiments.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:provider/provider.dart';
 
 /// Local activities remain usable even when the optional pack service is down.
@@ -197,57 +197,55 @@ class _GentleHomePageState extends State<GentleHomePage>
   }
 
   void _showGuide() {
-    unawaited(
-      showModalBottomSheet<void>(
-        context: context,
-        isScrollControlled: true,
-        builder: (context) => SafeArea(
-          child: SingleChildScrollView(
-            padding: const EdgeInsets.fromLTRB(
-              gmSpaceLg,
-              0,
-              gmSpaceLg,
-              gmSpaceLg,
-            ),
-            child: Column(
-              crossAxisAlignment: CrossAxisAlignment.stretch,
-              mainAxisSize: MainAxisSize.min,
-              children: [
-                Text(
-                  context.l10n.homeGuideTitle,
-                  style: Theme.of(context).textTheme.headlineSmall,
-                ),
-                const SizedBox(height: gmSpaceMd),
-                Text(context.l10n.homeGuideInterests),
-                const SizedBox(height: gmSpaceMd),
-                Text(context.l10n.homeGuideNotMedical),
-                const SizedBox(height: gmSpaceMd),
-                Text(context.l10n.homeGuidePhotoCopies),
-                const SizedBox(height: gmSpaceLg),
-                OutlinedButton.icon(
-                  onPressed: () {
-                    Navigator.pop(context);
-                    _open(const HelpPrivacyPage());
-                  },
-                  icon: const Icon(Icons.help_outline),
-                  label: Text(context.l10n.homeGuideMoreHelp),
-                ),
-                const SizedBox(height: gmSpaceSm),
-                OutlinedButton.icon(
-                  onPressed: () {
-                    Navigator.pop(context);
-                    _open(const LegalInfoPage());
-                  },
-                  icon: const Icon(Icons.privacy_tip_outlined),
-                  label: Text(context.l10n.commonPrivacyTermsSupport),
-                ),
-                const SizedBox(height: gmSpaceMd),
-                FilledButton(
-                  onPressed: () => Navigator.pop(context),
-                  child: Text(context.l10n.commonClose),
-                ),
-              ],
-            ),
+    showModalBottomSheet<void>(
+      context: context,
+      isScrollControlled: true,
+      builder: (context) => SafeArea(
+        child: SingleChildScrollView(
+          padding: const EdgeInsets.fromLTRB(
+            gmSpaceLg,
+            0,
+            gmSpaceLg,
+            gmSpaceLg,
+          ),
+          child: Column(
+            crossAxisAlignment: CrossAxisAlignment.stretch,
+            mainAxisSize: MainAxisSize.min,
+            children: [
+              Text(
+                context.l10n.homeGuideTitle,
+                style: Theme.of(context).textTheme.headlineSmall,
+              ),
+              const SizedBox(height: gmSpaceMd),
+              Text(context.l10n.homeGuideInterests),
+              const SizedBox(height: gmSpaceMd),
+              Text(context.l10n.homeGuideNotMedical),
+              const SizedBox(height: gmSpaceMd),
+              Text(context.l10n.homeGuidePhotoCopies),
+              const SizedBox(height: gmSpaceLg),
+              OutlinedButton.icon(
+                onPressed: () {
+                  Navigator.pop(context);
+                  _open(const HelpPrivacyPage());
+                },
+                icon: const Icon(Icons.help_outline),
+                label: Text(context.l10n.homeGuideMoreHelp),
+              ),
+              const SizedBox(height: gmSpaceSm),
+              OutlinedButton.icon(
+                onPressed: () {
+                  Navigator.pop(context);
+                  _open(const LegalInfoPage());
+                },
+                icon: const Icon(Icons.privacy_tip_outlined),
+                label: Text(context.l10n.commonPrivacyTermsSupport),
+              ),
+              const SizedBox(height: gmSpaceMd),
+              FilledButton(
+                onPressed: () => Navigator.pop(context),
+                child: Text(context.l10n.commonClose),
+              ),
+            ],
           ),
         ),
       ),

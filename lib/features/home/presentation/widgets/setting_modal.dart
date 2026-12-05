@@ -2,7 +2,7 @@ import 'package:creative_activities/data/models/sound_setting.dart';
 import 'package:creative_activities/design_system.dart';
 import 'package:creative_activities/features/legal/presentation/legal_info_page.dart';
 import 'package:creative_activities/l10n/l10n.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:provider/provider.dart';
 
 /// A reusable settings modal for the app

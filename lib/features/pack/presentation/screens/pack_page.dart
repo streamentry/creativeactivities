@@ -11,8 +11,8 @@ import 'package:creative_activities/l10n/l10n.dart';
 import 'package:creative_activities/l10n/pack_text.dart';
 import 'package:creative_activities/shared/widgets/pack_card.dart';
 import 'package:creative_activities/shared/widgets/pack_grid.dart';
-import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Page to display all packs for a given category.
 ///

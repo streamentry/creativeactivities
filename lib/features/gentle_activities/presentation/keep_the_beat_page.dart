@@ -6,7 +6,7 @@ import 'package:creative_activities/data/services/sound_service.dart';
 import 'package:creative_activities/design_system.dart';
 import 'package:creative_activities/l10n/l10n.dart';
 import 'package:creative_activities/shared/widgets/gm_bottom_bar.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:provider/provider.dart';
 
 /// Experimental keep-the-beat game (GAME-027). A steady beat keeps going

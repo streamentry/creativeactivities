@@ -6,7 +6,7 @@ import 'package:creative_activities/features/reminders/data/reminder_scheduler.d
 import 'package:creative_activities/features/reminders/data/reminder_settings.dart';
 import 'package:creative_activities/l10n/l10n.dart';
 import 'package:creative_activities/shared/native/gm_native.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Optional, caregiver-chosen reminders (GM-038, approved 2026-10-30). Off
 /// by default; the system permission question appears only after "Turn on

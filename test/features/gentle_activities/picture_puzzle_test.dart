@@ -6,8 +6,8 @@ import 'package:creative_activities/features/gentle_activities/models/puzzle_boa
 import 'package:creative_activities/features/gentle_activities/presentation/picture_puzzle_page.dart';
 import 'package:creative_activities/l10n/l10n.dart';
 import 'package:creative_activities/shared/utils/experiments.dart';
-import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:material_ui/material_ui.dart';
 
 const _one = [
   ActivityPicture(id: 'flower', label: 'Flower', icon: Icons.local_florist),

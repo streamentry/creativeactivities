@@ -7,7 +7,7 @@ import 'package:creative_activities/features/gentle_activities/presentation/phot
 import 'package:creative_activities/features/gentle_activities/presentation/photo_together_page.dart';
 import 'package:creative_activities/features/today/data/today_notes.dart';
 import 'package:creative_activities/l10n/l10n.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:share_plus/share_plus.dart';
 
 /// Hands the notes to the system share sheet; replaceable in tests.

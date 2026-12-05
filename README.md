@@ -40,7 +40,7 @@ Code completion is not verification. See [release-status.json](docs/specs/releas
 
 ## Development
 
-Use the current `.fvmrc` baseline: Flutter `3.47.7`, Dart `3.13.5`. Dependencies, browser fixes and full/visual workflows from PR #43 are preserved, not downgraded. The new photo picker is initially pinned at `1.1.2`; resolve and review the changed lockfile and platform requirements before merging.
+Use the current `.fvmrc` baseline: Flutter `3.50.2`, Dart `3.14.2`. Dependencies, browser fixes and full/visual workflows from PR #43 are preserved, not downgraded. The new photo picker is initially pinned at `1.1.2`; resolve and review the changed lockfile and platform requirements before merging.
 
 ```sh
 flutter pub get

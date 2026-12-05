@@ -6,11 +6,11 @@ import 'package:creative_activities/features/gentle_activities/data/photo_annota
 import 'package:creative_activities/features/gentle_activities/data/photo_importer.dart';
 import 'package:creative_activities/features/gentle_activities/presentation/photo_collection_page.dart';
 import 'package:creative_activities/l10n/l10n.dart';
-import 'package:flutter/material.dart';
 import 'package:flutter/rendering.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:image_picker/image_picker.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 import '../../helpers/shipped_fonts.dart';

@@ -6,7 +6,7 @@ import 'package:creative_activities/features/gentle_activities/models/puzzle_boa
 import 'package:creative_activities/features/gentle_activities/presentation/picture_view.dart';
 import 'package:creative_activities/l10n/l10n.dart';
 import 'package:creative_activities/shared/widgets/gm_bottom_bar.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Experimental tap-to-place picture puzzle (GM-009), reachable only in
 /// builds made with `GM_EXPERIMENTS=true`. No drag, clock, score or hint

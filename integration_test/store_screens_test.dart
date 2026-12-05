@@ -2,10 +2,10 @@ import 'dart:io';
 
 import 'package:creative_activities/features/gentle_activities/data/family_photo_store.dart';
 import 'package:creative_activities/features/gentle_activities/data/photo_importer.dart';
-import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:image_picker/image_picker.dart';
 import 'package:integration_test/integration_test.dart';
+import 'package:material_ui/material_ui.dart';
 
 import 'support/app_harness.dart';
 import 'support/board.dart';

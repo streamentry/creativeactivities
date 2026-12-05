@@ -5,8 +5,8 @@ import 'package:creative_activities/features/game/presentation/screens/game_page
 import 'package:creative_activities/features/pack/presentation/screens/pack_page.dart';
 import 'package:creative_activities/shared/widgets/category_card.dart';
 import 'package:creative_activities/shared/widgets/pack_card.dart';
-import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 import 'legacy_helpers.dart';

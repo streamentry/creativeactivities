@@ -7,7 +7,7 @@ import 'package:creative_activities/features/plan/data/personal_plan.dart';
 import 'package:creative_activities/l10n/l10n.dart';
 import 'package:creative_activities/shared/links/activity_guide_link.dart';
 import 'package:creative_activities/shared/widgets/activity_guide_actions.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// One activity from the bundled cards (APP-001): what you need with the
 /// "I have this" checklist, the steps, safety, the stop note, the website

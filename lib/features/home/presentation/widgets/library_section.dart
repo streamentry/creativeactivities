@@ -8,7 +8,7 @@ import 'package:creative_activities/features/home/data/interest_preferences.dart
 import 'package:creative_activities/l10n/l10n.dart';
 import 'package:creative_activities/l10n/pack_text.dart';
 import 'package:creative_activities/shared/widgets/category_card.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Section displaying the game library, with optional topic choices.
 class LibrarySection extends StatefulWidget {

@@ -13,8 +13,8 @@ import 'package:creative_activities/l10n/pack_text.dart';
 import 'package:creative_activities/shared/rating/review_request.dart';
 import 'package:creative_activities/shared/sharing/share_invitation.dart';
 import 'package:creative_activities/shared/widgets/gm_bottom_bar.dart';
-import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:provider/provider.dart';
 
 /// Picture-pack matching game.
@@ -284,66 +284,64 @@ class _GamePageState extends State<GamePage> {
       }
     }
 
-    unawaited(
-      showDialog<void>(
-        context: parentContext,
-        barrierDismissible: false,
-        builder: (context) => StatefulBuilder(
-          builder: (context, setDialogState) => AlertDialog(
-            scrollable: true,
-            title: GmTitle(context.l10n.gameFinishTitle),
-            content: Column(
-              mainAxisSize: MainAxisSize.min,
-              crossAxisAlignment: CrossAxisAlignment.start,
-              children: [
-                Text(context.l10n.gameFinishBody),
-                if (invite && !shared) ...[
-                  const SizedBox(height: gmSpaceMd),
-                  ShareInvitation(
-                    onShare: () async {
-                      if (await shareAndRemember(context.l10n) &&
-                          context.mounted) {
-                        setDialogState(() => shared = true);
-                      }
-                    },
-                  ),
-                ],
-                if (shared) ...[
-                  const SizedBox(height: gmSpaceMd),
-                  Text(context.l10n.commonThankYouForSharing),
-                ],
+    showDialog<void>(
+      context: parentContext,
+      barrierDismissible: false,
+      builder: (context) => StatefulBuilder(
+        builder: (context, setDialogState) => AlertDialog(
+          scrollable: true,
+          title: GmTitle(context.l10n.gameFinishTitle),
+          content: Column(
+            mainAxisSize: MainAxisSize.min,
+            crossAxisAlignment: CrossAxisAlignment.start,
+            children: [
+              Text(context.l10n.gameFinishBody),
+              if (invite && !shared) ...[
+                const SizedBox(height: gmSpaceMd),
+                ShareInvitation(
+                  onShare: () async {
+                    if (await shareAndRemember(context.l10n) &&
+                        context.mounted) {
+                      setDialogState(() => shared = true);
+                    }
+                  },
+                ),
               ],
-            ),
-            // As on the gentle board, Play again is the one primary action.
-            actions: gmDialogActions(
-              other: OutlinedButton(
-                onPressed: () {
-                  unawaited(SoundService().playTap());
-                  unawaited(close());
-                  Navigator.of(context).pop();
-                  Navigator.of(parentContext).pop();
-                },
-                child: Text(
-                  context.l10n.gameChooseAnotherPack,
-                  textAlign: TextAlign.center,
-                ),
-              ),
-              primary: FilledButton(
-                onPressed: () {
-                  unawaited(SoundService().playTap());
-                  unawaited(close());
-                  Navigator.of(context).pop();
-                  parentContext.read<GameCubit>().resetGame();
-                },
-                child: Text(
-                  context.l10n.commonPlayAgain,
-                  textAlign: TextAlign.center,
-                ),
-              ),
-              labels: (
+              if (shared) ...[
+                const SizedBox(height: gmSpaceMd),
+                Text(context.l10n.commonThankYouForSharing),
+              ],
+            ],
+          ),
+          // As on the gentle board, Play again is the one primary action.
+          actions: gmDialogActions(
+            other: OutlinedButton(
+              onPressed: () {
+                unawaited(SoundService().playTap());
+                unawaited(close());
+                Navigator.of(context).pop();
+                Navigator.of(parentContext).pop();
+              },
+              child: Text(
                 context.l10n.gameChooseAnotherPack,
-                context.l10n.commonPlayAgain,
+                textAlign: TextAlign.center,
               ),
+            ),
+            primary: FilledButton(
+              onPressed: () {
+                unawaited(SoundService().playTap());
+                unawaited(close());
+                Navigator.of(context).pop();
+                parentContext.read<GameCubit>().resetGame();
+              },
+              child: Text(
+                context.l10n.commonPlayAgain,
+                textAlign: TextAlign.center,
+              ),
+            ),
+            labels: (
+              context.l10n.gameChooseAnotherPack,
+              context.l10n.commonPlayAgain,
             ),
           ),
         ),

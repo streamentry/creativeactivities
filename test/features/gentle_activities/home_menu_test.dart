@@ -3,8 +3,8 @@ import 'package:creative_activities/features/gentle_activities/presentation/gent
 import 'package:creative_activities/features/gentle_activities/presentation/home_menu_page.dart';
 import 'package:creative_activities/l10n/gen/app_localizations.dart';
 import 'package:creative_activities/shared/native/gm_native.dart';
-import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 const _ios = GmNative(supportedOverride: true);

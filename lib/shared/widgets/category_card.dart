@@ -6,7 +6,7 @@ import 'package:creative_activities/l10n/pack_text.dart';
 import 'package:creative_activities/shared/widgets/download_progress_card.dart';
 import 'package:creative_activities/shared/widgets/gm_mounted_picture.dart';
 import 'package:creative_activities/shared/widgets/pressable.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Card widget for displaying a game pack
 class CategoryCard extends StatelessWidget {
