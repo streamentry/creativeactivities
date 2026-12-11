@@ -93,7 +93,7 @@ LANGUAGES: dict[str, tuple[tuple[str, ...], tuple[str, ...]]] = {
     'nb': (('no',), ('no-NO',)),
     'pt-PT': (('pt-PT',), ('pt-PT',)),
     'sk': (('sk',), ('sk',)),
-    'sl': (('sl',), ('sl',)),
+    'sl': (('sl-SI',), ('sl',)),
     'sv': (('sv',), ('sv-SE',)),
     'mn': ((), ('mn-MN',)),
 }
