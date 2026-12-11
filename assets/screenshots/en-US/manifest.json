@@ -1,7 +1,7 @@
 {
- "candidate": "1.11.0+18 source: activity cards (Find an activity) and the corrected store links",
- "base_commit": "f70cc6ad",
- "capture_date": "2026-12-04",
+ "candidate": "1.12.0+19 store art: new icon, craft-first frames, hero scene, app preview (captures of the 1.11.0 UI plus new iPhone captures)",
+ "base_commit": "71e85c8a",
+ "capture_date": "2026-12-11 (iPhone captures and preview); iPad and Android captures 2026-12-04",
  "runtime_changes": [
   "Debug banner hidden by integration_test/store_screens_test.dart (WidgetsApp.debugAllowBannerOverride = false); no app code changed for capture"
  ],
@@ -15,53 +15,53 @@
  "capture_tools": [
   "scripts/capture_store_screens.sh <iphone|ipad> <simulator> and scripts/capture_play_screens.sh <emulator>, both running integration_test/store_screens_test.dart, which drives the real app to captures 01-08"
  ],
- "composition": "scripts/compose_store_frames.py <iphone|ipad|android>: generated backdrop (art/backdrop-{sage,sun,clay}.png, rotating), brand label, headline and supporting text from metadata/app-store.en-US.json in Atkinson Hyperlegible Next, and a drawn bezel holding the unchanged capture (scaled and clipped to the rounded screen only). Frame order and the capture used for each frame come from the metadata 'raw' field.",
+ "composition": "scripts/compose_store_frames.py <iphone|ipad|android>: frame 1 uses art/hero-hands.png with the Codex-generated scene art/hero-scene.png (crop of art/feature-scene.png) under the text and a smaller device on the left; frames 2-8 rotate art/backdrop-{sage,sun,clay}.png. Headline and supporting text from metadata/app-store.en-US.json, no brand pill (1.12.0). Captures from raw/<device>/ when present, else originals/<device>/. Feature graphic: scripts/compose_feature_graphic.py. App preview preview/iphone-6.9.mp4: 26 s, 886x1920, 30 fps, silent stereo AAC, cut with ffmpeg from a simctl recordVideo of the iPhone capture run (splash, craft finder, greeting card, matching, family-photo matching, look together); nothing drawn or edited.",
  "synthetic_content": "Backdrops generated with Codex built-in image generation (prompts in PROMPTS.md): craft-table surfaces with no text, people or UI. Teacup and yellow flowers demo photos (art/) placed through the app's own normalize-and-store import steps; no private family photos or people. originals/iphone/native-picker.png and originals/ipad/native-picker.png are earlier proofs that the same demo photos go through the real system picker.",
  "files": [
   {
    "path": "assets/screenshots/en-US/android/01.jpg",
-   "bytes": 521498,
-   "sha256": "78e2248fec2989c2fb0d95f4c1c00d327ef99c42766b8b2cec425125bed2302d"
+   "bytes": 773204,
+   "sha256": "88467ad9b6a69e462b65a10a07e9c55770537e9496d0733c7912cc6bd8fd5af9"
   },
   {
    "path": "assets/screenshots/en-US/android/02.jpg",
-   "bytes": 481593,
-   "sha256": "0800a68edea4f1bec9942b4156a9cd09336ba87d371d2e9270dfb28268577094"
+   "bytes": 460553,
+   "sha256": "0bbe16d60cec0416d8e521e6a2cd017b35caca1371dc1a7ecd4070e236944b86"
   },
   {
    "path": "assets/screenshots/en-US/android/03.jpg",
-   "bytes": 558023,
-   "sha256": "5b735b73ac1d2f9cf3fae1835775d5d225fd6a224041aaf3f292a00f714e645f"
+   "bytes": 579802,
+   "sha256": "8d0b82c04c78df54c6077d3c4f604858b188039faa61795e2f29fd1f245b8042"
   },
   {
    "path": "assets/screenshots/en-US/android/04.jpg",
-   "bytes": 640020,
-   "sha256": "acf61256adca80a6f912fcbfcc62e51398b3f2396f982a7946d7c0e9b9144fad"
+   "bytes": 637981,
+   "sha256": "6b03715cbc5a2e6c619eeeb5c4187252e4e46852ffa4a6f9f5f50553b424cad0"
   },
   {
    "path": "assets/screenshots/en-US/android/05.jpg",
-   "bytes": 485952,
-   "sha256": "661a903f999e2f4d4b69d0cd520d3d2cb5c1bfd621c06e67886c2736263450fd"
+   "bytes": 520042,
+   "sha256": "ec3c741686e67d62623c9115bcad9eb7fdf013bdd678e3089a4be0926018f84d"
   },
   {
    "path": "assets/screenshots/en-US/android/06.jpg",
-   "bytes": 620567,
-   "sha256": "0d949d7d443733d4fbe20b2e60c15d3b6013201a9d3d7c50ce943a2a7be307bf"
+   "bytes": 581229,
+   "sha256": "85be9fdb7307e6f787ea09255bb92b1ae46104b55001289bc99a51a539e9dd63"
   },
   {
    "path": "assets/screenshots/en-US/android/07.jpg",
-   "bytes": 516505,
-   "sha256": "b6abb2eabd1e1d88fdd04868ecdead8de72d19cced9dd0f4b9bf591390b2e8ca"
+   "bytes": 507575,
+   "sha256": "0989c00a18c4d59e7c65f8c7e8d55e1063125f1e0decce418c6c6ec620d9d9f2"
   },
   {
    "path": "assets/screenshots/en-US/android/08.jpg",
-   "bytes": 503784,
-   "sha256": "1bd68f1e32a88283dd6aa51e69538e822509e3ae5a593b64715b061028640a70"
+   "bytes": 496854,
+   "sha256": "cbdc5134cf1604d06ec94e5b8c41bec2a2466835e01f9cfaa57d6b46d35c359d"
   },
   {
    "path": "assets/screenshots/en-US/android/feature-graphic.png",
-   "bytes": 560744,
-   "sha256": "8f5e23f13011f873de23d3d30f6943e23c53f14cacc5f1e591f12e29ec3bc7bc"
+   "bytes": 786925,
+   "sha256": "8d411c9294a2f5fdf49a1bcd82268b629fea2373841a7bbc6ea6cf4333f86437"
   },
   {
    "path": "assets/screenshots/en-US/art/backdrop-clay.png",
@@ -89,84 +89,104 @@
    "sha256": "cef62bdac4619fcfcfe4d7627409a61a6abed46c7cdaee4a200d4a55050c44be"
   },
   {
+   "path": "assets/screenshots/en-US/art/feature-scene.png",
+   "bytes": 3526365,
+   "sha256": "c0911bd26c4e931a820e2f389fe087b0084e099a1d2b1a44c48b194cdbe63118"
+  },
+  {
+   "path": "assets/screenshots/en-US/art/hero-hands.png",
+   "bytes": 3744518,
+   "sha256": "8f401f693709c7f0e5e5f9e51533b09800ac0043c5c51116de4bd7eff98eabdc"
+  },
+  {
+   "path": "assets/screenshots/en-US/art/hero-scene.png",
+   "bytes": 2320336,
+   "sha256": "4d5fa29a0799a46ee85f50d3dac8a396ec60b16de2db2bd51d460ad9dea49668"
+  },
+  {
+   "path": "assets/screenshots/en-US/art/parchment-backdrop.png",
+   "bytes": 2087359,
+   "sha256": "156d72dbaf77c51b3d6042aa4b18cd0deb301148ba9f31f0851bc3981df000cf"
+  },
+  {
    "path": "assets/screenshots/en-US/ipad/01.jpg",
-   "bytes": 579798,
-   "sha256": "f6483a21b4369449791efdb0914f9352dbf44e45e4cad4b251dca9990387ea38"
+   "bytes": 1108456,
+   "sha256": "dc3ab1d38de56441f3783c8d3c18b012bcfec3c15d1a393d9ced3ff85b32627b"
   },
   {
    "path": "assets/screenshots/en-US/ipad/02.jpg",
-   "bytes": 605072,
-   "sha256": "f2951634ee1b0ddafb85ef39739b03e45f5c8e8515136aff45cf31817d70f1a1"
+   "bytes": 621098,
+   "sha256": "da27689fcd214f0b404d6b5f90b55a8baab0416d6b170456ea5d2c0040264114"
   },
   {
    "path": "assets/screenshots/en-US/ipad/03.jpg",
-   "bytes": 714525,
-   "sha256": "76eb4d18d32bd90c904aae564d3e98657f3a6d4dfaa8eae262aa45ebefc33c39"
+   "bytes": 658001,
+   "sha256": "c339ffb8485e46adbd3876fc66588c387b6f0d640b8c192a031f1c603cd7b6ac"
   },
   {
    "path": "assets/screenshots/en-US/ipad/04.jpg",
-   "bytes": 724834,
-   "sha256": "60a1c6b137ad7d724c02dcfe4e212e722a9434190df6d60c5b81d6c25d995a1f"
+   "bytes": 726818,
+   "sha256": "4531b5ffd11421b2674b557aaa09ff8649ea22eb3165c084961e7df3396dfa32"
   },
   {
    "path": "assets/screenshots/en-US/ipad/05.jpg",
-   "bytes": 540821,
-   "sha256": "5e3b32bb2c26bc793a9902e8916297971c20f9c04a09d13d5bb7591b8389af13"
+   "bytes": 577465,
+   "sha256": "59b5f915a716118a36f0f4631bf47006bc8b4ae86397008090d270b8b4e39723"
   },
   {
    "path": "assets/screenshots/en-US/ipad/06.jpg",
-   "bytes": 693270,
-   "sha256": "78de6bf19b0e0fb44d3c1f581f81b1f19e23807559632c65d4978dfd74e3fe5f"
+   "bytes": 656715,
+   "sha256": "d414e5f3860ff093766fdca1cbd418c618e57f77b7f183ee4e49f3c64e77733e"
   },
   {
    "path": "assets/screenshots/en-US/ipad/07.jpg",
-   "bytes": 563956,
-   "sha256": "6ac83d4d243dd314c59dc4cca73f024bbd0b330ca9b769ae75f8b9a72a2ab17b"
+   "bytes": 556179,
+   "sha256": "b9fac06f15a6d1684212aff27df359f430309d643fde0426e4a3e20ea2473f23"
   },
   {
    "path": "assets/screenshots/en-US/ipad/08.jpg",
-   "bytes": 657641,
-   "sha256": "a08c3ddd334893fd041e09db3f098a0bb5590869157b9de8fa9bf13f19a273fb"
+   "bytes": 646326,
+   "sha256": "31aa77690fd3f16379fdd1b79cc68b491d538e61fd82c05fbd70a7590db8a44b"
   },
   {
    "path": "assets/screenshots/en-US/iphone/01.jpg",
-   "bytes": 487970,
-   "sha256": "ef080054273a8f771d50bfaec24a18e8648b925df923e3c9644055194a7f67cd"
+   "bytes": 752976,
+   "sha256": "3dcb4ebed8596bbf9c76e6795339878b782e86e5c61350cf8562d5dc5fdc17b5"
   },
   {
    "path": "assets/screenshots/en-US/iphone/02.jpg",
-   "bytes": 470934,
-   "sha256": "e97bf0778e53d5c7fe94115475e1568f50520aded454a43959defbad892ab1e2"
+   "bytes": 443442,
+   "sha256": "8d8d86ccefed0d522dc65143943d4201998f83e5b51ca7f55de827cc54120a1e"
   },
   {
    "path": "assets/screenshots/en-US/iphone/03.jpg",
-   "bytes": 513978,
-   "sha256": "b27d1d550c6af5079ab4e748970b71deee57b9057713969a2720599c1df32a96"
+   "bytes": 536470,
+   "sha256": "9c53203b6d0a3df68fcd7ab3a25325b393cdb3350d732e6d511f7a18185d85bf"
   },
   {
    "path": "assets/screenshots/en-US/iphone/04.jpg",
-   "bytes": 623097,
-   "sha256": "f406f7ba1781c42fea2634273f822c684261647d36a77841e0dd9f5ff73791ad"
+   "bytes": 621816,
+   "sha256": "4d2fb20806fe3f11a0e84d72a370136d96e37dc1d63a4737e29f6d27fe5fcfb5"
   },
   {
    "path": "assets/screenshots/en-US/iphone/05.jpg",
-   "bytes": 466081,
-   "sha256": "31a40c871c59344a349a0b6f0d32eeef447d1a1b0601906faa7969a1ab6371a6"
+   "bytes": 492226,
+   "sha256": "059ef0202e54c5a4c35fefe8de38ff90e585eb3c337d0ffaed3dba0f5167ad29"
   },
   {
    "path": "assets/screenshots/en-US/iphone/06.jpg",
-   "bytes": 580810,
-   "sha256": "4fec6423b7fbef834b3a24a7ca03fc98bf79cfc533368127a8bb96d83418f090"
+   "bytes": 535520,
+   "sha256": "a937ac6da066cf4142040cbefd417b98bd9caafafcc5d551ecffa767d940f5a6"
   },
   {
    "path": "assets/screenshots/en-US/iphone/07.jpg",
-   "bytes": 491962,
-   "sha256": "d135ca001e83c7428189543b2d9aa1418af27fe14c75db4be79b43e26908a536"
+   "bytes": 474237,
+   "sha256": "795e9e62cc9e7bd443c9a2569684d030769363a1c342f75b0b78415f4872bd9e"
   },
   {
    "path": "assets/screenshots/en-US/iphone/08.jpg",
-   "bytes": 489111,
-   "sha256": "0678956edf9fd104709aca5aef01012698b4619cb9a0952228a6f43b7b711e35"
+   "bytes": 483863,
+   "sha256": "dd3e094a0b2ea36cae581987b923587abc2ec16d5183baf29209a602d9151631"
   },
   {
    "path": "assets/screenshots/en-US/originals/android/01.png",
@@ -297,6 +317,51 @@
    "path": "assets/screenshots/en-US/originals/iphone/native-picker.png",
    "bytes": 3833702,
    "sha256": "99d1b59269f6216ac66bd2258b5cbd4833a7a5aaa701de6de6d01597e62624b7"
+  },
+  {
+   "path": "assets/screenshots/en-US/preview/iphone-6.9.mp4",
+   "bytes": 1601121,
+   "sha256": "045dbeb8e9441a8a490f3c02094a689be170d60becce813995f2d43c7b1d75da"
+  },
+  {
+   "path": "assets/screenshots/en-US/raw/iphone/01.png",
+   "bytes": 707425,
+   "sha256": "79ae799c61320ef8f061b2bcfab2cf3dbc5318c0615e71c71d0cbcdf84d169f1"
+  },
+  {
+   "path": "assets/screenshots/en-US/raw/iphone/02.png",
+   "bytes": 2574504,
+   "sha256": "4bcbbe68235b43af6bbe9e04308a11359e840f6a638672afa148d691a52f552e"
+  },
+  {
+   "path": "assets/screenshots/en-US/raw/iphone/03.png",
+   "bytes": 700094,
+   "sha256": "2692ef60fce91a9c3b12cfb21834a79f82d2c78c0d723346ce1802abd207f21e"
+  },
+  {
+   "path": "assets/screenshots/en-US/raw/iphone/04.png",
+   "bytes": 1907075,
+   "sha256": "8698ef18243e8cacf5f649f4ab5c831c8d21b248335004ea58b8c594df27bce9"
+  },
+  {
+   "path": "assets/screenshots/en-US/raw/iphone/05.png",
+   "bytes": 346286,
+   "sha256": "734c0a2fc95445953c23aeafdb047d290093b886f6f944f600334be85af4382f"
+  },
+  {
+   "path": "assets/screenshots/en-US/raw/iphone/06.png",
+   "bytes": 1505412,
+   "sha256": "244df2696bbac1065881e697a94d27027e19a70a13b1f04e31be59bac2748d5f"
+  },
+  {
+   "path": "assets/screenshots/en-US/raw/iphone/07.png",
+   "bytes": 266664,
+   "sha256": "ecf861bc1a2f27c8ef99d44d47358d06fb77587c1dd877da4657f319fc25700a"
+  },
+  {
+   "path": "assets/screenshots/en-US/raw/iphone/08.png",
+   "bytes": 331912,
+   "sha256": "f9d77ae94e1771ab0322ee4d9ca05f1d233534a2c721725fd6828d081df08e95"
   }
  ]
 }

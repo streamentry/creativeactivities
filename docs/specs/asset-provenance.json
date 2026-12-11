@@ -102,7 +102,7 @@
         "trademark and resemblance search",
         "review date"
       ],
-      "origin": "brand/ art made by the maintainer on 2026-11-13 with an AI image tool from the LOGO.md prompts; assets/icons masters are derived from it by scripts/make_brand_icons.py. app_icon_bk.png is the previous icon."
+      "origin": "brand/app-icon.png and brand/mark.png (1.12.0, 2026-12-11): concept C of four made with Codex CLI built-in image generation from the LOGO.md 1.12.0 prompt (brand/2026-12-conversion/); the earlier paper mark (made 2026-11-13 with an AI image tool) is kept in brand/2026-11-paper/. assets/icons masters and android/app/src/main/ic_launcher-playstore.png are derived by scripts/make_brand_icons.py and a resize. app_icon_bk.png is an older icon."
     },
     {
       "id": "pack-index-data",
@@ -118,14 +118,16 @@
     {
       "id": "activity-cards-data",
       "paths": [
-        "assets/cards/cards.v1.json"
+        "assets/cards/cards.v1.json",
+        "assets/cards/i18n/"
       ],
       "source": "The website's listed activity cards (site/src/content/activity-cards/), written for this project",
-      "derivation": "site/scripts/export-app-cards.ts exports the listed cards with the website's own schema; a freshness test fails when the file differs from the cards (APP-001, maintainer decision 2026-11-22)",
+      "derivation": "site/scripts/export-app-cards.ts exports the listed cards with the website's own schema; a freshness test fails when the file differs from the cards (APP-001, maintainer decision 2026-11-22); assets/cards/i18n/ holds machine translations of the card words into 34 languages (2026-12-11, AI-assisted, unreviewed), checked by scripts/card_translations.py",
       "rights_status": "unreviewed",
       "missing": [
         "confirmation that the card text is original project writing or licensed",
-        "the editorial and safety review each card records on the website"
+        "the editorial and safety review each card records on the website",
+        "native-speaker review of each translation, safety notes first"
       ]
     },
     {
@@ -158,7 +160,7 @@
         "assets/screenshots/en-US/"
       ],
       "rights_status": "unreviewed",
-      "recorded": "Native captures of main at fce00d7 (iOS 26.5 simulators; build 6 frames before that) with synthetic teacup/flowers and built-in image_gen background. PROMPTS.md and manifest.json record generation, capture tools, composition and file hashes. No private family photos. Marketing assets only; not listed in pubspec.yaml and not bundled in the app.",
+      "recorded": "Native captures of main at fce00d7 (iOS 26.5 simulators; build 6 frames before that) with synthetic teacup/flowers and built-in image_gen background. PROMPTS.md and manifest.json record generation, capture tools, composition and file hashes. No private family photos. Marketing assets only; not listed in pubspec.yaml and not bundled in the app. 1.12.0 (2026-12-11): new iPhone captures in raw/iphone, Codex-generated art/hero-hands.png, art/feature-scene.png and its crop art/hero-scene.png (illustrated hands, no faces, no real people), and preview/iphone-6.9.mp4 cut from a simulator recording of the same capture run.",
       "missing": [
         "Publisher rights sign-off for the app UI and inherited catalog/font artwork appearing inside captures; see the existing catalog-images, font-roboto and icon groups."
       ]

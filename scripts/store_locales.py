@@ -82,21 +82,46 @@ LANGUAGES: dict[str, tuple[tuple[str, ...], tuple[str, ...]]] = {
     'jv': ((), ()),
     'su': ((), ()),
     'sd': ((), ()),
-    'ca': (('ca',), ()),
-    'cs': (('cs',), ()),
-    'da': (('da',), ()),
-    'el': (('el',), ()),
-    'fi': (('fi',), ()),
-    'he': (('he',), ()),
-    'hr': (('hr',), ()),
-    'hu': (('hu',), ()),
-    'nb': (('no',), ()),
-    'pt-PT': (('pt-PT',), ()),
-    'sk': (('sk',), ()),
-    'sl': (('sl',), ()),
-    'sv': (('sv',), ()),
-    'mn': ((), ()),
+    'ca': (('ca',), ('ca',)),
+    'cs': (('cs',), ('cs-CZ',)),
+    'da': (('da',), ('da-DK',)),
+    'el': (('el',), ('el-GR',)),
+    'fi': (('fi',), ('fi-FI',)),
+    'he': (('he',), ('iw-IL',)),
+    'hr': (('hr',), ('hr',)),
+    'hu': (('hu',), ('hu-HU',)),
+    'nb': (('no',), ('no-NO',)),
+    'pt-PT': (('pt-PT',), ('pt-PT',)),
+    'sk': (('sk',), ('sk',)),
+    'sl': (('sl',), ('sl',)),
+    'sv': (('sv',), ('sv-SE',)),
+    'mn': ((), ('mn-MN',)),
 }
+
+# Store-only languages (2026-12-11): Google Play listings in languages the app
+# itself does not offer yet. The listing says the app is in other languages.
+STORE_ONLY: dict[str, tuple[tuple[str, ...], tuple[str, ...]]] = {
+    'af': ((), ('af',)),
+    'be': ((), ('be',)),
+    'bg': ((), ('bg',)),
+    'et': ((), ('et',)),
+    'eu': ((), ('eu-ES',)),
+    'gl': ((), ('gl-ES',)),
+    'hy': ((), ('hy-AM',)),
+    'is': ((), ('is-IS',)),
+    'ka': ((), ('ka-GE',)),
+    'kk': ((), ('kk',)),
+    'km': ((), ('km-KH',)),
+    'ky': ((), ('ky-KG',)),
+    'lo': ((), ('lo-LA',)),
+    'lt': ((), ('lt',)),
+    'lv': ((), ('lv',)),
+    'mk': ((), ('mk-MK',)),
+    'si': ((), ('si-LK',)),
+    'sq': ((), ('sq',)),
+    'sr': ((), ('sr',)),
+}
+ALL_LANGUAGES = {**LANGUAGES, **STORE_ONLY}
 
 APP_STORE_LIMITS = {'name': 30, 'subtitle': 30, 'promotional_text': 170,
                     'description': 4000, 'release_notes': 4000}
@@ -147,10 +172,10 @@ def _keyword_errors(store: dict) -> list[str]:
 
 def validate(language: str, data: dict) -> list[str]:
     """Problems with one language file; an empty list means it passes."""
-    if language not in LANGUAGES:
-        return [f'{language}: not an app language']
+    if language not in ALL_LANGUAGES:
+        return [f'{language}: not an app or store language']
     errors = []
-    app_locales, play_locales = LANGUAGES[language]
+    app_locales, play_locales = ALL_LANGUAGES[language]
     if data.get('language') != language:
         errors.append(f'language: must be "{language}"')
     if tuple(data.get('app_store_locales', ())) != app_locales:
@@ -193,7 +218,7 @@ def main(argv: list[str]) -> int:
     parser.add_argument('--list', action='store_true')
     args = parser.parse_args(argv)
     if args.list:
-        for language, (app, play) in LANGUAGES.items():
+        for language, (app, play) in ALL_LANGUAGES.items():
             state = 'ready' if path_for(language).exists() else 'missing'
             print(f'{language:8} {state:8} App Store {",".join(app):14} Play {",".join(play)}')
         return 0
@@ -201,7 +226,7 @@ def main(argv: list[str]) -> int:
     for problem in problems:
         print(problem)
     done = len(list(FOLDER.glob('*.json')))
-    print(f'{done} of {len(LANGUAGES)} languages, {len(problems)} problems')
+    print(f'{done} of {len(ALL_LANGUAGES)} languages, {len(problems)} problems')
     return 1 if problems else 0
 
 

@@ -11,8 +11,9 @@ import 'package:material_ui/material_ui.dart';
 
 /// One activity from the bundled cards (APP-001): what you need with the
 /// "I have this" checklist, the steps, safety, the stop note, the website
-/// link, share and "Add to my plan" (APP-003). Card text is English, as on
-/// the website. Nothing here counts, times or closes by itself.
+/// link, share and "Add to my plan" (APP-003). Card text is in the app
+/// language where a translation is bundled, otherwise English as on the
+/// website. Nothing here counts, times or closes by itself.
 class ActivityCardPage extends StatelessWidget {
   const new({
     required this.card,

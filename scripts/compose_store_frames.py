@@ -32,14 +32,14 @@ LABEL = 'Creative Activities'
 
 # Frame size, capture size, and layout per device, in frame pixels.
 DEVICES = {
-    'iphone': dict(size=(1320, 2868), capture=(1320, 2868), margin=96,
-                   head=128, sub=56, label=44, top=150, screen_w=1010,
+    'iphone': dict(size=(1320, 2868), capture=(1320, 2868), margin=70,
+                   head=140, sub=62, label=44, top=150, screen_w=1010,
                    radius=118, bezel=26, gap=86),
     'ipad': dict(size=(2064, 2752), capture=(2064, 2752), margin=150,
-                 head=136, sub=62, label=48, top=150, screen_w=1560,
+                 head=156, sub=70, label=48, top=150, screen_w=1560,
                  radius=56, bezel=30, gap=96),
-    'android': dict(size=(1440, 2560), capture=(1080, 2400), margin=100,
-                    head=118, sub=54, label=42, top=130, screen_w=960,
+    'android': dict(size=(1440, 2560), capture=(1080, 2400), margin=90,
+                    head=136, sub=60, label=42, top=130, screen_w=960,
                     radius=70, bezel=24, gap=80),
 }
 
@@ -106,7 +106,7 @@ def legibility_wash(frame, height):
     frame.alpha_composite(wash)
 
 
-def compose(screen, device, backdrop):
+def compose(screen, device, backdrop, scene=None):
     spec = DEVICES[device]
     width, height = spec['size']
     frame = cover(backdrop, spec['size']).convert('RGBA')
@@ -126,8 +126,7 @@ def compose(screen, device, backdrop):
         raise SystemExit(f'{device}: "{screen["headline"]}" needs over two lines; shorten it')
 
     def block(heads, subs):
-        return (pill_h + int(spec['label'] * 1.0) + head_step * heads
-                + int(spec['sub'] * 0.6) + sub_step * subs)
+        return head_step * heads + int(spec['sub'] * 0.6) + sub_step * subs
 
     # The device sits at the same height in every frame; the text block is
     # centred in the room above it, which fits two headline and two
@@ -137,13 +136,8 @@ def compose(screen, device, backdrop):
     legibility_wash(frame, device_top + spec['gap'])
     draw = ImageDraw.Draw(frame)
 
-    # Brand label in a sun-pale pill.
-    label_w = int(draw.textlength(LABEL, font=label_face)) + spec['label'] * 2
-    pill = [(width - label_w) // 2, y, (width + label_w) // 2, y + pill_h]
-    draw.rounded_rectangle(pill, radius=pill_h // 2, fill=SUN_PALE, outline=INK, width=3)
-    draw.text((width // 2, y + pill_h // 2), LABEL, font=label_face, fill=INK, anchor='mm')
-    y += pill_h + int(spec['label'] * 1.0)
-
+    # No brand pill (1.12.0): the headline gets the room, so the first frames
+    # read at search-result size. The icon and name already carry the brand.
     for line in head:
         draw.text((width // 2, y), line, font=head_face, fill=INK, anchor='ma')
         y += head_step
@@ -153,15 +147,23 @@ def compose(screen, device, backdrop):
         y += sub_step
     y = device_top
 
-    # The device: bezel, screen, and a soft shadow; it runs off the bottom.
+    # Frame 1 (hero): the generated scene of two hands making a card fills
+    # the space below the text, and a smaller device stands on the left, so
+    # the first search-result frame shows people making something together.
     capture = screen['image']
     if capture.size != spec['capture']:
         raise SystemExit(f'{device} capture must be {spec["capture"]}, got {capture.size}')
     screen_w = spec['screen_w']
+    if scene is not None:
+        band_top = y - spec['gap'] // 2
+        band = cover(scene.convert('RGB'), (width, height - band_top))
+        frame.paste(band, (0, band_top))
+        screen_w = int(spec['screen_w'] * 0.62)
+        y += int(height * 0.12)
     screen_h = round(screen_w * capture.height / capture.width)
     bezel = spec['bezel']
     body = (screen_w + 2 * bezel, screen_h + 2 * bezel)
-    left = (width - body[0]) // 2
+    left = (width - body[0]) // 2 if scene is None else int(width * 0.06)
     shadow = Image.new('RGBA', frame.size, (0, 0, 0, 0))
     ImageDraw.Draw(shadow).rounded_rectangle(
         [left + 10, y + 40, left + body[0] - 10, y + body[1] + 40],
@@ -192,8 +194,12 @@ def main():
             old.unlink()
         for index, screen in enumerate(screens()):
             raw = SHOTS / 'raw' / device / f'{screen["raw"]}.png'
-            backdrop = Image.open(SHOTS / 'art' / f'backdrop-{TONES[index % len(TONES)]}.png')
-            frame = compose(dict(screen, image=Image.open(raw)), device, backdrop)
+            if not raw.exists():
+                raw = SHOTS / 'originals' / device / f'{screen["raw"]}.png'
+            art = 'hero-hands' if index == 0 else f'backdrop-{TONES[index % len(TONES)]}'
+            backdrop = Image.open(SHOTS / 'art' / f'{art}.png')
+            scene = Image.open(SHOTS / 'art' / 'hero-scene.png') if index == 0 else None
+            frame = compose(dict(screen, image=Image.open(raw)), device, backdrop, scene)
             path = out_dir / f'{screen["order"]:02d}.jpg'
             frame.save(path, 'JPEG', quality=92, optimize=True)
             print(f'Wrote {path.relative_to(ROOT)}')

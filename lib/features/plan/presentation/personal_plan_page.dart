@@ -74,7 +74,9 @@ class _PersonalPlanPageState extends State<PersonalPlanPage> {
   }
 
   Future<void> _loadCards() async {
-    final cards = await widget.catalogStore.load();
+    final cards = await widget.catalogStore.load(
+      locale: Localizations.maybeLocaleOf(context),
+    );
     if (!mounted) return;
     setState(() => _catalog = cards is CatalogLoaded ? cards.catalog : null);
   }

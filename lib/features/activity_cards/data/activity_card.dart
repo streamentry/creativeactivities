@@ -2,7 +2,8 @@ import 'package:creative_activities/features/finder/data/finder_card.dart';
 
 /// One bundled activity card (APP-001): the website's card facts that the
 /// app shows or filters on. Pure Dart. Card text is English, as on the
-/// website; no author, reviewer name, image or source link is held here.
+/// website, or a bundled machine translation (card_translations.dart); no
+/// author, reviewer name, image or source link is held here.
 class ActivityCard {
   const new({
     required this.id,

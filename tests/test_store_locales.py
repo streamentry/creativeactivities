@@ -9,7 +9,7 @@ GOOD = {
     'app_store_locales': ['es-MX', 'es-ES'],
     'google_play_locales': ['es-419', 'es-US', 'es-ES'],
     'review': 'unreviewed',
-    'name_from': 'Art Projects & Activities',
+    'name_from': 'Art & Crafts for Seniors',
     'app_store': {
         'name': 'Arte, proyectos y actividades',
         'subtitle': 'Actividades con fotos',
@@ -48,6 +48,18 @@ class StoreLocaleTests(unittest.TestCase):
         app_languages = {name.replace('_', '-') for name in pack_text.LOCALES}
         self.assertEqual(set(store_locales.LANGUAGES), app_languages - {'en'})
         self.assertNotIn('en', store_locales.LANGUAGES)
+
+    def test_store_only_languages_are_play_listings_outside_the_app(self):
+        app_languages = {name.replace('_', '-') for name in pack_text.LOCALES}
+        self.assertFalse(set(store_locales.STORE_ONLY) & app_languages)
+        for language, (apple, play) in store_locales.STORE_ONLY.items():
+            self.assertEqual(apple, (), language)
+            self.assertTrue(play, language)
+
+    def test_more_than_sixty_store_languages(self):
+        listed = [lang for lang, (apple, play) in store_locales.ALL_LANGUAGES.items()
+                  if apple or play]
+        self.assertGreater(len(listed) + 1, 60)  # plus English
 
     def test_a_good_listing_passes(self):
         self.assertEqual(store_locales.validate('es', GOOD), [])

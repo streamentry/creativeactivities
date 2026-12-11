@@ -17,3 +17,7 @@ Use case: photorealistic-natural. Asset type: fictional demonstration photograph
 ## Flowers
 
 Use case: photorealistic-natural. Asset type: fictional demonstration photograph to import into Golden Moments' real family-photo activity for an App Store screenshot. Generate a single square, simple candid photograph of a small terracotta pot of warm yellow garden flowers on a sunlit garden table, gentle natural light, believable lived-in materials and greenery, one clear recognizable subject. Adult family-album mood, calm and familiar. No text, no logos, no people, no UI, no borders, no watermark. This is synthetic demo content, not a real person's private photograph.
+
+## Hero scene and feature scene (1.12.0, 2026-12-11)
+
+Codex CLI built-in image generation. `art/hero-hands.png` (portrait): the backdrop brief above on sage linen, with an older adult's hand (gentle wrinkles, natural, dignified) and a younger adult's hand working together on a handmade greeting card with a paper flower along the bottom edges; hands only, no faces or bodies; top 60 percent empty. `art/feature-scene.png` (landscape): the same style, both hands making a card with a cut-paper sun-yellow flower, colored pencils, a paintbrush, closed scissors, folded paper and a paper garland, all in the right 55 percent; left 45 percent empty for text. `art/hero-scene.png` is a crop of it for frame 1. No text, logos, phones or watermark.
