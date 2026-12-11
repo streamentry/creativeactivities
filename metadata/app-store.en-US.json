@@ -1,13 +1,13 @@
 {
  "locale": "en-US",
  "market": "US",
- "candidate_version": "1.11.0",
- "name": "Art Projects & Activities",
- "subtitle": "Easy Crafts for Seniors",
- "keywords": "dementia,alzheimer,elderly,caregiver,reminiscence,family,grandparents,matching,pictures,drawing",
- "promotional_text": "Make something together: simple creative activities, large picture tiles and your own family photos. No timers, no scores, no account needed.",
- "description": "Find a simple activity to enjoy together. Creative Activities offers easy craft and activity guides, gentle picture matching and shared photo viewing for families and caregivers, including those spending time with a person living with dementia or Alzheimer's disease.\n\nSTART SMALL\nBegin with four large tiles and familiar starter illustrations. Keep pictures visible, or hide them when that feels comfortable. Gentle mode has no timer, score, or penalty. Choose 4, 6, 8, or 12 tiles as available.\n\nMAKE IT PERSONAL\nSelect family photos using your device's photo picker. Creative Activities saves smaller copies for local activities; it does not scan your library or change your original photos. Keep up to 24 photos in one collection.\n\nJUST LOOK TOGETHER\nView a picture at a time. Optional conversation prompts invite a conversation without asking anyone to remember names or give a correct answer. Simply looking is enough.\n\nEASY CRAFTS AND ACTIVITIES\nFind an activity offers 56 simple activity guides, including easy crafts, painting and drawing, music and nature ideas. Each guide lists what you need, the steps and safety notes. Choose by time, cost and where you sit, tick the things you already have, and add activities to My plan for a visit. The guides work offline and are in English for now.\n\nOFFLINE WHERE IT MATTERS\nStarter illustrations are available immediately. Imported photo copies work offline after import. Selecting originals stored only in iCloud may require an internet connection. All eight picture packs are included with the app, with no separate image downloads.\n\nNO ACCOUNT OR PHOTO-SYNC SERVER\nFamily-photo copies stay in the app on this device. You can remove the copies without deleting originals. Device backups may include app data. This version does not sync photos between relatives.\n\nCreative Activities is for recreation and shared conversation. It does not diagnose, treat, prevent, or measure dementia or Alzheimer's disease. Activities are not suitable for everyone; follow the person's interests and comfort, and stop or change the activity when needed.",
- "release_notes": "New: Find an activity, with 56 easy crafts and other activities to do together, all on your device without internet. Choose by time, cost, kind of activity and where you sit. Each activity lists what you need, the steps and safety notes, and you can tick the things you already have. Add activities to My plan for a visit. A dim Bedside theme is in comfort settings. Activity steps are in English for now; other translations are machine-made and not yet reviewed.",
+ "candidate_version": "1.12.0",
+ "name": "Art & Crafts for Seniors",
+ "subtitle": "Dementia Activities Together",
+ "keywords": "alzheimer,elderly,caregiver,reminiscence,family,grandparents,painting,drawing,projects,games",
+ "promotional_text": "Easy crafts and gentle picture activities to enjoy with an older parent or grandparent. Clear steps, large text, no timers or scores, no account.",
+ "description": "Easy art and craft activities to enjoy with an older parent or grandparent, including someone living with dementia or Alzheimer's disease. Pick a simple project, use what you already have at home, and make something together. No timers, no scores, no account.\n\n56 EASY CRAFTS AND ACTIVITIES\nGreeting cards, collage, painting, drawing, paper folding, bead bracelets, music and nature ideas. Each guide lists what you need, clear steps and safety notes. Choose by time, cost and where you sit, tick the things you already have, and add activities to My plan for a visit. The guides work offline and are available in 35 languages.\n\nGENTLE PICTURE ACTIVITIES\nBegin with four large tiles and familiar starter illustrations. Keep pictures visible, or hide them when that feels comfortable. Gentle mode has no timer, score, or penalty. Choose 4, 6, 8, or 12 tiles as available.\n\nUSE YOUR OWN FAMILY PHOTOS\nSelect family photos using your device's photo picker. Creative Activities saves smaller copies for local activities; it does not scan your library or change your original photos. Keep up to 24 photos in one collection.\n\nJUST LOOK TOGETHER\nView a picture at a time. Optional conversation prompts invite a conversation without asking anyone to remember names or give a correct answer. Simply looking is enough.\n\nMADE FOR OLDER EYES AND HANDS\nLarge text that scales up to twice its size, big buttons, calm colors and a dim Bedside theme. Done for now is always one tap away.\n\nOFFLINE WHERE IT MATTERS\nStarter illustrations and activity guides are available immediately. Imported photo copies work offline after import. Selecting originals stored only in iCloud may require an internet connection. All eight picture packs are included with the app, with no separate image downloads.\n\nNO ACCOUNT OR PHOTO-SYNC SERVER\nFamily-photo copies stay in the app on this device. You can remove the copies without deleting originals. Device backups may include app data. This version does not sync photos between relatives.\n\nCreative Activities is for recreation and shared conversation. It does not diagnose, treat, prevent, or measure dementia or Alzheimer's disease. Activities are not suitable for everyone; follow the person's interests and comfort, and stop or change the activity when needed. Translations outside English are machine-made and not yet reviewed.",
+ "release_notes": "A new look and more languages. The 56 craft and activity guides are now available in 35 languages, with materials, steps and safety notes. New app icon. Translations outside English are machine-made and not yet reviewed; if a step is unclear, the English guide is the reference.",
  "requires_features": [
   "gentle_matching",
   "family_photos",
@@ -20,13 +20,13 @@
  "screenshots": [
   {
    "order": 1,
-   "headline": "Simple Dementia Activities",
-   "supporting_text": "Gentle photo games to enjoy together.",
-   "capture": "Real four-tile gentle activity. No mock UI or clinical framing.",
+   "headline": "Easy Crafts for Seniors",
+   "supporting_text": "56 simple projects to make together.",
+   "capture": "Real Find an activity page, narrowed to Making and crafts, scrolled to the activities that fit.",
    "requires": [
-    "gentle_matching"
+    "activity_cards"
    ],
-   "raw": "01",
+   "raw": "07",
    "files": {
     "iphone": "assets/screenshots/en-US/iphone/01.jpg",
     "ipad": "assets/screenshots/en-US/ipad/01.jpg"
@@ -34,13 +34,13 @@
   },
   {
    "order": 2,
-   "headline": "Easy Crafts to Make Together",
-   "supporting_text": "Pick a craft that fits your time and table.",
-   "capture": "Real Find an activity page, narrowed to Making and crafts, scrolled to the activities that fit.",
+   "headline": "Clear Steps, Simple Supplies",
+   "supporting_text": "Everything you need on one card.",
+   "capture": "Real activity card (Make a greeting card) with its materials list.",
    "requires": [
     "activity_cards"
    ],
-   "raw": "07",
+   "raw": "08",
    "files": {
     "iphone": "assets/screenshots/en-US/iphone/02.jpg",
     "ipad": "assets/screenshots/en-US/ipad/02.jpg"
@@ -48,13 +48,13 @@
   },
   {
    "order": 3,
-   "headline": "Step-by-Step Craft Cards",
-   "supporting_text": "Supplies and steps on every card.",
-   "capture": "Real activity card (Make a greeting card) with its materials list.",
+   "headline": "Gentle Dementia Activities",
+   "supporting_text": "Large pictures. No timer, no score.",
+   "capture": "Real four-tile gentle activity. No mock UI or clinical framing.",
    "requires": [
-    "activity_cards"
+    "gentle_matching"
    ],
-   "raw": "08",
+   "raw": "01",
    "files": {
     "iphone": "assets/screenshots/en-US/iphone/03.jpg",
     "ipad": "assets/screenshots/en-US/ipad/03.jpg"
@@ -62,7 +62,7 @@
   },
   {
    "order": 4,
-   "headline": "Play With Your Family Photos",
+   "headline": "Use Your Own Family Photos",
    "supporting_text": "Choose photos already on your device.",
    "capture": "Real imported-photo game with licensed or consented demonstration photos.",
    "requires": [
@@ -77,22 +77,8 @@
   },
   {
    "order": 5,
-   "headline": "No Timers. No Rush.",
-   "supporting_text": "Enjoy each gentle game at your own pace.",
-   "capture": "Gentle mode without clock or score, not legacy gameplay.",
-   "requires": [
-    "gentle_matching"
-   ],
-   "raw": "03",
-   "files": {
-    "iphone": "assets/screenshots/en-US/iphone/05.jpg",
-    "ipad": "assets/screenshots/en-US/ipad/05.jpg"
-   }
-  },
-  {
-   "order": 6,
-   "headline": "Big Pictures. Easy Taps.",
-   "supporting_text": "A clear layout for simple play.",
+   "headline": "Look at Photos Together",
+   "supporting_text": "One large picture at a time.",
    "capture": "Real large-picture viewer with synthetic demonstration content, not invented UI.",
    "requires": [
     "accessible_layout",
@@ -100,14 +86,28 @@
    ],
    "raw": "04",
    "files": {
+    "iphone": "assets/screenshots/en-US/iphone/05.jpg",
+    "ipad": "assets/screenshots/en-US/ipad/05.jpg"
+   }
+  },
+  {
+   "order": 6,
+   "headline": "No Timers. No Rush.",
+   "supporting_text": "Enjoy each activity at your own pace.",
+   "capture": "Gentle mode without clock or score, not legacy gameplay.",
+   "requires": [
+    "gentle_matching"
+   ],
+   "raw": "03",
+   "files": {
     "iphone": "assets/screenshots/en-US/iphone/06.jpg",
     "ipad": "assets/screenshots/en-US/ipad/06.jpg"
    }
   },
   {
    "order": 7,
-   "headline": "Choose Your Comfort Level",
-   "supporting_text": "Adjust the number of tiles.",
+   "headline": "Choose 4 to 12 Tiles",
+   "supporting_text": "Make it as easy as feels right.",
    "capture": "Actual supported 4/6/8/12 tile choices.",
    "requires": [
     "gentle_matching"
@@ -120,8 +120,8 @@
   },
   {
    "order": 8,
-   "headline": "Eight Included Picture Packs",
-   "supporting_text": "Open the picture library and choose a pack.",
+   "headline": "Eight Picture Packs Included",
+   "supporting_text": "Ready to use, with no downloads.",
    "capture": "Actual included picture-pack library; no remote download or airplane-mode simulation.",
    "requires": [
     "bundled_catalog"

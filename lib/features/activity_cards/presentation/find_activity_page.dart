@@ -18,7 +18,19 @@ class FindActivityPage extends StatefulWidget {
 }
 
 class _FindActivityPageState extends State<FindActivityPage> {
-  late final Future<ActivityCatalogResult> _loaded = widget.store.load();
+  Future<ActivityCatalogResult>? _loaded;
+  Locale? _locale;
+
+  @override
+  void didChangeDependencies() {
+    super.didChangeDependencies();
+    // The card words follow the app language; reload if it changes.
+    final locale = Localizations.maybeLocaleOf(context);
+    if (_loaded == null || locale != _locale) {
+      _locale = locale;
+      _loaded = widget.store.load(locale: locale);
+    }
+  }
 
   @override
   Widget build(BuildContext context) {

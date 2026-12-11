@@ -1,7 +1,24 @@
 # Creative Activities — logo and app icon prompt
 
-**Status:** brief and prompts. The direction below was adopted on 2026-11-13 as raster art in
-`brand/` (see `DESIGN.md`); the vector redraw and resemblance search below are still open.
+**Status (2026-12-11):** superseded as the app icon. The store showed many views but few
+installs, and the abstract paper mark did not say who the app is for. 1.12.0 uses concept C
+from the prompt below: an older and a younger hand holding one cut-paper flower
+(`brand/app-icon.png`; concepts in `brand/2026-12-conversion/`). The paper direction below stays
+as the record and in `brand/2026-11-paper/`.
+
+## 1.12.0 icon prompt (Codex image generation, 2026-12-11)
+
+> Square 1024x1024 app icon for "Art & Crafts for Seniors": easy crafts and gentle picture
+> activities that families do with an older parent or grandparent. Full-bleed, no rounded
+> corners, no text, no faces, no hearts, brains or medical symbols; one bold subject filling
+> about 70% of the canvas; flat cut-paper illustration with subtle paper texture and one soft
+> short shadow; only #24372F, #BB6C4D, #F4CD76, #FBE8B5, #D9E8DA, #FAF8F2. Concept C: two
+> hands, one older and one younger, holding the same paper flower together, on warm off-white.
+
+Concepts A (paper flower and brush on sage), B (brush stroke flower on ink) and D (paper palette
+on ink) were made with the same prompt. D is the alternate for an App Store icon test.
+
+## Earlier brief (2026-11-13)
 `DESIGN.md` stays the design contract; if this file and `DESIGN.md` disagree, `DESIGN.md` wins.
 Any chosen direction must be redrawn as vectors, checked against the tests at the end, and
 searched for resemblance to existing marks before it ships.

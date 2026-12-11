@@ -81,17 +81,17 @@ The page is successful when someone can start, not when they admire our design.
 
 Use **Creative Activities** as the visible name; `creativeactivities.org` in the footer and share materials. A simple wordmark is better than an over-literal logo containing a heart + hands + brain + paintbrush.
 
-**Logo:** two overlapping pieces of paper, a clean-cut ink leaf and a hand-torn clay sheet, with their shared space in sun. The brief and acceptance tests are in [LOGO.md](LOGO.md); the art lives in `brand/`:
+**Logo (1.12.0, 2026-12-11):** an older hand and a younger hand holding one cut-paper flower: sun petals, a pale centre, an ink stem and sage leaves on canvas. It says "made together, with an older person" at search-result size, which the abstract paper mark did not. Codex image generation made it from the prompts in [LOGO.md](LOGO.md); the art lives in `brand/`:
 
 | File | Use |
 |---|---|
-| `brand/mark.png` | Primary mark with room around it; splash screens, cut out for share images and the favicon |
-| `brand/app-icon.png` | Full-bleed app icon, Android adaptive foreground, web touch icons |
-| `brand/app-icon-dark.png` | Dark variant on `ink-deep`; not wired up yet |
-| `brand/mark-mono.png` | One-color stamp (transparent) for print and single-color use |
-| `brand/lockups.png` | Reference for the horizontal, stacked and footer lockups |
+| `brand/app-icon.png` | Full-bleed app icon and web touch icons |
+| `brand/mark.png` | The icon with room around it: Android adaptive foreground and splash screens |
+| `brand/2026-12-conversion/` | The four generated concepts (C is the icon; D, the palette, is the alternate for an App Store icon test) |
+| `brand/2026-11-paper/` | The earlier overlapping-paper icon and mark, kept for reference |
+| `brand/app-icon-dark.png`, `brand/mark-mono.png`, `brand/lockups.png` | Earlier paper-mark variants, not yet redrawn for the hands icon |
 
-Regenerate app icons with `python3 scripts/make_brand_icons.py`, then `dart run flutter_launcher_icons` and `dart run flutter_native_splash:create` (review the native diff: keep the hand-made iOS launch storyboard); website icons and share images with `site/scripts/make-images.py`. The art is raster and AI-assisted: a vector redraw and the resemblance search in LOGO.md are still open before it is treated as final.
+Regenerate app icons with `python3 scripts/make_brand_icons.py`, then `dart run flutter_launcher_icons` and `dart run flutter_native_splash:create` (review the native diff: keep the hand-made iOS launch storyboard and revert generated native config); website icons and share images with `site/scripts/make-images.py`. The art is raster and AI-assisted: a vector redraw and a resemblance search are still open before it is treated as final.
 
 ### Palette (proposed tokens; validate contrast)
 

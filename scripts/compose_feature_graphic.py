@@ -1,13 +1,12 @@
 #!/usr/bin/env python3
 """Build the Google Play feature graphic (1024 by 500) from approved store art.
 
-Uses the same paper backdrop as the screenshot frames, the store name and
-subtitle from metadata/app-store.en-US.json, and one unchanged native capture
-(originals/android/02.png, matching with the demo photos) in a plain bezel.
-No timer, score or move count appears. Roboto is the frames' typeface; the
-app no longer ships it, so pass its folder with --fonts.
+From 1.12.0: the generated craft-table scene (art/feature-scene.png, two hands
+making a card, no text), a cream wash on the left, and the store name and
+subtitle from metadata/app-store.en-US.json in the app's own typeface
+(Atkinson Hyperlegible Next, assets/fonts). No UI, timer or score appears.
 
-Usage: python3 scripts/compose_feature_graphic.py --fonts DIR
+Usage: python3 scripts/compose_feature_graphic.py
 """
 from __future__ import annotations
 
@@ -23,59 +22,45 @@ METADATA = ROOT / 'metadata/app-store.en-US.json'
 OUT = SHOTS / 'android/feature-graphic.png'
 
 SIZE = (1024, 500)
-INK = (32, 31, 29)
-MUTED = (74, 70, 61)
-BEZEL = (31, 31, 29)
-BEZEL_WIDTH = 8
-SCREEN_RADIUS = 30
+INK = (36, 55, 47)
+MUTED = (62, 74, 66)
+CANVAS = (250, 248, 242)
 TEXT_LEFT = 64
 
 
-def backdrop() -> Image.Image:
-    paper = Image.open(SHOTS / 'art/parchment-backdrop.png').convert('RGB')
-    width, height = SIZE
-    scaled = paper.resize((width, round(paper.height * width / paper.width)), Image.LANCZOS)
+def cover(image: Image.Image, size: tuple[int, int]) -> Image.Image:
+    width, height = size
+    scale = max(width / image.width, height / image.height)
+    scaled = image.resize((round(image.width * scale), round(image.height * scale)),
+                          Image.LANCZOS)
+    left = (scaled.width - width) // 2
     top = (scaled.height - height) // 2
-    return scaled.crop((0, top, width, top + height))
-
-
-def rounded_mask(width: int, height: int, radius: int) -> Image.Image:
-    big = Image.new('L', (width * 2, height * 2), 0)
-    ImageDraw.Draw(big).rounded_rectangle(
-        [0, 0, width * 2 - 1, height * 2 - 1], radius=radius * 2, fill=255)
-    return big.resize((width, height), Image.LANCZOS)
-
-
-def place_phone(out: Image.Image, capture: Image.Image) -> None:
-    """A phone showing the top of the capture, cut off by the bottom edge."""
-    width = 300
-    height = round(capture.height * width / capture.width)
-    left, top = SIZE[0] - width - 90, 56
-    outer = (width + 2 * BEZEL_WIDTH, height + 2 * BEZEL_WIDTH)
-    out.paste(Image.new('RGB', outer, BEZEL), (left - BEZEL_WIDTH, top - BEZEL_WIDTH),
-              rounded_mask(*outer, SCREEN_RADIUS + BEZEL_WIDTH))
-    screen = capture.convert('RGB').resize((width, height), Image.LANCZOS)
-    out.paste(screen, (left, top), rounded_mask(width, height, SCREEN_RADIUS))
+    return scaled.crop((left, top, left + width, top + height))
 
 
 def main() -> None:
-    parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--fonts', type=Path, required=True)
-    args = parser.parse_args()
+    argparse.ArgumentParser(description=__doc__).parse_args()
     meta = json.loads(METADATA.read_text())
+    fonts = ROOT / 'assets/fonts'
 
     def face(weight: str, size: int) -> ImageFont.FreeTypeFont:
-        return ImageFont.truetype(str(args.fonts / f'Roboto-{weight}.ttf'), size)
+        return ImageFont.truetype(str(fonts / f'AtkinsonHyperlegibleNext-{weight}.ttf'), size)
 
-    out = backdrop()
-    place_phone(out, Image.open(SHOTS / 'originals/android/02.png'))
+    scene = Image.open(SHOTS / 'art/feature-scene.png').convert('RGBA')
+    out = cover(scene, SIZE)
+    wash = Image.new('RGBA', SIZE, CANVAS + (0,))
+    draw = ImageDraw.Draw(wash)
+    for x in range(SIZE[0]):
+        alpha = int(225 * max(0.0, 1 - (x / (SIZE[0] * 0.58)) ** 2.4))
+        draw.line([(x, 0), (x, SIZE[1])], fill=CANVAS + (alpha,))
+    out.alpha_composite(wash)
     draw = ImageDraw.Draw(out)
-    title = face('Bold', 62)
-    first, second = meta['name'].rsplit(' ', 1)
-    draw.text((TEXT_LEFT, 150), first, font=title, fill=INK)
-    draw.text((TEXT_LEFT, 222), second, font=title, fill=INK)
-    draw.text((TEXT_LEFT, 316), meta['subtitle'], font=face('Regular', 34), fill=MUTED)
-    out.save(OUT, 'PNG', optimize=True)
+    title = face('Bold', 66)
+    first, second = meta['name'].split(' for ', 1)
+    draw.text((TEXT_LEFT, 132), first, font=title, fill=INK)
+    draw.text((TEXT_LEFT, 210), f'for {second}', font=title, fill=INK)
+    draw.text((TEXT_LEFT, 312), meta['subtitle'], font=face('Medium', 34), fill=MUTED)
+    out.convert('RGB').save(OUT, 'PNG', optimize=True)
     print(f'Wrote {OUT.relative_to(ROOT)}')
 
 

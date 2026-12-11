@@ -4,14 +4,16 @@ Canonical text and feature requirements: `metadata/app-store.en-US.json`. The 1.
 
 | Order | Headline | Supporting text | Proof |
 | --- | --- | --- | --- |
-| 1 | Simple Dementia Activities | Gentle photo games to enjoy together. | Real four-tile gentle activity. No mock UI or clinical framing. |
-| 2 | Easy Crafts to Make Together | Pick a craft that fits your time and table. | Real Find an activity page, narrowed to Making and crafts, scrolled to the activities that fit. |
-| 3 | Step-by-Step Craft Cards | Supplies and steps on every card. | Real activity card (Make a greeting card) with its materials list. |
-| 4 | Play With Your Family Photos | Choose photos already on your device. | Real imported-photo game with licensed or consented demonstration photos. |
-| 5 | No Timers. No Rush. | Enjoy each gentle game at your own pace. | Gentle mode without clock or score, not legacy gameplay. |
-| 6 | Big Pictures. Easy Taps. | A clear layout for simple play. | Real large-picture viewer with synthetic demonstration content, not invented UI. |
-| 7 | Choose Your Comfort Level | Adjust the number of tiles. | Actual supported 4/6/8/12 tile choices. |
-| 8 | Eight Included Picture Packs | Open the picture library and choose a pack. | Actual included picture-pack library; no remote download or airplane-mode simulation. |
+| 1 | Easy Crafts for Seniors | 56 simple projects to make together. | Real Find an activity page, narrowed to Making and crafts, scrolled to the activities that fit. |
+| 2 | Clear Steps, Simple Supplies | Everything you need on one card. | Real activity card (Make a greeting card) with its materials list. |
+| 3 | Gentle Dementia Activities | Large pictures. No timer, no score. | Real four-tile gentle activity. No mock UI or clinical framing. |
+| 4 | Use Your Own Family Photos | Choose photos already on your device. | Real imported-photo game with licensed or consented demonstration photos. |
+| 5 | Look at Photos Together | One large picture at a time. | Real large-picture viewer with synthetic demonstration content, not invented UI. |
+| 6 | No Timers. No Rush. | Enjoy each activity at your own pace. | Gentle mode without clock or score, not legacy gameplay. |
+| 7 | Choose 4 to 12 Tiles | Make it as easy as feels right. | Actual supported 4/6/8/12 tile choices. |
+| 8 | Eight Picture Packs Included | Ready to use, with no downloads. | Actual included picture-pack library; no remote download or airplane-mode simulation. |
+
+From 1.12.0 (2026-12-11) the craft frames lead, matching the name and subtitle, headlines are larger and the brand pill is gone; frame 1 uses a generated craft-table scene with two hands (`art/hero-hands.png`). See [the conversion plan](../strategy/conversion-2026-12.md).
 
 ## Rules
 
@@ -29,6 +31,6 @@ Source implementation alone does not prove native import works. Do not submit fr
 
 ## Test
 
-Hold other assets, metadata and price fixed. Compare headline Simple Dementia Activities against Enjoy Time Together. Apple PPO supports eligible creative assets, not title/subtitle testing. Use full weekly cycles and confidence reports; low samples may remain inconclusive.
+Hold other assets, metadata and price fixed. Compare first frame Easy Crafts for Seniors against Gentle Dementia Activities, and the hands icon against the palette icon (concept D). Apple PPO supports eligible creative assets, not title/subtitle testing. Use full weekly cycles and confidence reports; low samples may remain inconclusive.
 
 References: [product page](https://developer.apple.com/app-store/product-page/), [screenshot specifications](https://developer.apple.com/help/app-store-connect/reference/app-information/screenshot-specifications), [PPO](https://developer.apple.com/help/app-store-connect/create-product-page-optimization-tests/overview-of-product-page-optimization).

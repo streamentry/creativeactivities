@@ -16,22 +16,24 @@ class MetadataTests(unittest.TestCase):
 
     def test_current_copy_fits(self):
         self.assertEqual(module.validate(self.data, self.status), [])
-        self.assertEqual(len(self.data['name']), 25)
-        self.assertEqual(len(self.data['subtitle']), 23)
+        self.assertEqual(len(self.data['name']), 24)
+        self.assertEqual(len(self.data['subtitle']), 28)
 
     def test_naming_direction(self):
-        # Maintainer decision 2026-12-04: name now, craft subtitle later.
-        self.assertEqual(self.data['name'], 'Art Projects & Activities')
+        # Maintainer request 2026-12-11 (conversion work): a short name that
+        # search results show in full, naming the audience.
+        self.assertEqual(self.data['name'], 'Art & Crafts for Seniors')
         google = json.loads((ROOT / 'metadata/google-play.en-US.json').read_text())
         self.assertEqual(google['name'], self.data['name'])
 
     def test_craft_release_subtitle(self):
-        # 1.11.0 ships the activity guides, so the craft subtitle is live and
-        # "seniors" left the keywords (it would repeat a subtitle word).
-        self.assertEqual(self.data['subtitle'], 'Easy Crafts for Seniors')
+        # 1.12.0: the subtitle names the dementia activities; "dementia" and
+        # "seniors" left the keywords (they would repeat a visible word).
+        self.assertEqual(self.data['subtitle'], 'Dementia Activities Together')
         self.assertNotIn('seniors', self.data['keywords'].split(','))
+        self.assertNotIn('dementia', self.data['keywords'].split(','))
         self.assertIn('activity_cards', self.data['requires_features'])
-        self.data['keywords'] = self.data['keywords'].replace('pictures', 'seniors')
+        self.data['keywords'] = self.data['keywords'].replace('games', 'seniors')
         self.assertTrue(any('repeats' in e for e in module.validate(self.data, self.status)))
 
     def test_screenshot_count_and_order(self):

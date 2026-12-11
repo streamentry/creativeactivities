@@ -1,4 +1,8 @@
-# Store screenshots: 1.11.0 (build 18)
+# Store screenshots: 1.12.0 (build 19)
+
+**1.12.0 (2026-12-11):** craft frames first, larger headlines and no brand pill; frame 1 puts a Codex-generated scene of an older and a younger hand making a card (`art/hero-scene.png`, from `art/feature-scene.png`; `art/hero-hands.png` behind the text) under the headline, with a smaller device on the left. New iPhone captures in `raw/iphone/` (same app UI as 1.11.0, simulator `CA Preview iPhone 17 Pro Max`, iOS 26.5); iPad and Android frames reuse the 2026-12-04 captures in `originals/`. The feature graphic uses `art/feature-scene.png` and the app's own type. `preview/iphone-6.9.mp4` is a 26-second App Preview (886 by 1920, 30 fps, silent stereo track) cut from a `simctl io recordVideo` recording of the same capture run: the splash with the new icon, Find an activity, the greeting card, matching, family-photo matching and looking together. Nothing in it is drawn or edited. Prompts are in `PROMPTS.md`.
+
+## 1.11.0 (build 18)
 
 Eight frames per device: iPhone JPEGs at 1320 by 2868 pixels, iPad JPEGs at 2064 by 2752 pixels, and Google Play phone JPEGs at 1440 by 2560 pixels (9:16). The native PNG captures are kept in `originals/`. `manifest.json` records SHA-256 hashes, the source commit and the capture environment. These marketing files are not declared in the app bundle.
 

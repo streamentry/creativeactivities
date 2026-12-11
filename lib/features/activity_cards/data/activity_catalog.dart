@@ -1,6 +1,8 @@
 import 'dart:convert';
+import 'dart:ui' show Locale;
 
 import 'package:creative_activities/features/activity_cards/data/activity_card.dart';
+import 'package:creative_activities/features/activity_cards/data/card_translations.dart';
 import 'package:creative_activities/features/finder/data/finder_card.dart';
 import 'package:flutter/services.dart';
 
@@ -53,20 +55,46 @@ final class CatalogUnavailable extends ActivityCatalogResult {
 
 Future<String> _readBundled() => rootBundle.loadString(activityCardsAssetPath);
 
-/// Reads the bundled cards. [read] is replaceable in tests.
+Future<String> _readBundledTranslation(String stem) =>
+    rootBundle.loadString('$cardTranslationsFolder/$stem.json');
+
+/// Reads the bundled cards. [read] and [readTranslation] are replaceable in
+/// tests.
 class ActivityCatalogStore {
-  const new({this.read = _readBundled});
+  const new({
+    this.read = _readBundled,
+    this.readTranslation = _readBundledTranslation,
+  });
 
   final Future<String> Function() read;
 
-  Future<ActivityCatalogResult> load() async {
+  /// Reads the translation file for a stem such as `de` or `zh_Hans`.
+  final Future<String> Function(String stem) readTranslation;
+
+  /// Loads the cards, with their words in [locale]'s language where a
+  /// translation is bundled. A missing or unreadable translation keeps the
+  /// English text; it never hides the cards.
+  Future<ActivityCatalogResult> load({Locale? locale}) async {
     final String text;
     try {
       text = await read();
     } on Exception {
       return const CatalogUnavailable('the card file could not be read');
     }
-    return parseActivityCatalog(text);
+    final result = parseActivityCatalog(text);
+    if (result is! CatalogLoaded || locale == null) return result;
+    final stem = cardTranslationStem(
+      languageCode: locale.languageCode,
+      scriptCode: locale.scriptCode,
+      countryCode: locale.countryCode,
+    );
+    if (stem == null) return result;
+    try {
+      final source = await readTranslation(stem);
+      return CatalogLoaded(applyCardTranslation(result.catalog, source));
+    } on Exception {
+      return result;
+    }
   }
 }
 
