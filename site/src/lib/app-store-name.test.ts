@@ -4,8 +4,8 @@ import { APP, STORE_NAME, mobileApplication } from './app';
 import en from '../i18n/ui/en.json';
 
 /**
- * Naming direction (maintainer decision 2026-12-04): the store listing is
- * "Art Projects & Activities" and the website tagline is "Make something
+ * Naming direction (maintainer request 2026-12-11): the store listing is
+ * "Art & Crafts for Seniors" and the website tagline is "Make something
  * together". The website must name the app the way the canonical store
  * metadata does, so the two cannot drift apart.
  */
