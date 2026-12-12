@@ -31,17 +31,16 @@ A story appearing here is not proof of full device verification. Import errors r
 
 ## Boundaries and expansion
 
-The store name is **Art Projects & Activities** (maintainer decision 2026-12-04).
-The subtitle is **Easy Crafts for Seniors** from 1.11.0: the maintainer decided
-on 2026-12-04 that the 56 activity cards the app already bundles (APP-001) are
-the offline craft guides, in place of a separate six-card short form. A shorter
-three-to-five-step version with an easier option remains a possible later slice.
-Offer photo matching and viewing alongside the projects. See the
-[naming decision and search evidence](../strategy/us-aso.md#approved-name-and-product-direction-2026-12-04).
+For 1.12.0, the App Store and Google Play name is **Art & Crafts for
+Seniors**. The App Store subtitle is **Dementia Activities Together**
+(maintainer request, 2026-12-11). The app includes 56 activity cards offline
+alongside picture matching and photo viewing. The
+[conversion plan](../strategy/conversion-2026-12.md) records the reason for the
+store change and the planned way to measure it.
 
 No AI processing, custom backend, account service, cloud sync, album watcher, remote family roles, clinical monitoring, diagnosis, cognitive scoring or therapeutic promises. No automatic difficulty escalation or forced naming of relatives.
 
-Current release scope remains one bounded collection, matching/viewing and included content. Persistent comfort, safe resume, descriptions and favorites are proposed next improvements. New puzzle/sorting modes are separately validated experiments. Multiple albums, file sharing, reminders and payments require explicit approval; specifying them does not implement or approve them. Voice recording remains deferred.
+Current release includes one bounded photo collection with matching and viewing, eight bundled picture packs, and 56 offline activity cards. Persistent comfort, safe resume, descriptions and favorites are proposed next improvements. New puzzle/sorting modes are separately validated experiments. Multiple albums, file sharing, reminders and payments require explicit approval; specifying them does not implement or approve them. Voice recording remains deferred.
 
 The new native-mobile flow is English-first. Legacy translations do not establish complete localization. Descriptive photo accessibility and support for every assistive-technology configuration must not be claimed before implemented and tested.
 

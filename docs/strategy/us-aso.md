@@ -8,20 +8,19 @@ The goal is 10,000 cumulative first-time installs worldwide over 12 months (wide
 
 Positioning: **a simple shared activity, not a memory test**. Product constraints: no new backend, no account, bounded local photos, English-first, no clinical promises.
 
-## Current metadata draft
+## Current metadata (1.12.0)
 
-- Name: `Art Projects & Activities` (25 characters; chosen 2026-12-04, was `Creative Activities Together`).
-- Subtitle: `Easy Crafts for Seniors` (23 characters, from 1.11.0; was `Simple Crafts & Photo Games`).
+- Store name (US App Store and Google Play): `Art & Crafts for Seniors` (24 characters).
+- App Store subtitle: `Dementia Activities Together` (28 characters).
 - Device label: `Creative Activities`.
-- Former listing (as Golden Moments, before the 2026-11-13 rename): `Dementia Games: Golden Moments` / `Alzheimer's Photo Activities`.
-- First screenshot: `Simple Dementia Activities` / `Gentle photo games to enjoy together.`
-- Canonical source and all copy: `metadata/app-store.en-US.json`.
+- First screenshot: `Easy Crafts for Seniors` / `56 simple projects to make together.`
+- Submitted build: `1.12.0+19`; see [the release record](../release/app-store-1.12.0-build19.md) for store readbacks.
+- Canonical US metadata: `metadata/app-store.en-US.json`.
 
-The name says what the product is (creative activities done together), and the subtitle adds what you actually do rather than repeating the name. Neither guarantees extra ranking weight.
+The maintainer chose this name and subtitle for the 1.12.0 store conversion. The conversion plan records the diagnosis: the earlier broad art title and a matching-game first screenshot did not clearly communicate the craft guides. The new title, subtitle, icon and first screenshots present the same audience and use. The conversion result is unmeasured; see [the conversion plan](conversion-2026-12.md).
 
-**Resolved (2026-12-04):** 1.11.0 bundles 56 activity cards (crafts, drawing and painting, music, nature) under Find an activity, so the craft subtitle and the `drawing` keyword describe the app. The note below is kept as the record.
+**Resolved (2026-12-04):** 1.11.0 bundled 56 activity cards (crafts, drawing and painting, music, nature) under Find an activity. They are the offline craft guides.
 
-**Open decision (2026-11-14, superseded):** the 1.10.0 app has picture matching, shared photo viewing and on-screen daily moments, but no craft, drawing or collage feature; the craft activity cards are on the website. App Store guideline 2.3.7 asks that metadata describe the app. The keywords therefore drop `art,drawing,collage` for `matching,pictures`. The subtitle still says "Simple Crafts": before submission, either change it (for example `Photo Games & Activity Ideas`, 28 characters) or ship activity cards in the app. The home-screen label is Creative Activities; changing store copy does not justify changing bundle identifiers.
 
 ## Keyword priorities
 
@@ -53,14 +52,15 @@ The large head term does not establish that people want a recreational app: the 
 
 This file does not decide the app name. Any app-name change must describe the shipped mobile experience and preserve the no-therapy-claims boundary. Validate Apple-specific demand separately in Apple Ads or App Store Connect before treating a search-led title as a ranking opportunity.
 
-### Approved name and product direction (2026-12-04)
+### Historical keyword-led name decision (2026-12-04, superseded by 1.12.0)
 
 The maintainer chose **Art Projects & Activities** (25 characters) as the App
 Store name, effective in the canonical metadata from 2026-12-04, and
 **Easy Crafts for Seniors** (23 characters) as the subtitle once the app ships
 offline craft guides. The maintainer decided on 2026-12-04 that the 56 activity
 cards bundled since APP-001 are those guides, so 1.11.0 carries the subtitle. Keep **Make something together**
-as the website tagline. Current metadata draft above is the canonical copy.
+as the website tagline. This was the canonical copy for 1.11.0. The current
+1.12.0 metadata is recorded above.
 
 What applies where (2026-12-04):
 
@@ -90,7 +90,7 @@ What applies where (2026-12-04):
   dropped. The description gained an "Easy crafts and activities" section in
   English; the translated descriptions still describe only matching and photos.
 
-The title leads with the intact phrase “art projects.” The word “activities”
+For the 2026-12-04 title, the name led with the intact phrase “art projects.” The word “activities”
 also describes the photo and other shared activities the app offers. Compared
 with “Art Projects Together,” the chosen title gives more space to describing
 the content, at the cost of sounding more generic. Search volume for the full
@@ -111,7 +111,7 @@ The primary naming input is [the v2 keyword export](art-therapy-keywords-v2.csv)
 
 The broader “art projects” estimate is about 3.4 times “art activities.” Both senior variants share identical monthly series, so use 1,900 as evidence for one possible cluster. Likewise, “art projects for adults,” “craft projects for adults,” and “crafts for adults” share the same 9,900 average and monthly series. The full proposed name, “dementia activities,” and “dementia games” do not appear in v2. Google Ads competition measures advertiser competition. Organic ranking difficulty and App Store demand require separate evidence.
 
-Start with six existing website activity cards adapted for offline use. Give each card a short materials list, three to five steps and one easier option. Keep family photo matching and viewing available when making something is a poor fit for the moment. For web search, build on the existing arts and crafts for seniors and dementia activities hubs. For the App Store, compare US Apple Ads popularity and inspect the first ten organic results for “art projects,” “art activities,” “art projects for seniors,” “crafts for seniors,” and “dementia activities.” Use that evidence to refine the subtitle, keywords and screenshots.
+The app now bundles 56 activity cards offline alongside picture matching and photo viewing. For web search, build on the existing arts and crafts for seniors and dementia activities hubs. For App Store discovery, inspect US Apple Ads popularity and relevant top results for “art projects,” “art activities,” “art projects for seniors,” “crafts for seniors,” and “dementia activities.” The Google export is web-search evidence, not Apple search popularity. The 1.12.0 conversion plan calls for comparing four full weeks of App Store conversion before and after release, then using the evidence to guide screenshot and listing updates.
 
 Within seven days, show a title, subtitle and first screenshot mockup to five family caregivers, then give them one real activity card to try. Proceed if at least four understand the promise unaided, at least three start an activity within 48 hours, and nobody expects therapy. These are pilot thresholds for deciding whether to invest in the app flow. If the pilot misses them, revise the title, first activity or setup before changing store metadata.
 

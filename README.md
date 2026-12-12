@@ -4,12 +4,13 @@
 
 Renamed from **Golden Moments** (2026-11-13). The app now ships as new store records, iOS `com.mindfulness.creativeactivities` and Android `com.mindfulness.creative_activities` ([1.10.0 record](docs/release/new-apps-1.10.0-build14.md)); the former Golden Moments listings stay unchanged. The Dart package name `golden_moments`, the signing keys and the stored-data formats are unchanged on purpose.
 
-**US App Store name:** `Art Projects & Activities` (chosen 2026-12-04; was `Creative Activities Together`)  
-**Subtitle:** `Easy Crafts for Seniors` (from 1.11.0; was `Simple Crafts & Photo Games`)  
+**US App Store name:** `Art & Crafts for Seniors` (from 1.12.0; 24 characters)  
+**App Store subtitle:** `Dementia Activities Together` (from 1.12.0; 28 characters)  
+**Google Play name:** `Art & Crafts for Seniors` (from 1.12.0)  
 **On-device name:** `Creative Activities`  
-**Candidate version:** `1.11.0+17` (1.10.0 is live on the App Store and Google Play, read back 2026-12-04; submission needs maintainer approval).
+**Submitted build:** `1.12.0+19` (see [release record](docs/release/app-store-1.12.0-build19.md) for store readbacks).
 
-**Craft release:** 1.11.0 ships the 56 bundled activity cards as the offline craft guides, so the subtitle is now **Easy Crafts for Seniors**. See the [naming decision](docs/strategy/us-aso.md#approved-name-and-product-direction-2026-12-04).
+**1.12.0 conversion:** the name, subtitle, icon and first screenshots now lead with crafts for older adults while retaining gentle picture and family-photo activities. The [conversion plan](docs/strategy/conversion-2026-12.md) records the reasoning and measurement window.
 
 ## Start here
 
