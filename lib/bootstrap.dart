@@ -8,6 +8,8 @@ import 'package:creative_activities/data/services/sound_service.dart';
 import 'package:creative_activities/features/gentle_activities/data/bedside_setting.dart';
 import 'package:creative_activities/features/gentle_activities/data/gentle_preferences.dart';
 import 'package:creative_activities/features/gentle_activities/data/high_contrast_setting.dart';
+import 'package:creative_activities/features/telemetry/app_telemetry.dart';
+import 'package:creative_activities/features/telemetry/presentation/telemetry_lifecycle.dart';
 import 'package:creative_activities/l10n/app_language.dart';
 import 'package:creative_activities/l10n/l10n.dart';
 import 'package:flutter/widgets.dart';
@@ -61,6 +63,10 @@ Future<void> bootstrap(FutureOr<Widget> Function() builder) async {
   // bedside theme. A preference that cannot be read means the defaults.
   final savedComfort = await const GentlePreferencesStore().load();
 
+  // Optional usage counts: nothing happens unless this build was given an
+  // endpoint and key and the person has opted in. Never blocks the first frame.
+  final telemetry = await AppTelemetry.create();
+
   runApp(
     MultiProvider(
       providers: [
@@ -75,8 +81,9 @@ Future<void> bootstrap(FutureOr<Widget> Function() builder) async {
         ChangeNotifierProvider(
           create: (_) => BedsideSetting(initial: savedComfort.bedside),
         ),
+        ChangeNotifierProvider.value(value: telemetry),
       ],
-      child: await builder(),
+      child: TelemetryLifecycle(telemetry: telemetry, child: await builder()),
     ),
   );
 }

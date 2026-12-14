@@ -67,6 +67,7 @@ Source: `lib/`. All of this stays on the device, in the app's own storage. The a
 | `review_finished_games`, `review_play_days`, `review_last_play_day`, `review_finished_since_home`, `review_last_asked_ms` | `shared/rating/review_request.dart` | Counts used to decide when to ask for a store review; no identifier is sent |
 | `share_completed_games`, `share_has_shared`, `share_declines`, `share_last_asked_ms` | `shared/sharing/share_invitation.dart` | Counts used to decide when to offer sharing |
 | `Music_Key`, `Sound_Key` | `data/models/sound_setting.dart` | Music and sound on or off |
+| `gm.telemetry.consent.v1` | `features/telemetry/data/telemetry_consent_store.dart` | Whether the reader chose to share anonymous usage counts. Absent means no. Nothing is stored or sent unless it is `true` and the build has an endpoint and key; see [telemetry](../telemetry.md). While on, the client also keeps `telemetry:v1:` keys (a random install id and a short queue of unsent counts), removed when the reader turns it off |
 
 ### 2b. Files on the device
 
