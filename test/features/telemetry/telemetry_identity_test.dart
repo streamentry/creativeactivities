@@ -6,36 +6,32 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:runlumi_telemetry/runlumi_telemetry.dart';
 
 void main() {
-  group('application ids', () {
-    test('the Android id matches applicationId in build.gradle', () {
+  group('application id', () {
+    test('matches applicationId in build.gradle, lowercase', () {
       final gradle = File('android/app/build.gradle').readAsStringSync();
       final match = RegExp('applicationId "([^"]+)"').firstMatch(gradle);
       expect(match, isNotNull);
-      expect(androidAppId, match!.group(1)!.toLowerCase());
+      expect(telemetryAppId, match!.group(1)!.toLowerCase());
     });
 
-    test('the iOS id matches the Runner bundle identifier', () {
+    test('satisfies the service pattern', () {
+      expect(telemetryAppId, matches(RegExp(r'^[a-z0-9][a-z0-9._-]{0,127}$')));
+    });
+
+    test('is one id for both stores, so the service counts one app', () {
       final project = File('ios/Runner.xcodeproj/project.pbxproj')
           .readAsStringSync();
-      final ids = RegExp('PRODUCT_BUNDLE_IDENTIFIER = ([^;]+);')
+      final iosIds = RegExp('PRODUCT_BUNDLE_IDENTIFIER = ([^;]+);')
           .allMatches(project)
-          .map((m) => m.group(1)!)
+          .map((m) => m.group(1)!.toLowerCase())
           .toSet();
-      expect(ids, contains(iosAppId));
-    });
-
-    test('both ids satisfy the service pattern', () {
-      final pattern = RegExp(r'^[a-z0-9][a-z0-9._-]{0,127}$');
-      expect(androidAppId, matches(pattern));
-      expect(iosAppId, matches(pattern));
-      expect(telemetryAppId(TelemetryPlatform.android), androidAppId);
-      expect(telemetryAppId(TelemetryPlatform.ios), iosAppId);
-    });
-
-    test('other platforms have no id', () {
+      // The iOS bundle id is the same name without the underscore. If the
+      // bundle id ever changes, decide on purpose whether to keep one app id.
       expect(
-        () => telemetryAppId(TelemetryPlatform.linux),
-        throwsArgumentError,
+        iosIds.any(
+          (id) => id.replaceAll('_', '') == telemetryAppId.replaceAll('_', ''),
+        ),
+        isTrue,
       );
     });
   });

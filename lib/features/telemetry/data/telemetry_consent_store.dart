@@ -1,18 +1,24 @@
 import 'package:shared_preferences/shared_preferences.dart';
 
-/// The person's own yes or no to anonymous usage counts, kept on this phone.
+/// The person's own yes or no to anonymous usage statistics, kept on this
+/// phone.
 ///
-/// The answer is no until they choose yes. Anything unreadable, missing or not
-/// a plain true counts as no.
+/// Usage statistics are on by default (owner decision, 2026-12-19, see
+/// docs/specs/telemetry.md). So a missing answer means yes: the person has not
+/// turned it off. Only a stored `false` means no. Anything unreadable or not a
+/// plain bool also counts as no, so a damaged setting never turns it back on.
 class TelemetryConsentStore {
   const new();
 
   static const String key = 'gm.telemetry.consent.v1';
 
+  /// Whether usage statistics may run: true until the person turns them off.
   Future<bool> load() async {
     try {
       final prefs = await SharedPreferences.getInstance();
-      return prefs.getBool(key) ?? false;
+      final stored = prefs.get(key);
+      if (stored == null) return true;
+      return stored == true;
     } on Object {
       return false;
     }

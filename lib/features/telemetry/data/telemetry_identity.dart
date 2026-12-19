@@ -1,12 +1,15 @@
 import 'package:flutter/foundation.dart';
 import 'package:runlumi_telemetry/runlumi_telemetry.dart';
 
-/// The Android `applicationId` in android/app/build.gradle, lowercase. The
-/// flavor suffix is left out on purpose: staging is its own environment.
-const String androidAppId = 'com.mindfulness.creative_activities';
-
-/// The iOS bundle identifier of the Runner target, lowercase.
-const String iosAppId = 'com.mindfulness.creativeactivities';
+/// The one application id both phone apps report under, so the service shows
+/// one app with `android` and `ios` as its platform split instead of two apps
+/// that cannot be added together. It is the Android `applicationId` in
+/// android/app/build.gradle, lowercase (the iOS bundle id,
+/// `com.mindfulness.creativeactivities`, differs only by one underscore). The
+/// flavor suffix is left out on purpose: staging is its own environment. The
+/// service creates at most 100 new app and environment pairs a day and 1000 in
+/// all, so this id costs one pair per environment actually used.
+const String telemetryAppId = 'com.mindfulness.creative_activities';
 
 /// The platform telemetry runs on, or null where it never runs.
 ///
@@ -23,13 +26,6 @@ TelemetryPlatform? telemetryPlatform(
     _ => null,
   };
 }
-
-/// The stable application id for [platform], matching its store identity.
-String telemetryAppId(TelemetryPlatform platform) => switch (platform) {
-  TelemetryPlatform.android => androidAppId,
-  TelemetryPlatform.ios => iosAppId,
-  _ => throw ArgumentError.value(platform, 'platform', 'not supported'),
-};
 
 /// Maps the build to a service environment so test builds never mix into
 /// production counts. [flavor] is Flutter's `appFlavor` (`--flavor`).

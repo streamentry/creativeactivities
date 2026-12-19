@@ -11,18 +11,21 @@ import 'package:flutter/services.dart' show appFlavor;
 import 'package:runlumi_telemetry/runlumi_telemetry.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
-/// Optional, opt-in usage counts, shared by the whole app.
+/// Anonymous usage statistics, shared by the whole app. On by default, with a
+/// switch that turns them off (owner decision 2026-12-19).
 ///
-/// What this sends, once the person has said yes: that the app was opened, how
-/// long a visit lasted in seconds, and that a new UTC day began during a visit,
-/// each with a random install id, the app version, the platform and the
-/// language. It sends nothing about activities, pictures, photos, notes,
-/// names, scores or anything the person typed or chose, and this class offers
-/// no way to add such a thing: it has no event method of its own.
+/// What this sends unless the person has turned it off: that the app was
+/// opened, how long a visit lasted in seconds, and that a new UTC day began
+/// during a visit, each with a random install id, the app version, the
+/// platform and the language. It sends nothing about activities, pictures,
+/// photos, notes, names, scores or anything the person typed or chose, and
+/// this class offers no way to add such a thing: it has no event method of its
+/// own.
 ///
 /// It is silent unless the build was given `TELEMETRY_ENDPOINT` and
-/// `TELEMETRY_KEY`, the platform is iOS or Android, and the person opted in.
-/// Without all three there is no client, no stored data and no network.
+/// `TELEMETRY_KEY` and the platform is iOS or Android, and silent again as soon
+/// as the person turns it off. Without the build values or on another platform
+/// there is no client, no stored data and no network, and no switch is shown.
 class AppTelemetry extends ChangeNotifier {
   new _(this._client, this._store);
 
@@ -60,7 +63,7 @@ class AppTelemetry extends ChangeNotifier {
           endpoint: config.endpoint,
           key: config.key,
           kid: config.kid,
-          app: telemetryAppId(telemetryOn),
+          app: telemetryAppId,
           platform: telemetryOn,
           environment: telemetryEnvironment(
             flavor: flavor ?? appFlavor,
@@ -89,17 +92,21 @@ class AppTelemetry extends ChangeNotifier {
   bool _foreground = false;
   int _change = 0;
 
-  /// True when this build can send usage counts at all, so a setting is worth
-  /// showing. False in every build that was not given an endpoint and key.
+  /// True when this build can send usage statistics at all, so a setting is
+  /// worth showing. False in every build that was not given an endpoint and
+  /// key, and on every platform except iOS and Android.
   bool get isAvailable => _client != null;
 
-  /// True only while the person has opted in.
+  /// True while usage statistics are running: on by default, off once the
+  /// person has turned them off.
   bool get isEnabled => _client?.isEnabled ?? false;
 
   /// Saves and applies the person's choice. Turning it off takes effect at
-  /// once: anything not yet sent is dropped and the install id is forgotten.
-  /// Turning it on needs the choice saved first, so a failed save leaves it
-  /// off. Returns whether the choice now stands.
+  /// once, before the answer is written: anything not yet sent is dropped, the
+  /// install id is forgotten, and the answer is saved so it stays off after a
+  /// restart (a failed write is tried once more). Turning it on needs the
+  /// choice saved first, so a failed save leaves it off. Returns whether the
+  /// choice now stands and was saved.
   Future<bool> setConsent({required bool consent}) async {
     final client = _client;
     if (client == null) return false;
@@ -107,8 +114,9 @@ class AppTelemetry extends ChangeNotifier {
     if (!consent) {
       client.setEnabled(false);
       notifyListeners();
-      await _store.save(consent: false);
-      return true;
+      // Off must stay off after a restart, so a failed write gets one retry.
+      return await _store.save(consent: false) ||
+          await _store.save(consent: false);
     }
     if (client.isEnabled) return true;
     final saved = await _store.save(consent: true);

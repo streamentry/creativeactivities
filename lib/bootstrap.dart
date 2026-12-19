@@ -63,8 +63,9 @@ Future<void> bootstrap(FutureOr<Widget> Function() builder) async {
   // bedside theme. A preference that cannot be read means the defaults.
   final savedComfort = await const GentlePreferencesStore().load();
 
-  // Optional usage counts: nothing happens unless this build was given an
-  // endpoint and key and the person has opted in. Never blocks the first frame.
+  // Anonymous usage statistics: on by default, off once the person turns them
+  // off. Nothing happens unless this build was given an endpoint and key, and
+  // never on the web or desktop. Never waits on the network.
   final telemetry = await AppTelemetry.create();
 
   runApp(

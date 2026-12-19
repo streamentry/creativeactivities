@@ -61,7 +61,7 @@ class IdleTimer implements Timer {
 }
 
 class FixedConsentStore implements TelemetryConsentStore {
-  new({this.saves = true, this.initial = false});
+  new({this.saves = true, this.initial = true});
 
   final bool saves;
   final bool initial;

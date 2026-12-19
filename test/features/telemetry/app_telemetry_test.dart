@@ -1,6 +1,7 @@
 import 'package:creative_activities/features/telemetry/app_telemetry.dart';
 import 'package:creative_activities/features/telemetry/data/telemetry_config.dart';
 import 'package:creative_activities/features/telemetry/data/telemetry_consent_store.dart';
+import 'package:creative_activities/features/telemetry/data/telemetry_identity.dart';
 import 'package:flutter/foundation.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:shared_preferences/shared_preferences.dart';
@@ -75,34 +76,20 @@ void main() {
     });
   });
 
-  group('a configured build without consent', () {
-    test('is available but sends and stores nothing', () async {
+  group('a configured build, with no choice made', () {
+    test('starts on at the first launch, with no prompt', () async {
       final built = await buildTelemetry();
       expect(built.telemetry.isAvailable, isTrue);
-      expect(built.telemetry.isEnabled, isFalse);
-      built.telemetry
-        ..onForeground()
-        ..onHeartbeat()
-        ..onBackground()
-        ..onForeground();
+      expect(built.telemetry.isEnabled, isTrue);
+      built.telemetry.onForeground();
       await settle();
-      expect(built.transport.batches, isEmpty);
-      final keys = await _storedKeys();
-      expect(keys.where((k) => k.contains('queue')), isEmpty);
-      expect(keys.where((k) => k.contains('install')), isEmpty);
-      expect(keys.contains(TelemetryConsentStore.key), isFalse);
+      expect(built.transport.names, ['first_open', 'session_start']);
     });
-  });
 
-  group('after the person opts in', () {
     test('a visit is counted with only the lifecycle facts', () async {
       final built = await buildTelemetry();
       built.telemetry.onForeground();
-      expect(await built.telemetry.setConsent(consent: true), isTrue);
-      expect(built.telemetry.isEnabled, isTrue);
       await settle();
-      expect(built.transport.names, ['first_open', 'session_start']);
-
       built.clock.now = built.clock.now.add(const Duration(seconds: 95));
       built.telemetry.onBackground();
       await settle();
@@ -113,7 +100,6 @@ void main() {
     test('the batch identifies the app, platform and build only', () async {
       final built = await buildTelemetry();
       built.telemetry.onForeground();
-      await built.telemetry.setConsent(consent: true);
       await settle();
       final batch = built.transport.batches.single;
       expect(
@@ -135,10 +121,20 @@ void main() {
       });
     });
 
+    test('both phone platforms report under one app id', () async {
+      final android = await buildTelemetry();
+      final ios = await buildTelemetry(platform: TargetPlatform.iOS);
+      android.telemetry.onForeground();
+      ios.telemetry.onForeground();
+      await settle();
+      expect(android.transport.batches.single['app'], telemetryAppId);
+      expect(ios.transport.batches.single['app'], telemetryAppId);
+      expect(ios.transport.batches.single['platform'], 'ios');
+    });
+
     test('nothing but the allowlist can be in any event', () async {
       final built = await buildTelemetry();
       built.telemetry.onForeground();
-      await built.telemetry.setConsent(consent: true);
       for (var i = 0; i < 3; i++) {
         built.clock.now = built.clock.now.add(const Duration(minutes: 30));
         built.telemetry
@@ -167,7 +163,6 @@ void main() {
         now: DateTime.utc(2026, 12, 14, 23, 59),
       );
       built.telemetry.onForeground();
-      await built.telemetry.setConsent(consent: true);
       await settle();
       built.clock.now = DateTime.utc(2026, 12, 15, 0, 1);
       built.telemetry
@@ -182,35 +177,46 @@ void main() {
     });
 
     test(
-      'opting in while the app is behind waits for the next visit',
+      'the default survives a restart without a second first_open',
       () async {
-        final built = await buildTelemetry();
-        await built.telemetry.setConsent(consent: true);
+        final first = await buildTelemetry();
+        first.telemetry.onForeground();
         await settle();
-        expect(built.transport.batches, isEmpty);
-        built.telemetry.onForeground();
+        first.telemetry.onBackground();
         await settle();
-        expect(built.transport.names, ['first_open', 'session_start']);
+
+        final second = await buildTelemetry();
+        expect(second.telemetry.isEnabled, isTrue);
+        second.telemetry.onForeground();
+        await settle();
+        expect(second.transport.names, ['session_start']);
       },
     );
 
-    test('the choice survives a restart without a second first_open', () async {
-      final first = await buildTelemetry();
-      first.telemetry.onForeground();
-      await first.telemetry.setConsent(consent: true);
+    test('an answer that cannot be read keeps it off', () async {
+      final store = FixedConsentStore(initial: false);
+      final built = await buildTelemetry(store: store);
+      built.telemetry.onForeground();
       await settle();
-      first.telemetry.onBackground();
-      await settle();
+      expect(built.telemetry.isEnabled, isFalse);
+      expect(built.transport.batches, isEmpty);
+    });
+  });
 
-      final second = await buildTelemetry();
-      expect(second.telemetry.isEnabled, isTrue);
-      second.telemetry.onForeground();
+  group('turning it back on after it was off', () {
+    test('waits for the next visit when the app is behind', () async {
+      final built = await buildTelemetry();
+      await built.telemetry.setConsent(consent: false);
+      expect(await built.telemetry.setConsent(consent: true), isTrue);
       await settle();
-      expect(second.transport.names, ['session_start']);
+      expect(built.transport.batches, isEmpty);
+      built.telemetry.onForeground();
+      await settle();
+      expect(built.transport.names, ['first_open', 'session_start']);
     });
 
-    test('a choice that cannot be saved leaves telemetry off', () async {
-      final store = FixedConsentStore(saves: false);
+    test('a choice that cannot be saved leaves it off', () async {
+      final store = FixedConsentStore(saves: false, initial: false);
       final built = await buildTelemetry(store: store);
       built.telemetry.onForeground();
       expect(await built.telemetry.setConsent(consent: true), isFalse);
@@ -226,7 +232,6 @@ void main() {
       () async {
         final built = await buildTelemetry();
         built.telemetry.onForeground();
-        await built.telemetry.setConsent(consent: true);
         await settle();
         final sentBefore = built.transport.batches.length;
         built.telemetry.onHeartbeat();
@@ -250,7 +255,6 @@ void main() {
 
     test('stays off after a restart', () async {
       final first = await buildTelemetry();
-      await first.telemetry.setConsent(consent: true);
       await first.telemetry.setConsent(consent: false);
       final second = await buildTelemetry();
       expect(second.telemetry.isEnabled, isFalse);
@@ -260,20 +264,37 @@ void main() {
     });
 
     test('is honoured even if the answer cannot be saved', () async {
-      final store = FixedConsentStore(saves: false, initial: true);
+      final store = FixedConsentStore(saves: false);
       final built = await buildTelemetry(store: store);
       expect(built.telemetry.isEnabled, isTrue);
-      await built.telemetry.setConsent(consent: false);
+      expect(await built.telemetry.setConsent(consent: false), isFalse);
       expect(built.telemetry.isEnabled, isFalse);
+      expect(store.saved, [false, false], reason: 'one retry');
       built.telemetry.onForeground();
       await settle();
       expect(built.transport.batches, isEmpty);
     });
 
+    test(
+      'stays off after a restart even if the answer was never saved',
+      () async {
+        final first = await buildTelemetry(
+          store: FixedConsentStore(saves: false),
+        );
+        await first.telemetry.setConsent(consent: false);
+        // The client keeps its own off marker, so a default-on restart with no
+        // saved answer still starts off.
+        final second = await buildTelemetry();
+        expect(second.telemetry.isEnabled, isFalse);
+        second.telemetry.onForeground();
+        await settle();
+        expect(second.transport.batches, isEmpty);
+      },
+    );
+
     test('a later yes starts over with a new install id', () async {
       final built = await buildTelemetry();
       built.telemetry.onForeground();
-      await built.telemetry.setConsent(consent: true);
       await settle();
       final firstInstall = built.transport.events.first['install_id'] as String;
       await built.telemetry.setConsent(consent: false);
@@ -288,8 +309,8 @@ void main() {
     final built = await buildTelemetry();
     var heard = 0;
     built.telemetry.addListener(() => heard++);
-    await built.telemetry.setConsent(consent: true);
     await built.telemetry.setConsent(consent: false);
+    await built.telemetry.setConsent(consent: true);
     expect(heard, 2);
   });
 }
