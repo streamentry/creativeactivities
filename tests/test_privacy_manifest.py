@@ -10,16 +10,38 @@ PROJECT = ROOT / 'ios/Runner.xcodeproj/project.pbxproj'
 
 class PrivacyManifestTests(unittest.TestCase):
     """The app's own privacy manifest matches what the app does: no tracking,
-    no collected data (the App Store label is "Data Not Collected"), and a
+    exactly the two kinds of data the anonymous usage statistics send (the App
+    Store label is "Data Not Linked to You": Usage Data and Identifiers), and a
     stated reason for each required-reason API its own code relies on."""
 
     def setUp(self):
         self.manifest = plistlib.loads(MANIFEST.read_bytes())
 
-    def test_no_tracking_and_no_collected_data(self):
+    def test_no_tracking(self):
         self.assertIs(self.manifest['NSPrivacyTracking'], False)
         self.assertEqual(self.manifest['NSPrivacyTrackingDomains'], [])
-        self.assertEqual(self.manifest['NSPrivacyCollectedDataTypes'], [])
+
+    def test_collects_only_what_the_usage_statistics_send(self):
+        # Product Interaction: app opens and how long a visit lasted. Device
+        # ID: the random install id. Neither is linked to the person, neither
+        # is used for tracking, and the only purpose is analytics. Photos,
+        # notes, names, contact details and location are never collected, so
+        # no other type may appear without a new decision (docs/specs/telemetry.md).
+        collected = {
+            entry['NSPrivacyCollectedDataType']: entry
+            for entry in self.manifest['NSPrivacyCollectedDataTypes']
+        }
+        self.assertEqual(set(collected), {
+            'NSPrivacyCollectedDataTypeProductInteraction',
+            'NSPrivacyCollectedDataTypeDeviceID',
+        })
+        for name, entry in collected.items():
+            with self.subTest(type=name):
+                self.assertIs(entry['NSPrivacyCollectedDataTypeLinked'], False)
+                self.assertIs(entry['NSPrivacyCollectedDataTypeTracking'], False)
+                self.assertEqual(
+                    entry['NSPrivacyCollectedDataTypePurposes'],
+                    ['NSPrivacyCollectedDataTypePurposeAnalytics'])
 
     def test_only_app_container_reasons_are_declared(self):
         reasons = {

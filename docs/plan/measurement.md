@@ -4,8 +4,14 @@ Decided 2026-11-07 by the maintainer: the app stays free of analytics SDKs.
 Firebase stays removed (WORKBOARD › Maintainer decisions, 2026-10-18), and
 `tests/test_network_boundary.py` keeps it out. Engagement and retention are
 read from what Apple and Google already measure for every app, plus consented
-pilot diaries ([validation](../specs/senior-first/validation.md)). Nothing in
-this guide adds a permission, SDK, network request or App Privacy label change.
+pilot diaries ([validation](../specs/senior-first/validation.md)).
+
+**Update 2026-12-19:** the owner approved first-party anonymous usage
+statistics, on by default with an off switch ([telemetry](../specs/telemetry.md)).
+They add app opens, visit length and active days per random install, per app
+version, platform and language, read from the telemetry service rather than
+from a third-party SDK. This guide still describes the store figures. The
+numbers below that say "opt-in only" are Apple's and Google's own, not the app's.
 
 This is a plan and a reading guide. None of these figures has been observed yet.
 
@@ -114,12 +120,13 @@ It stores only a day key and the other activity's id when someone chooses
 "Something else" (`todays_activity.day`, `todays_activity.id` in shared
 preferences). Removing the card leaves those two keys unused and harmless.
 
-## If in-app analytics is ever reconsidered
+## If in-app analytics grows beyond the usage statistics
 
-It would need a new maintainer decision recorded in WORKBOARD, a caregiver
-consent screen with collection off by default, updates to `/app-privacy/`
-(which today says the app has no analytics), the App Privacy label
-("Product Interaction" and "Device ID" linked or not), the privacy manifest,
+The usage statistics (2026-12-19) are the only in-app analytics approved. Anything
+more (new events, activity ids, a third-party SDK) would need a new maintainer
+decision recorded in WORKBOARD, a consent design suited to caregivers, updates
+to `/app-privacy/`, the App Privacy label ("Product Interaction" and "Device ID"
+linked or not), the privacy manifest,
 `tests/test_network_boundary.py`, and a fresh App Review. Event parameters
 would be limited to activity id, completion status, duration bucket and app
 version. No names, photos, notes, diagnoses or anything inferred about health.

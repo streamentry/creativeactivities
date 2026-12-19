@@ -17,7 +17,7 @@ Start a DPIA **before design begins** (TSA-013) when a feature does any of these
 | Collects or infers health data, a diagnosis, a stage, a medication, a care level or a cognitive measure | Health data is special-category data under GDPR Article 9(1) | TSA-013 |
 | Could let a person be identified from data about a person who is ill, frail or in care | Same risk, indirectly | TSA-013, MET-037 |
 | Involves children, or anything a child can reach or use | Children need extra care, and some pages are child-reachable | TSA-021, TSA-013 |
-| Adds analytics, a tracker, a new SDK, crash reporting or any new telemetry | The project has no analytics SDK in the app by decision; any new one needs a documented privacy decision first | AGENTS.md (non-negotiable boundaries), MET-037 |
+| Adds analytics, a tracker, a new SDK, crash reporting or any new telemetry | The app has no third-party analytics SDK by decision. Its first-party anonymous usage statistics were approved on 2026-12-19 ([telemetry](../specs/telemetry.md)); any other new telemetry, event, property or SDK needs a documented privacy decision first | AGENTS.md (non-negotiable boundaries), MET-037 |
 | Imports, stores, shows or sends family photos, EXIF or other images of people | Photos are personal data and must stay on the device unless the person chooses | TSA-015, offline-photos spec |
 | Adds accounts, cloud sync, sharing between people, or any server that stores personal data | Changes where data lives | AGENTS.md, retention-and-data-requests.md |
 | Adds a third-party script, font or outside origin | Changes what leaves the device | TSA-042, data-inventory.md section 4 |

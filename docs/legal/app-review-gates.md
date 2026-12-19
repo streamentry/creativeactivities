@@ -33,6 +33,7 @@ As observed on the US listing on October 18, 2026:
 - The description makes **brain-health / keep-your-mind-sharp** claims and contains apparently testimonial-style “Betty, 72” and “Michael, 45” quotes without evidence.
 - Apple App Privacy label: **Data Not Collected**.
 - Google Play's Data safety section currently declares **No data collected** and **No data shared**; audit the signed Android build before confirming those claims.
+- **Next candidate (owner decision 2026-12-19, [telemetry](../specs/telemetry.md)):** the two lines above stop being true for a build that ships the anonymous usage statistics. Before submission set the Apple App Privacy label to **Data Not Linked to You: Usage Data (Product Interaction) and Identifiers (Device ID)**, purposes Analytics, not used for tracking. Set Google Play Data safety to **collected, not shared, encrypted in transit**: **App activity: App interactions** and **Device or other IDs**, purpose Analytics, and "users can choose whether this data is collected" because of the in-app switch, even though it is on by default. These are entered by hand in App Store Connect and Play Console; nothing in this repository changes them.
 - Both published stores still make brain-health claims and include unverified testimonial-style quotes; correct both listings before release.
 - Google Play's support email differs from the website's configured contact. Confirm ownership and monitor both mailboxes before store updates.
 - Age rating **16+**, with **Advertising** and **Unrestricted Web Access** declared.

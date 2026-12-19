@@ -221,7 +221,8 @@ This script:
    ```bash
    flutter clean
    flutter pub get
-   flutter build ios --release --no-codesign -t lib/main.dart 
+   # Use scripts/build_release.sh so the usage statistics are configured (docs/specs/telemetry.md)
+   sh scripts/build_release.sh ios --no-codesign -t lib/main.dart
    ```
 
 2. **Archive and Upload**
@@ -301,7 +302,7 @@ This script:
    - Crash reports
    - User reviews and ratings
 
-2. **In-app analytics** are not integrated (Firebase was removed); engagement is measured by consented diaries and interviews
+2. **In-app analytics:** no third-party SDK (Firebase was removed). The app sends first-party anonymous usage statistics (app opens and visit length), on by default with a switch (`docs/specs/telemetry.md`, owner decision 2026-12-19); read them from the telemetry service, with consented diaries and interviews for the rest
 
 ## Troubleshooting Common Issues
 

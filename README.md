@@ -1,6 +1,6 @@
 # Creative Activities
 
-*Make something together.* Free, practical creative activities for people caring for someone else, starting with simple picture and photo activities for older adults and their families. Flutter, local-first on iOS/Android, no account or custom photo backend. Mission and strategy: [MISSION](MISSION.md), [VISION](VISION.md); look and voice: [DESIGN](DESIGN.md).
+*Make something together.* Free, practical creative activities for people caring for someone else, starting with simple picture and photo activities for older adults and their families. Flutter, local-first on iOS/Android, no account or custom photo backend, and anonymous usage statistics (app opens and visit length only) that are on by default and can be turned off in the app ([telemetry](docs/specs/telemetry.md)). Mission and strategy: [MISSION](MISSION.md), [VISION](VISION.md); look and voice: [DESIGN](DESIGN.md).
 
 Renamed from **Golden Moments** (2026-11-13). The app now ships as new store records, iOS `com.mindfulness.creativeactivities` and Android `com.mindfulness.creative_activities` ([1.10.0 record](docs/release/new-apps-1.10.0-build14.md)); the former Golden Moments listings stay unchanged. The Dart package name `golden_moments`, the signing keys and the stored-data formats are unchanged on purpose.
 
@@ -34,7 +34,7 @@ On iOS/Android, the new home opens local activities without any backend or pack 
 
 All eight picture packs are now included with the app: 121 bundled images cover game pictures, category icons, thumbnails, and previews. The explicit mobile library action opens immediately. Browser and desktop use the same included catalog with no download tab, startup downloads, or image CDN. Family-photo storage is not a new browser capability.
 
-Firebase (analytics, crash reporting and core) was removed at the maintainer's instruction: no analytics or crash SDK is linked, and no Firebase configuration file ships. The app has no network code. A native iOS/Android build is still needed to confirm the regenerated projects link no other collection SDK (see `docs/release/network-privacy-audit.md`).
+Firebase (analytics, crash reporting and core) was removed at the maintainer's instruction: no analytics or crash SDK is linked, and no Firebase configuration file ships. The only network code is the first-party usage statistics client in `packages/runlumi_telemetry` (on by default in builds that are given an endpoint and key, with a switch in the app to turn it off; see [telemetry](docs/specs/telemetry.md)). It sends app opens and visit length, never photos, notes or choices. A native iOS/Android build is still needed to confirm the regenerated projects link no other collection SDK (see `docs/release/network-privacy-audit.md`).
 
 Code completion is not verification. See [release-status.json](docs/specs/release-status.json). Sync, photo-deck exchange, recordings, payments and medical functionality are excluded from this upgrade.
 

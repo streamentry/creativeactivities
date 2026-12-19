@@ -770,7 +770,7 @@
   "@helpReachHeading": {
     "description": "Help and privacy page: section heading for contacting support."
   },
-  "helpReachEmail": "You can email {email}. Copy the address, because the app does not open your mail. Or send a note or a problem report below. You review exactly what will be sent. Nothing is sent automatically.",
+  "helpReachEmail": "You can email {email}. Copy the address, because the app does not open your mail. Or send a note or a problem report below. You review exactly what will be sent, and nothing is sent unless you choose to send it.",
   "@helpReachEmail": {
     "description": "Help and privacy page: paragraph about contacting support. {email} is the support address and must stay unchanged.",
     "placeholders": {
@@ -874,11 +874,27 @@
   "@legalBuiltInPictures": {
     "description": "Privacy, terms and support page: second summary paragraph."
   },
+  "telemetryHeading": "Usage statistics",
+  "@telemetryHeading": {
+    "description": "Privacy pages: heading above the switch and text about anonymous usage statistics. Short."
+  },
+  "telemetryTitle": "Share anonymous usage statistics",
+  "@telemetryTitle": {
+    "description": "Privacy pages: title of the switch that turns anonymous usage statistics on or off. The switch is on by default. Plain words; keep it short."
+  },
+  "telemetryHint": "It counts when the app is opened and for how long. It never includes your photos, notes or choices.",
+  "@telemetryHint": {
+    "description": "Privacy pages: line under the usage statistics switch. Must stay accurate: only app opens and visit length are sent, never photos, notes or choices. Keep two full sentences with a clear negation in the second."
+  },
+  "telemetryExplain": "This app sends anonymous usage statistics to our own server: when the app is opened and how long it is used. They are not linked to you and are not used for tracking. They never include your photos, notes or choices. Turn this off at any time.",
+  "@telemetryExplain": {
+    "description": "Privacy pages: paragraph above the usage statistics switch. Legal meaning; keep it exact, calm and plain. 'Our own server' means the makers' own service, not a third party."
+  },
   "legalPrivacyPolicyLink": "Mobile app privacy policy",
   "@legalPrivacyPolicyLink": {
     "description": "Privacy, terms and support page: full-width button that opens the privacy policy web page."
   },
-  "legalPrivacyPolicyDescription": "What stays on your device, external services, support email and data retention.",
+  "legalPrivacyPolicyDescription": "What stays on your device, usage statistics, external services, support email and data retention.",
   "@legalPrivacyPolicyDescription": {
     "description": "Privacy, terms and support page: muted description under the privacy policy button."
   },
@@ -1572,7 +1588,7 @@
   "@todayNotesEmpty": {
     "description": "'What is hardest today?' page, for the family caregiver, not the person living with dementia. Shown when there are no notes."
   },
-  "todayNotesPrivacy": "Your notes stay on this device. Nothing is sent to us. Deleting the app deletes them.",
+  "todayNotesPrivacy": "Your notes stay on this device. They are never sent to us. Deleting the app deletes them.",
   "@todayNotesPrivacy": {
     "description": "'What is hardest today?' page, for the family caregiver, not the person living with dementia. Privacy line under the notes."
   },
@@ -2198,7 +2214,7 @@
   "@planAlreadyAdded": {
     "description": "Shown beside an activity that is already in the plan."
   },
-  "planPrivacy": "Nothing is sent anywhere. Deleting the app also removes the plan.",
+  "planPrivacy": "The plan stays on this device and is never sent anywhere. Deleting the app also removes the plan.",
   "@planPrivacy": {
     "description": "Privacy line on the personal plan page."
   },

@@ -3,6 +3,7 @@ import 'package:creative_activities/l10n/l10n.dart';
 import 'package:creative_activities/shared/rating/review_request.dart';
 import 'package:creative_activities/shared/utils/support_info.dart';
 import 'package:creative_activities/shared/widgets/gm_copyable_text.dart';
+import 'package:creative_activities/shared/widgets/telemetry_settings_section.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:share_plus/share_plus.dart';
 import 'package:url_launcher/url_launcher.dart';
@@ -44,10 +45,11 @@ Future<bool> openStorePage(String url) async {
 }
 
 /// Offline help, privacy and support (GM-031, GM-034). Everything here is
-/// local text. Nothing leaves the app unless the person reviews it and
-/// chooses a destination in the system share sheet; reaching support is
+/// local text. Nothing the person writes leaves the app unless they review it
+/// and choose a destination in the system share sheet; reaching support is
 /// separate from the optional rating link, and nothing here changes saved
-/// data.
+/// data except the usage statistics switch, which is shown only in builds that
+/// can send them.
 class HelpPrivacyPage extends StatefulWidget {
   const new({
     this.sharer = shareText,
@@ -147,6 +149,9 @@ class _HelpPrivacyPageState extends State<HelpPrivacyPage> {
                 para(l10n.helpPhotosChoose),
                 para(l10n.helpPhotosBackups),
                 para(l10n.helpPhotosLibrary),
+                const TelemetrySettingsSection(
+                  padding: EdgeInsets.only(top: gmSpaceLg),
+                ),
                 heading(l10n.helpTroubleHeading),
                 para(l10n.helpTroublePhotos),
                 para(l10n.helpTroubleGame),

@@ -3,6 +3,7 @@ import 'dart:async';
 import 'package:creative_activities/design_system.dart';
 import 'package:creative_activities/l10n/l10n.dart';
 import 'package:creative_activities/shared/widgets/gm_copyable_text.dart';
+import 'package:creative_activities/shared/widgets/telemetry_settings_section.dart';
 import 'package:flutter/services.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:url_launcher/url_launcher.dart';
@@ -15,9 +16,11 @@ const _termsUrl = '${_site}terms/';
 const _safetyUrl = '${_site}safety/';
 const _supportUrl = '${_site}support/';
 
-/// Offline-readable privacy summary and opt-in links to public legal pages.
+/// Offline-readable privacy summary, the usage statistics switch and opt-in
+/// links to public legal pages.
 ///
-/// Viewing this screen makes no network request. URLs only open after a tap.
+/// Viewing this screen makes no network request of its own. URLs only open
+/// after a tap.
 class LegalInfoPage extends StatelessWidget {
   const new({super.key});
 
@@ -105,6 +108,9 @@ class LegalInfoPage extends StatelessWidget {
                   style: theme.textTheme.bodyLarge,
                 ),
                 const SizedBox(height: gmSpaceXl),
+                // Anonymous usage statistics: on by default, off here. Draws
+                // nothing in builds that cannot send them.
+                const TelemetrySettingsSection(),
                 _link(
                   context,
                   label: l10n.legalPrivacyPolicyLink,
