@@ -6,10 +6,10 @@ import { SITE } from '../lib/site';
 <PageLayout
   title="Mobile App Privacy Policy"
   seoTitle="Creative Activities App Privacy Policy"
-  description="How the Creative Activities app on iPhone, iPad and Android handles selected family photos, local data, device backups, support email and deletion."
+  description="How the Creative Activities app on iPhone, iPad and Android handles selected family photos, local data, anonymous usage statistics, device backups, support email and deletion."
   path="/app-privacy/"
   crumb="App privacy policy"
-  updated="2026-10-25"
+  updated="2026-12-19"
   lede="Your photos are personal. Here is what the Creative Activities app does with them, what it does not do, and how to make your own choices."
 >
   <aside class="notice" aria-labelledby="app-privacy-summary">
@@ -20,7 +20,12 @@ import { SITE } from '../lib/site';
         <li>You can play the included picture activities without an account.</li>
         <li><strong>You choose which family photos to add.</strong> The app keeps working copies on your device. Creative Activities has no photo upload or sync service.</li>
         <li>Your device’s photo library and backups are separate. A backup may include the app’s copies, even after you remove them in the app.</li>
-        <li>We receive only what you choose to send us by email.</li>
+        <li>
+          <strong>The app sends anonymous usage statistics</strong> to our own server: when it is opened and for how long.
+          They are not linked to you, are not used for tracking and never include your photos, notes or choices. This is
+          on by default, and you can turn it off at any time in the app, under <strong>Privacy and information</strong>.
+        </li>
+        <li>Apart from those statistics, we receive only what you choose to send us by email.</li>
       </ul>
     </div>
   </aside>
@@ -53,6 +58,39 @@ import { SITE } from '../lib/site';
     The app does not scan your photo library, change your originals or identify people in pictures. Photos may show
     relatives or children, so consider their wishes before choosing or showing them.
   </p>
+  <h3 id="usage-statistics">Anonymous usage statistics</h3>
+  <p>
+    On iPhone, iPad and Android, the app counts how it is used and sends the counts to our own server. It is on by
+    default, so it starts the first time you open the app, and you do not have to answer a question first. You can turn
+    it off at any time: open <strong>Privacy and information</strong> (or <strong>Help and privacy</strong>) and switch
+    off <strong>Share anonymous usage statistics</strong>. The switch is large and labelled. Where an app build cannot
+    send statistics, the switch is not shown. The website version of the activities and any desktop version send none.
+  </p>
+  <p><strong>What is sent.</strong> Only these events:</p>
+  <ul>
+    <li>the app was opened for the first time since the statistics were turned on;</li>
+    <li>the app was brought to the front, and how many seconds the visit lasted when it went away;</li>
+    <li>a visit carried on past midnight (UTC), so we can count days of use;</li>
+    <li>some unsent events were dropped, and how many.</li>
+  </ul>
+  <p>
+    Each event also carries a random number the app makes up for this installation, a random number for the visit, the
+    time, the app and its version, whether it is a phone running iOS or Android, your language setting, and which
+    country the request came from. That random number is not your name, email address, advertising ID or device
+    serial number, and it is not linked to you. <strong>The statistics never include your photos, notes, captions,
+    names, the activities you look at, your choices or scores.</strong> The app has no other way to send an event. The
+    server does not store your IP address or your browser or device identification string.
+  </p>
+  <p>
+    The statistics are used to see whether the app is being used, by how many installations, on which versions and in
+    which languages. They are not used for advertising, for tracking you across other apps or websites, or to work out
+    anything about your health. They are sent encrypted over HTTPS, and are not shared with advertisers or other
+    companies. Our hosting provider, Cloudflare, runs the server that receives them.
+  </p>
+  <p>
+    When you turn them off, the app stops at once, throws away anything it had not yet sent and forgets its random
+    number. If you turn them on again, the app makes a new random number that cannot be linked to the old one.
+  </p>
   <h3>Health information</h3>
   <p>
     The app does not ask for a diagnosis, medication list, treatment record or test result, and we do not try to work
@@ -77,13 +115,16 @@ import { SITE } from '../lib/site';
   </p>
   <h3>Network connections and third-party software</h3>
   <p>
-    Current versions include the picture packs, so they play offline. Some earlier versions downloaded pictures over the
-    internet; the server that sent them could see ordinary connection details, such as an IP address.
+    Current versions include the picture packs, so they play offline. The only connection the app makes by itself is
+    the sending of the anonymous usage statistics described above; the app works the same with it off. Some earlier versions downloaded pictures over the
+    internet; the server that sent them could see ordinary connection details, such as an IP address. Our statistics
+    server, like any server, receives your IP address with each request in order to answer it, but does not store it.
   </p>
   <p>
-    Earlier versions also included Firebase analytics and crash-reporting libraries from Google. Version 1.4.0 is built
-    without Firebase or any other analytics or crash-reporting library. We do not claim that earlier versions made no
-    connections.
+    Earlier versions also included Firebase analytics and crash-reporting libraries from Google. Version 1.4.0 and
+    later are built without Firebase or any other third-party analytics or crash-reporting library, advertising library
+    or tracker. Versions with the <strong>Share anonymous usage statistics</strong> switch add our own statistics
+    described above, and nothing else. We do not claim that earlier versions made no connections.
   </p>
   <p>
     If you choose to share device diagnostics with developers through Apple or Google settings, those companies may make
@@ -93,7 +134,8 @@ import { SITE } from '../lib/site';
   <p>
     Opening the App Store, Google Play, a website or your email app takes you to a separate service with its own privacy
     practices. This website is served by Cloudflare; it is not a photo server for the app.
-    The website uses <a href="/privacy/#google-analytics">Google Analytics</a>; the app does not.
+    The website uses <a href="/privacy/#google-analytics">Google Analytics</a>; the app does not use Google Analytics or
+    any other third-party analytics.
   </p>
 
   <h2 id="sharing">4. Sharing, advertising and safeguards</h2>
@@ -114,6 +156,10 @@ import { SITE } from '../lib/site';
     its documents and data.
   </p>
   <p>
+    The anonymous usage statistics are kept on our server for about 90 days, and a bare record that an installation was
+    active on a day, with nothing else, for about 120 days. Removal can lag a little behind that.
+  </p>
+  <p>
     We keep support emails and privacy requests only as long as reasonably needed to answer them, investigate a problem,
     meet legal obligations or resolve a dispute.
   </p>
@@ -127,14 +173,17 @@ import { SITE } from '../lib/site';
     You can use the included activities without adding any photos. To remove the app’s copies, open
     <strong>Your family photos</strong> and choose <strong>Remove all photo copies</strong>, or open a photo’s
     <strong>Options</strong> and choose <strong>Remove this copy</strong>. Your original photo library is not changed.
-    Manage photo permissions and backups in your device settings.
+    Manage photo permissions and backups in your device settings. To stop the anonymous usage statistics, switch off
+    <strong>Share anonymous usage statistics</strong> under <strong>Privacy and information</strong> or
+    <strong>Help and privacy</strong>.
   </p>
   <p>
     To ask for access, correction or deletion of information we hold, such as a support email, or to withdraw consent
     where that applies, write to <a href={`mailto:${SITE.supportEmail}?subject=Creative%20Activities%20privacy%20request`}>{SITE.supportEmail}</a>.
     We may ask for a little information to confirm the request is yours, and the law may require us to keep some
     records. Your rights depend on where you live. We cannot remotely remove files kept only on your device or by other
-    services.
+    services. Because the usage statistics are not linked to your name, email address or account, we usually cannot find
+    the ones that came from your phone; they are removed when the period above ends.
   </p>
 
   <h2 id="children">7. Children and international use</h2>

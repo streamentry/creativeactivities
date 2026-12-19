@@ -258,7 +258,7 @@ Initial targets (engineering budgets, not promises):
 - Avoid third-party trackers, heavy chat widgets, and pop-ups before the first activity.
 - Server-render or pre-render indexable pages; canonical tags, sitemap, clean links, proper language tags for reviewed translations.
 - Use robots directives thoughtfully; don't block critical content from search crawlers. Don't assume AI crawlers all use the same rules.
-- Keep anonymized analytics minimal and consent-aware where required; never put inferred diagnoses or freeform family stories in event payloads.
+- Keep anonymized analytics minimal and consent-aware where required; never put inferred diagnoses or freeform family stories in event payloads. The app's own usage statistics are on by default with a plain, large "Share anonymous usage statistics" switch that turns them off; they carry app opens and visit length only.
 
 ## 8. The memorable feature: Activity Cards
 

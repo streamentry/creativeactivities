@@ -1,27 +1,60 @@
-<!-- cspell:ignore runlumi xcprivacy pbxproj plist pointycastle -->
-# Optional usage telemetry (opt-in, off by default)
+<!-- cspell:ignore runlumi xcprivacy pbxproj plist pointycastle xcconfig ePrivacy creativeactivities -->
+# Anonymous usage statistics (on by default, with an off switch)
 
-Status: built, not switched on. No build in this repository is configured with
-an endpoint or key, the settings switch is not mounted in any screen, and the
-default answer is no.
+Status: built and wired in, on by default in a build that is given an endpoint
+and key. No build in this repository is configured with them: the values come
+from the release build (below). Without them the app sends nothing, stores
+nothing and shows no switch.
 
-The owner asked for this on 2026-12-14. `AGENTS.md` asks for a documented
-privacy and product decision before any new telemetry; the owner still has to
-record that decision. This page describes what was built, not the approval. It
-does not change any privacy statement elsewhere in the repository.
+## Decision (owner, 2026-12-19)
+
+On 2026-12-19 the owner asked to set up first-party telemetry across their app
+repos with analytics as the goal. They chose **telemetry on by default with an
+opt-out switch**, and chose that the changes land as pull requests that are
+merged when checks are green and the CI secrets are set. They then said to add
+this app (creativeactivities).
+
+This is the documented privacy and product decision that `AGENTS.md` (the
+telemetry rule under "Non-negotiable boundaries") and
+`docs/legal/dpia-template.md` (the analytics trigger) require before new
+telemetry, new permissions or a new collection label. It also covers the two
+things that follow from it: the Android `INTERNET` permission and the iOS and
+store privacy labels.
+
+What it changes: it narrows the 2026-11-07 decision ("the app stays free of
+analytics SDKs", `WORKBOARD.md`). Third-party analytics, advertising and crash
+SDKs, Firebase included, are still not allowed. First-party anonymous usage
+statistics, within the limits below, are.
+
+What it does not change: no account, no ads, nothing uploaded, no cloud sync;
+photos, notes, names, activities and choices stay on the phone and are never
+part of any event.
+
+Why on by default: the owner wants to count real use (installs that come back,
+visits, version and language mix). A switch that starts off would count almost
+nothing. The cost is that the person must be told plainly and can turn it off
+in one tap, so the wording, the switch and every label were written for that
+(below). The app is for people living with dementia and their carers, so the
+words are short and calm and the switch is a large, labelled, bordered row.
+
+This is not legal advice. Counsel has not reviewed it. Some regions require
+opt-in consent for analytics; the owner chose default-on knowing this and
+should have counsel confirm it for each region the app ships in (open item
+below).
 
 ## What it does
 
 Code: `lib/features/telemetry/`. The client is the vendored package
-`packages/runlumi_telemetry` (source: RunLumi/telemetry `sdk/dart`). It posts
-AES-256-GCM encrypted batches to `POST /v1/ingest` on the factory telemetry
-service. There is no account and no per-user token.
+`packages/runlumi_telemetry` (source: RunLumi/telemetry `sdk/dart`, merged to
+its main branch; `lib/` is byte for byte the source). It posts AES-256-GCM
+encrypted batches to `POST /v1/ingest` on the factory telemetry service. There
+is no account and no per-user token.
 
-Only after the person turns it on, it sends these events and nothing else:
+Unless the person has turned it off, it sends these events and nothing else:
 
 | Event | When | Properties |
 | --- | --- | --- |
-| `first_open` | First time on after opting in (new random install id) | none |
+| `first_open` | First launch with it on (new random install id) | none |
 | `session_start` | App comes to the front | none |
 | `session_end` | App goes behind | `duration_seconds` |
 | `active_day` | A visit crosses UTC midnight (checked once a minute) | none |
@@ -30,131 +63,174 @@ Only after the person turns it on, it sends these events and nothing else:
 Each event carries a random event id, a random install id, a random session id,
 the time, the app id, `production`, `staging` or `development`, the platform
 (`android` or `ios`), the app version and build, the language code, and the SDK
-version. The service adds a country from the request location.
+version. The service adds a country from the request location and stores no IP
+address or user agent.
 
 It never sends anything about activities, pictures, photos, notes, names,
 scores, reminders, settings or anything typed or chosen. `AppTelemetry` has no
 event method, so no screen can add one, and the SDK drops any property that is
 not on its own allowlist. `test/features/telemetry/telemetry_privacy_guard_test.dart`
 fails if other code calls `.track(` or if telemetry code imports a feature.
+`tests/test_network_boundary.py` fails if any other file in `lib/` or
+`packages/` talks to the network, if the client is imported outside
+`lib/features/telemetry/`, or if a key or endpoint is written into source.
 
-## How it is switched on
+It never waits on the network and never blocks the first frame. iOS and
+Android only: the browser and desktop catalog never start it and show no
+switch.
+
+## Consent and the switch
+
+- Policy: **default on**. In a configured build the first launch starts it with
+  no prompt. The SDK documents this policy in `sdk/NATIVE.md`.
+- The switch is "Share anonymous usage statistics", on by default, under a
+  heading "Usage statistics" with a plain paragraph above it. It is on two
+  screens so it is easy to find: **Privacy and information** (reached from the
+  guide, "Privacy, terms and support") and **Help and privacy** (reached from
+  the guide, "More help and privacy"). Both show the same state.
+  `lib/shared/widgets/telemetry_settings_section.dart` draws it; it draws
+  nothing in a build without telemetry.
+- The answer is stored on the phone as `gm.telemetry.consent.v1`. Missing means
+  on (the default). Only a stored `false` means off. Anything unreadable, or any
+  value that is not a plain bool, counts as off, so damage never turns it back
+  on. A failed read at startup also leaves it off.
+- Turning it off takes effect at once: unsent events are dropped, the install
+  id is forgotten, requests in flight are cancelled and everything stops. It
+  stays off after a restart. The answer is saved (one retry), and the client
+  also keeps its own off marker, so a failed save of the app's answer still
+  leaves it off on the next launch. Turning it on again starts a new install id
+  that cannot be linked to the old one.
+- Data already sent stays on the service until the operator deletes it. The
+  operator can delete one install with `POST /v1/delete-install`, which needs
+  the install id. The app does not show the install id (the SDK offers
+  `installationIdForPrivacy()` for an explicit privacy action; none is built),
+  so a person's request cannot yet be matched to their install. Open item.
+
+Strings (switch title, line under it, heading, paragraph) are in `app_en.arb`
+(`telemetryHeading`, `telemetryTitle`, `telemetryHint`, `telemetryExplain`) and
+the 64 other app languages as machine drafts, still unreviewed
+(`docs/engineering/localization.md`).
+
+## How it is switched on (build)
 
 Three `--dart-define` values at build time. Missing or malformed means no
-client, no stored data and no network, silently.
+client, no stored data, no network and no switch, silently.
+
+| Name | Format |
+| --- | --- |
+| `TELEMETRY_ENDPOINT` | Base URL, https only, no path: `https://telemetry.runlumi.app` |
+| `TELEMETRY_KEY` | Ingestion key, base64url, 43 characters (32 bytes), no padding |
+| `TELEMETRY_KID` | Key id, 1 to 32 of `A-Z a-z 0-9 _ -`. Optional, default `v1` |
+
+They are GitHub Actions secrets of the same names (set by the owner on the
+repository). Release builds happen on a maintainer's Mac, not in GitHub
+Actions (`.github/workflows/main.yaml` builds only the web app, which never has
+telemetry). Use `scripts/build_release.sh`, which reads the three values from
+the environment (export them from the secrets, or from a file outside the
+repository such as `~/.config/telemetry/`), checks their shape, hands them to
+Flutter through a private temporary file and deletes it. It never prints a
+value and never puts one on a command line.
 
 ```sh
-flutter build apk --dart-define=TELEMETRY_ENDPOINT=https://telemetry.runlumi.app \
-  --dart-define=TELEMETRY_KEY=<ingestion key> --dart-define=TELEMETRY_KID=v1
+sh scripts/build_release.sh appbundle --flavor production
+sh scripts/build_release.sh ios --no-codesign --config-only   # then xcodebuild archive
 ```
 
-- The key is the shared ingestion key, not the operator token. It can be
-  extracted from the app, so it does not prove who sent an event. Never commit
-  it.
-- Only the iOS and Android apps are covered. The browser and desktop catalog
-  never start it.
-- App ids: Android `com.mindfulness.creative_activities`, iOS `com.mindfulness.creativeactivities` (lowercase, from `android/app/build.gradle` and the Runner target; a
-  test keeps them in step). They differ, so the service shows two apps.
-- Debug builds and the `development` flavor report as `development`, the
-  `staging` flavor as `staging`; only release builds without a flavor report as
+For iOS the values are baked into `ios/Flutter/Generated.xcconfig` by the
+`--config-only` step, so run that step through the script before `xcodebuild
+archive`. The Android upload build (`backups/golden-moments-android-20261018/build-android.sh`,
+outside this repository) must pass the same define file to its `flutter build
+appbundle`; it was not changed here. A build with no values needs
+`ALLOW_NO_TELEMETRY=1` and ships without the feature. Never commit a key.
+Never use the operator (admin) token here.
+
+- The key is the shared ingestion key. It can be extracted from the app, so it
+  does not prove who sent an event.
+- Environments: debug builds and the `development` flavor report as
+  `development`, the `staging` flavor as `staging`, and release builds as
   `production`.
 
-## Consent and opt-out
+### App id and service limits
 
-- The answer is stored on the phone as `gm.telemetry.consent.v1` and is no until
-  the person says yes. A failed save keeps it off.
-- Turning it off drops unsent events, forgets the install id, cancels any
-  request in flight and stops everything, at once. Turning it on again starts a
-  new install id that cannot be linked to the old one.
-- Data already sent stays on the service. The operator can delete one install
-  with `POST /v1/delete-install`, which needs the install id, so support needs
-  a way for a person to read it; none exists in the app yet.
+One app id for both stores: **`com.mindfulness.creative_activities`** (the
+Android `applicationId`; the iOS bundle id is `com.mindfulness.creativeactivities`,
+one underscore different). A single id lets the service show one app whose
+platform dimension splits `android` and `ios`, instead of two apps that cannot
+be added together, and it uses one slot of the service's limit instead of two.
+`test/features/telemetry/telemetry_identity_test.dart` keeps it equal to the
+Android id and to the iOS bundle id without its underscore.
 
-## The switch is not mounted
+The service creates at most 100 new app and environment pairs a day and 1000
+in all. This app uses **one pair** (`com.mindfulness.creative_activities` and
+`production`) in release builds, and one more for each of `staging` and
+`development` if a build with the key is ever run in that environment (at most
+three in total).
 
-`TelemetryConsentTile` (a `SwitchListTile` like the comfort switches) exists and
-is tested, but no screen shows it. Its words are passed in by the caller so no
-untranslated text lives in the widget. To mount it, the owner must first decide
-the wording, put it in every language `AGENTS.md` requires (all codes in
-`docs/languages.csv`), and reconcile the statements below. Candidate place: the
-comfort settings sheet next to the contrast switch, or the Help and privacy
-page.
+## Native and store disclosures
 
-## What has to change before a build with a key can ship
+- Android: `android/app/src/main/AndroidManifest.xml` now requests
+  `android.permission.INTERNET` and nothing else (the debug and profile
+  manifests already had it). This is the permission change `AGENTS.md` asks a
+  decision for; this document is that decision. No `ACCESS_NETWORK_STATE`.
+- iOS: no App Transport Security change (HTTPS). `ios/Runner/PrivacyInfo.xcprivacy`
+  declares Product Interaction and Device ID, each not linked to the person,
+  not used for tracking, purpose analytics. `tests/test_privacy_manifest.py`
+  pins exactly those two.
+- Apple App Privacy label: **Data Not Linked to You: Usage Data (Product
+  Interaction), Identifiers (Device ID)**. Not used to track you.
+- Google Play Data safety: **App activity: App interactions** and **Device or
+  other IDs**; collected, not shared, encrypted in transit; purpose analytics;
+  users can choose (the switch) although it is on by default.
+- These labels are entered by hand in App Store Connect and Play Console
+  before the release that carries this change. Nothing in the repository
+  changes them. `docs/legal/app-review-gates.md` records them.
 
-1. Android: add `<uses-permission android:name="android.permission.INTERNET"/>`
-   to `android/app/src/main/AndroidManifest.xml`. Only the debug and profile
-   manifests have it today, so a release build cannot reach the network and
-   telemetry would silently do nothing. This also changes the permissions Google
-   Play shows. Not added here, because `AGENTS.md` bars new permissions without
-   approval.
-2. iOS: no App Transport Security change is needed (HTTPS). Update
-   `ios/Runner/PrivacyInfo.xcprivacy`: `NSPrivacyCollectedDataTypes` is empty
-   today and would need entries for the identifier and usage data sent, and
-   `tests/test_privacy_manifest.py` asserts it stays empty.
-3. Store privacy labels: the Apple App Privacy label ("Data Not Collected") and
-   Google Play Data safety ("No data collected") in
-   `docs/legal/app-review-gates.md` no longer hold for a build that has a key
-   and a person who opted in.
-4. Privacy policy and in-app text (below), and the Python guards that encode the
-   old claim (`tests/test_network_boundary.py`, `tests/test_privacy_manifest.py`).
-   They pass today only because the network code is in `packages/`, outside
-   `lib/`, which they scan.
-5. Native check of a signed build, and a real device run of the pilot checks in
-   RunLumi/telemetry `sdk/NATIVE.md` (discovery, dedupe, offline recovery,
-   background, opt-out). Not done here.
+## What was rewritten, and what stays true
 
-## Statements that say there is no network, account or telemetry
+Rewritten because the claim was no longer true (English; the translations were
+regenerated):
 
-Not edited. Each needs a decision. Line numbers are for this commit. Translated
-copies of the app strings live in the other `lib/l10n/arb/app_*.arb` files, and
-of the store text in `metadata/i18n/`.
+- `helpReachEmail`: "Nothing is sent automatically" became "nothing is sent
+  unless you choose to send it" (about notes and problem reports).
+- `todayNotesPrivacy` and `planPrivacy`: "Nothing is sent to us" and "Nothing
+  is sent anywhere" now say the notes and the plan are never sent.
+- `legalPrivacyPolicyDescription`: now lists usage statistics.
+- New: the four `telemetry*` strings above, on Privacy and information and on
+  Help and privacy.
+- `site/src/pages/app-privacy.astro` (short version, new section on usage
+  statistics, network paragraph, retention, rights), `your-data.astro` (about
+  the website), `privacy-choices.astro`, `llms.txt.ts`.
+- Store listings: the "no account or photo-sync server" section of the App
+  Store and Google Play descriptions gained a sentence about the statistics, in
+  every locale in `metadata/i18n/`.
+- Docs: `AGENTS.md`, `README.md`, `DESIGN.md`, `WORKBOARD.md`,
+  `docs/specs/wellbeing.md`, `docs/specs/senior-first/reliability-privacy.md`,
+  `docs/specs/offline-photos.md`, `docs/specs/global/data-inventory.md`,
+  `docs/specs/global/14-trust-safety-accessibility-privacy.md`,
+  `docs/legal/*`, `docs/release/network-privacy-audit.md`,
+  `docs/specs/release-status.json` (GM-028).
 
-**Shipped in the app (English; each also has translations)**
+Still true and left alone: no account, no ads, no family-photo server or sync,
+only chosen photos are copied and stay on the device, the picture library works
+offline, starter play needs no network, "your notes stay on this device" and
+the other photo and offline statements (`photosPrivacyNote`,
+`photosOptionsIntro`, `homeGuidePhotoCopies`, `helpWorksOffline`,
+`helpPhotosChoose`, `helpPhotosLibrary`, `legalNoAccount`, `finderEmptyBody`).
+The website policy `site/src/pages/privacy.astro` is about the website (Google
+Analytics behind a consent bar) and did not change.
 
-- `lib/l10n/arb/app_en.arb` lines 268 (`photosPrivacyNote`: no account or family-sync server), 325, 563, 721 (`helpWorksOffline`), 741 (`helpPhotosChoose`), 749, 773 (`helpReachEmail`: nothing is sent automatically), 881 (`legalPrivacyPolicyDescription`), 1575 (`todayNotesPrivacy`: nothing is sent to us), 2201 (`planPrivacy`: nothing is sent anywhere)
-- `lib/features/gentle_activities/presentation/help_privacy_page.dart` (renders the Help and privacy text above)
-- Code comments that state the rule: `lib/features/habits/presentation/habits_page.dart` 13, 71; `lib/shared/rating/review_request.dart` 34, 117; `lib/shared/utils/support_info.dart` 9; `lib/shared/sharing/share_invitation.dart` 37; `lib/shared/native/gm_native.dart` 9; `lib/features/today/data/today_notes.dart` 164; `lib/features/finder/presentation/finder_page.dart` 8; `lib/features/finder/data/finder_card.dart` 2; `lib/shared/links/activity_guide_link.dart` 1
+## Not done and not verified
 
-**Store listing**
-
-- `metadata/app-store.en-US.json` 8, 9; `metadata/en-US/description.txt` 1, 21 ("No account or photo-sync server"); `metadata/en-US/promotional_text.txt` 1; `metadata/google-play.en-US.json` 5; `metadata/google-play/en-US/full_description.txt` 1, 21; and the 83 locale files in `metadata/i18n/`
-
-**Platform files**
-
-- `android/app/src/main/AndroidManifest.xml` (no INTERNET permission)
-- `ios/Runner/PrivacyInfo.xcprivacy` (no collected data)
-
-**Privacy policy and site**
-
-- `site/src/pages/app-privacy.astro` (the app policy; 82 to 96 on network connections and "the app does not" use analytics)
-- `site/src/pages/llms.txt.ts` 70 (app policy summary for crawlers); `site/src/pages/your-data.astro` 15 ("no accounts and no server-side personal data")
-- The website policy `site/src/pages/privacy.astro` 9, 13, 17, 19 is about the website (Google Analytics behind a consent bar) and is not changed by this work
-
-**Repository documents and tests that state or enforce it**
-
-- `AGENTS.md` 52, 65 (no new telemetry without a documented decision)
-- `README.md` 3, 37; `DESIGN.md` 261 (analytics "minimal and consent-aware")
-- `WORKBOARD.md` 14, 206, 248, 327 to 331 (maintainer decision of 2026-11-07 that the app stays free of analytics SDKs)
-- `docs/specs/wellbeing.md` 37, 38, 49 (local only, no network request, telemetry or analytics)
-- `docs/specs/senior-first/reliability-privacy.md` 23; `docs/specs/offline-photos.md` 33, 35; `docs/specs/product.md` 21
-- `docs/specs/global/data-inventory.md` 49 ("no account, no server and no analytics library"; a row for the consent key was added here because `site/src/lib/data-inventory.test.ts` requires every app storage key to be listed)
-- `docs/specs/global/14-trust-safety-accessibility-privacy.md` 10, 12; `docs/legal/dpia-template.md` 20 (new telemetry needs a documented privacy decision); `docs/legal/retention-and-data-requests.md` 7; `docs/legal/breach-response-plan.md`; `docs/todo/legal-review.md`
-- `docs/release/network-privacy-audit.md` 12 to 16, 30, 35
-- `docs/legal/app-review-gates.md` 34, 35, 49, 50, 88
-- `docs/ios-publish.md` 304
-- `tests/test_network_boundary.py`, `tests/test_privacy_manifest.py` 19 to 27
-- `integration_test/journeys/help_and_privacy.dart` 8, 24; `integration_test/README.md` 5, 30; `TEST_SUMMARY.md` 95, 139
-
-All other mentions found by a keyword search (file: lines), including website
-analytics text, planning documents and tests. Some are about the website or
-about older versions and may not need to change.
-
-```text
-AGENTS.md: 52,65
-DESIGN.md: 190,261,278
-README.md: 3,9,37
-TEST_SUMMARY.md: 95,139,144
-VISION.md: 113
-WORKBOARD.md: 14,75,94,98,137,206,248,327,329,330,331,339,366
-```
+- A real device run of the pilot checks in RunLumi/telemetry `sdk/NATIVE.md`
+  (discovery of the app on the service, dedupe, offline recovery, background,
+  opt-out) on iOS and Android.
+- A signed archive and the merged Android manifest were not inspected, and no
+  traffic was captured on a clean install.
+- A live request to `https://telemetry.runlumi.app` from a build of this app
+  was not made here.
+- Counsel's view on default-on analytics for each region (GDPR and UK ePrivacy
+  generally ask for opt-in consent before non-essential identifiers are
+  stored or read; the owner chose default-on).
+- The 64 translations are machine drafts.
+- A way for a person to read their install id for a deletion request.
+- The public retention period (`docs/legal/retention-and-data-requests.md`).

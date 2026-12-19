@@ -203,7 +203,7 @@ Recorded at the maintainer's instruction; each is scoped and reversible.
 - **Coverage gate loosened.** `min_coverage` is 62 in `.github/workflows/main.yaml` (template default 100, which this codebase could never meet; first set to 45, then ratcheted after the dead downloader was removed and 64.93% was measured). It is a floor just under the measured level, to be raised as coverage grows and never lowered silently.
 - **Spell-check scope.** The legacy translated store descriptions in `docs/store-description/` are excluded because an English dictionary cannot check them (and their non-English medical claims are not reused); about 28 genuine technical words were added to the dictionary.
 - **Legacy downloader removed** (35 unreachable files and seven unused packages). Stored files from older installs are not touched. Native iOS/Android builds still need to confirm the plugin removal.
-- **Firebase removed.** The maintainer first kept Firebase for possible engagement measurement, then decided to remove it. `firebase_core`, `firebase_analytics` and `firebase_crashlytics`, the Android Google-services plugin and `google-services.json`, iOS `GoogleService-Info.plist` and its Xcode references, and the collection flags are gone; `tests/test_network_boundary.py` keeps them gone. Engagement is measured by consented diaries and interviews per `docs/specs/senior-first/validation.md`. On 2026-10-18 the iOS lock files were regenerated on a Mac (no pods besides Flutter; both `Package.resolved` files removed, Firebase was the only remote Swift package) and an unsigned release build was inspected: no Firebase or Google measurement code is linked (details in `docs/release/network-privacy-audit.md`; the lock files are now guard-tested). A signed archive, the merged Android manifest and an app-level privacy manifest decision remain open.
+- **Firebase removed.** The maintainer first kept Firebase for possible engagement measurement, then decided to remove it. `firebase_core`, `firebase_analytics` and `firebase_crashlytics`, the Android Google-services plugin and `google-services.json`, iOS `GoogleService-Info.plist` and its Xcode references, and the collection flags are gone; `tests/test_network_boundary.py` keeps them gone. Engagement is measured by consented diaries and interviews per `docs/specs/senior-first/validation.md`. On 2026-10-18 the iOS lock files were regenerated on a Mac (no pods besides Flutter; both `Package.resolved` files removed, Firebase was the only remote Swift package) and an unsigned release build was inspected: no Firebase or Google measurement code is linked (details in `docs/release/network-privacy-audit.md`; the lock files are now guard-tested). A signed archive, the merged Android manifest and an app-level privacy manifest decision remain open. Superseded in part on 2026-12-19: first-party usage statistics were approved (last section); Firebase and every third-party SDK stay removed.
 - **PR #54 merged** at the maintainer's instruction after its own checks passed.
 - **Support contact:** the Help page shows, as copyable text (never opened by the app), the `support_url` and `terms_url` from the store metadata, the mobile-app privacy policy (`/app-privacy/` on the same site) and the support address the maintainer publishes (`apple@locuno.com`). Open findings for the maintainer: (1) the metadata `privacy_policy_url` points at the general website notice (`/privacy/`), not the app policy; (2) the site's privacy-choices page says to choose "Remove" while the app says "Remove this copy"; (3) the iOS share link stays unset because the published App Store listing is named "Memento Maze" and I cannot confirm it is this app and bundle.
 - **Not decided by the assistant:** the image rights review needs the maintainer or a qualified reviewer; nothing was marked reviewed.
@@ -245,7 +245,7 @@ New journeys J8 (help and privacy offline, a note sent nowhere) and J9a/J9b (con
 
 Maintainer decisions, made on 2026-10-19 at the owner's request ("make the right decision"):
 - **Sound default:** keep library music and sounds off for installs that never chose; stored choices are kept. The release notes now say so.
-- **App-level privacy manifest:** added `ios/Runner/PrivacyInfo.xcprivacy`. It declares no tracking, no collected data, and the app's own reasons for file timestamps in its container (C617.1) and its preferences (CA92.1), and it is built into the app. Flutter.framework and the plugin bundles keep their own manifests. The signed-archive privacy report remains a release gate.
+- **App-level privacy manifest:** added `ios/Runner/PrivacyInfo.xcprivacy`. It declared no tracking, no collected data (changed 2026-12-19: it now declares Product Interaction and Device ID, not linked, not tracking, for the usage statistics), and the app's own reasons for file timestamps in its container (C617.1) and its preferences (CA92.1), and it is built into the app. Flutter.framework and the plugin bundles keep their own manifests. The signed-archive privacy report remains a release gate.
 - **Corrupt photo list:** a "keep what can be verified" recovery, only on request. The damaged list is set aside, never deleted, and the copies whose content matches their names come back with their details. A list from a newer app version is never moved.
 - **Car pack content:** named for what it shows, as *Cars and Trucks* under the *Cars* topic. Its cover, preview and topic icon are the pack's own photos. Genuinely vintage car photos would be new content for the GM-025 rights review. The 12 store screenshots were then recaptured from main at `fce00d7` and placed in the approved frames (GM-033); see `assets/screenshots/en-US/README.md`.
 
@@ -329,6 +329,9 @@ neither upload acceptance nor a saved rollout is a review submission or release.
 Maintainer decision (2026-11-07): the app stays free of analytics SDKs. A request
 to re-add Firebase Analytics was declined in favour of App Store Connect
 Analytics and consented pilot diaries; the 2026-10-18 Firebase removal stands.
+**Narrowed 2026-12-19:** the owner approved first-party anonymous usage
+statistics, on by default with an off switch (see the last section). Third-party
+analytics and crash SDKs, Firebase included, are still not allowed.
 How to read DAU/WAU/MAU, D1/D7/D28 retention and the limits of each figure:
 [measurement](docs/plan/measurement.md).
 
@@ -364,3 +367,24 @@ How to read DAU/WAU/MAU, D1/D7/D28 retention and the limits of each figure:
 - Done: new icon (Codex, older and younger hands holding a paper flower; old icon kept in `brand/2026-11-paper/`), store name **Art & Crafts for Seniors**, subtitle **Dementia Activities Together**, new keywords, promo text and description, first screenshot **Easy Crafts for Seniors** over a Codex scene, all iPhone screens recaptured, a 26 s iPhone App Preview, a new Play feature graphic. Store copy is in 83 languages (47 App Store and 76 Play locales; 19 Play-only languages added in `scripts/store_locales.py` `STORE_ONLY`). The 56 activity guides now load in 34 app languages (`assets/cards/i18n/`, `scripts/card_translations.py --check`), falling back to English per card. Version 1.12.0+19. Plan and reasoning: [conversion-2026-12](docs/strategy/conversion-2026-12.md).
 - Availability read back 2026-12-11: App Store 175/175 territories, new territories on; Play 177 countries, rest of world on. No change needed.
 - Not done: nothing uploaded to App Store Connect or Play and no build submitted (needs the maintainer's approval). Every translation is machine-made and unreviewed (ar, th, bn keywords thin; jv, su, om, so, ky, lo, km, si need native review). iPad and Android captures are from 2026-12-04 with the old icon in the splash only. The website still uses the old mark (`site/scripts/make-images.py`). No conversion data yet: compare the App Store product page conversion rate for the 4 weeks before and after release.
+
+## 2026-12-19 Anonymous usage statistics, on by default (branch `feat/telemetry-factory`)
+
+Owner decision (2026-12-19): the owner asked for first-party telemetry across
+their app repos with analytics as the goal and chose telemetry **on by default
+with an opt-out switch**, with changes landing as pull requests that are merged
+when checks are green and the CI secrets are set. They then asked to add this
+app. This is the documented privacy and product decision that `AGENTS.md` and
+`docs/legal/dpia-template.md` require. It narrows the 2026-11-07 decision
+("no analytics SDKs") to: no third-party SDK, but our own anonymous usage
+statistics are allowed. Details, limits and the checklist: [telemetry](docs/specs/telemetry.md).
+
+| Deliverable | Status |
+| --- | --- |
+| Vendored `runlumi_telemetry` client, consent-gated initializer, lifecycle and heartbeat | Implemented; unit tests pass; no real-device run yet |
+| On by default in builds with `TELEMETRY_ENDPOINT`, `TELEMETRY_KEY`, `TELEMETRY_KID`; hidden and silent without them, on the browser and on desktop | Implemented and tested |
+| "Share anonymous usage statistics" switch on Help and privacy and on Privacy and information, English and the 64 other app languages | Implemented; the 64 translations are machine drafts and stay unreviewed |
+| Android `INTERNET` permission, iOS privacy manifest (Product Interaction, Device ID; not linked, not tracking) | Implemented; guard-tested; merged manifest and signed archive not inspected |
+| Privacy claims rewritten (app strings, store listings, site policy, docs) | Implemented; store labels in App Store Connect and Play Console still to be changed by hand before release |
+| Release builds pass the three values through `scripts/build_release.sh` | Implemented; secrets are set on the repository by the owner |
+| Device pilot (`sdk/NATIVE.md` in RunLumi/telemetry): discovery, dedupe, offline, background, opt-out | Not done |

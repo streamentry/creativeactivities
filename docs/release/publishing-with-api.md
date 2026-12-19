@@ -30,10 +30,23 @@ If a path above has moved, search the key backup folders before asking.
 
 ## 2. Build
 
+- **Usage statistics:** a release that ships the anonymous usage statistics
+  ([telemetry](../specs/telemetry.md)) needs `TELEMETRY_ENDPOINT`,
+  `TELEMETRY_KEY` and `TELEMETRY_KID` in the environment (the repository
+  secrets of the same names). Build through `sh scripts/build_release.sh
+  <appbundle|apk|ios> ...`, which passes them as `--dart-define` values through
+  a private file and never prints them; without them the build has no
+  statistics and no switch, and the script stops unless `ALLOW_NO_TELEMETRY=1`.
+  The Android build script named below must pass the same define file. Before
+  submitting, set the App Store privacy label and Play Data safety as in
+  [app-review-gates](../legal/app-review-gates.md).
+
 - **Android:** `sh backups/golden-moments-android-20261018/build-android.sh <worktree>`.
   Check the signer with `keytool -printcert -jarfile <aab>`; it must be the
   registered upload certificate (SHA-256 `B5:3D:D5:57:…:F7:2F`).
-- **iOS:** `flutter build ios --release --no-codesign --config-only`, then set
+- **iOS:** `sh scripts/build_release.sh ios --no-codesign --config-only` (the same
+  as `flutter build ios --release --no-codesign --config-only` plus the telemetry
+  values, which land in `ios/Flutter/Generated.xcconfig`), then set
   the Runner **Release** configuration in the worktree only to manual signing
   (team `7MBXZKYSY4`, `iPhone Distribution`, the profile name above) and run
   `xcodebuild -workspace ios/Runner.xcworkspace -scheme Runner -configuration Release -archivePath build/Runner.xcarchive archive`

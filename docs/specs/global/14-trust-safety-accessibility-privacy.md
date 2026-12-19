@@ -7,7 +7,7 @@ This file sets the requirements that make the website and app safe to rely on: a
 ## Starting point (baseline, 2026-11-14)
 
 - Accessibility: the design system targets WCAG 2.2 AA. Axe checks run on key pages. Print styles, RTL and reduced motion exist ([README baseline](README.md)).
-- No accounts for the core product. The app works offline with no account. Family photos stay on the device. The web photo game uses local photos and never uploads them ([README baseline](README.md)).
+- No accounts for the core product. The app works offline with no account. Family photos stay on the device. The app also sends anonymous usage statistics (app opens and visit length, never content), on by default with a switch to turn them off (owner decision 2026-12-19, [telemetry](../telemetry.md)). The web photo game uses local photos and never uploads them ([README baseline](README.md)).
 - Pages exist for the editorial policy, the safety and medical disclaimer, the FAQ and organizations. No accessibility statement, corrections page or public privacy notice is listed in the baseline. Confirm.
 - Analytics: GA4 through Tag Manager, loaded only after the visitor allows it (maintainer decision 2026-11-15, [analytics-consent.md](analytics-consent.md)).
 - Security headers: `site/public/_headers` exists. Its contents have not been checked against the target below.

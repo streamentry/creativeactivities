@@ -62,7 +62,7 @@ instead of silently treating any one of these as proof of the others.
   automatic mismatch timer. Keep visible-picture play and an easy way to stop. No
   screen anywhere shows a stopwatch, move count, streak, confetti, countdown or
   auto-closing dialog.
-- No new telemetry, SDK collection, permissions, cloud sync, or recurring cost without explicit approval and a documented privacy/product decision. Existing Firebase was removed; re-adding analytics or crash SDKs needs that decision.
+- Telemetry is the first-party anonymous usage statistics only (`packages/runlumi_telemetry`, `lib/features/telemetry/`, [spec](docs/specs/telemetry.md); owner decision 2026-12-19). On by default in iOS/Android builds given `TELEMETRY_ENDPOINT`, `TELEMETRY_KEY`, `TELEMETRY_KID`, with a "Share anonymous usage statistics" switch that turns it off for good; it never blocks the app. Allowlisted lifecycle events only (`first_open`, `session_start`, `session_end`, `active_day`, `telemetry_queue_loss`), never content (photos, notes, names, choices, scores), no third-party analytics, ad or crash SDKs (Firebase stays removed). Anything else new (event, property, SDK, permission, cloud sync, recurring cost) needs explicit approval and a documented privacy/product decision; privacy text and store labels move with it.
 - Do not put family photos, EXIF, diagnoses, secrets, or raw personal paths in logs, fixtures, commits, CI artifacts, or external AI/tool requests.
 - For the 500-improvement goal, changed user-facing text must appear in all 185 unique codes in docs/languages.csv; track source and translation counts separately.
   Machine translations must pass validation and remain marked unreviewed.

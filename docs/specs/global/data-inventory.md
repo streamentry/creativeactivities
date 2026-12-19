@@ -46,7 +46,7 @@ Google Tag Manager, which loads from `Analytics.astro` (section 4) **only after 
 
 ## 2. App: what the device keeps
 
-Source: `lib/`. All of this stays on the device, in the app's own storage. The app has no account, no server and no analytics library (`pubspec.yaml`; see the note in `site/src/pages/app-privacy.astro` on earlier versions).
+Source: `lib/`. Everything in this section stays on the device, in the app's own storage. The app has no account, no photo or content server and no third-party analytics or crash library (`pubspec.yaml`; see the note in `site/src/pages/app-privacy.astro` on earlier versions). One thing leaves the device: the anonymous usage statistics (owner decision 2026-12-19, [telemetry](../telemetry.md)), sent to our own telemetry service by `packages/runlumi_telemetry`. It is on by default in iOS and Android builds that were given an endpoint and key, and the reader can turn it off. Each event carries a random install id, a random session id, a random event id, the time, the app id, the environment, the platform, the app version and build, the language, the SDK version, `duration_seconds` on `session_end` or `dropped_count` on a loss notice, and a country the service derives from the request. It never carries a photo, note, name, activity, choice or score, and the service does not store the IP address or user agent. The endpoint comes from the build (`--dart-define`), not from source.
 
 ### 2a. SharedPreferences keys
 
@@ -67,7 +67,7 @@ Source: `lib/`. All of this stays on the device, in the app's own storage. The a
 | `review_finished_games`, `review_play_days`, `review_last_play_day`, `review_finished_since_home`, `review_last_asked_ms` | `shared/rating/review_request.dart` | Counts used to decide when to ask for a store review; no identifier is sent |
 | `share_completed_games`, `share_has_shared`, `share_declines`, `share_last_asked_ms` | `shared/sharing/share_invitation.dart` | Counts used to decide when to offer sharing |
 | `Music_Key`, `Sound_Key` | `data/models/sound_setting.dart` | Music and sound on or off |
-| `gm.telemetry.consent.v1` | `features/telemetry/data/telemetry_consent_store.dart` | Whether the reader chose to share anonymous usage counts. Absent means no. Nothing is stored or sent unless it is `true` and the build has an endpoint and key; see [telemetry](../telemetry.md). While on, the client also keeps `telemetry:v1:` keys (a random install id and a short queue of unsent counts), removed when the reader turns it off |
+| `gm.telemetry.consent.v1` | `features/telemetry/data/telemetry_consent_store.dart` | Whether the reader turned anonymous usage statistics off. Absent means the default, on. A stored `false`, or any value that is not a plain bool, means off. Nothing is stored or sent unless the answer is on and the build has an endpoint and key; see [telemetry](../telemetry.md). While on, the client also keeps `telemetry:v1:` keys (a random install id and a short queue of unsent events), removed when the reader turns it off |
 
 ### 2b. Files on the device
 
